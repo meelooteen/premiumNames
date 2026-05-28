@@ -1,0 +1,26 @@
+TABLE V
+PROMPTS AND GENERATION SETTINGS
+
+Domain-name expansion	
+System: 
+You are a helpful assistant creating creative and unique descriptions for domain names. Whenever you reply, you answer only with a description, without introduction, recaps, end sentences or clarifications.
+
+User: 
+Generate a 400-word description for this domain name. These descriptions will be used in RAGs for domain name suggestion tools, so make sure they mention various ways people can use them, so every description gets unique and different from the others. Domain: {domain name}	Model: GPT-4o-mini; temperature: provider default; target length: 400 words.
+
+Query expansion	
+Please expand the following query to approximately 150 words, preserving its original intent and adding relevant details, so we can use it better in cosine similarity search:
+
+{query}	Model: GPT-4o-mini; temperature: 0.7; max tokens: 500; target length: approximately 150 words.
+LLM reranking	From the following list of {len(domains)} domains, select the 15 best ones based on relevance to the user query:
+
+{100 retrieved domain names}
+
+----- Return nothing but the list of domain names. No "here is", no explanation, just the list of exactly 15 domains. Avoid domains that are not in the list at all cost. Out of 100 domains, return exactly 15.
+
+-------- 
+USER QUERY:
+{expanded user query}	Model-specific APIs; temperature: 0.5; 
+input: 100 retrieved candidates; 
+output parsed as line-separated domain names. 
+The prompt instructed the model not to invent names outside the supplied candidate list.

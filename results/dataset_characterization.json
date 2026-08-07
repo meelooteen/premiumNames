@@ -1,0 +1,111 @@
+{
+  "full_inventory": {
+    "dataset": "full_697291",
+    "rows": 697291,
+    "unique_exact": 697291,
+    "duplicate_exact": 0,
+    "unique_casefolded": 697289,
+    "duplicate_casefolded": 2,
+    "missing_or_blank": 0,
+    "unique_tlds": 656,
+    "ascii_only": 690957,
+    "contains_non_ascii": 6334,
+    "literal_punycode": 0,
+    "label_count_mean": 2.00543532040425,
+    "multi_label_beyond_tld": 3790,
+    "full_name_length": {
+      "min": 4,
+      "mean": 12.373105346261461,
+      "median": 12.0,
+      "p95": 18.0,
+      "max": 67
+    },
+    "first_label_length": {
+      "min": 1,
+      "mean": 8.401673046117045,
+      "median": 8.0,
+      "p95": 14.0,
+      "max": 63
+    },
+    "unicode_script_combinations": {
+      "ASCII": 690957,
+      "LATIN": 2251,
+      "CJK": 1408,
+      "HANGUL": 671,
+      "CYRILLIC": 605,
+      "THAI": 311,
+      "ARABIC": 306,
+      "OTHER": 231,
+      "KATAKANA": 175,
+      "DEVANAGARI": 114,
+      "HIRAGANA": 44,
+      "CJK+KATAKANA": 40,
+      "GREEK": 38,
+      "CJK+HIRAGANA": 37,
+      "BENGALI": 28,
+      "HEBREW": 27,
+      "GEORGIAN": 12,
+      "CJK+HIRAGANA+KATAKANA": 11,
+      "ARMENIAN": 10,
+      "LATIN+OTHER": 9,
+      "HIRAGANA+KATAKANA": 4,
+      "ARABIC+OTHER": 1,
+      "GREEK+LATIN+OTHER": 1
+    }
+  },
+  "experimental_sample": {
+    "dataset": "sample_30000",
+    "rows": 30000,
+    "unique_exact": 30000,
+    "duplicate_exact": 0,
+    "unique_casefolded": 30000,
+    "duplicate_casefolded": 0,
+    "missing_or_blank": 0,
+    "unique_tlds": 310,
+    "ascii_only": 29704,
+    "contains_non_ascii": 296,
+    "literal_punycode": 0,
+    "label_count_mean": 2.0053,
+    "multi_label_beyond_tld": 159,
+    "full_name_length": {
+      "min": 4,
+      "mean": 12.3701,
+      "median": 12.0,
+      "p95": 18.0,
+      "max": 67
+    },
+    "first_label_length": {
+      "min": 1,
+      "mean": 8.3964,
+      "median": 8.0,
+      "p95": 14.0,
+      "max": 63
+    },
+    "unicode_script_combinations": {
+      "ASCII": 29704,
+      "LATIN": 100,
+      "CJK": 78,
+      "HANGUL": 32,
+      "CYRILLIC": 28,
+      "ARABIC": 15,
+      "KATAKANA": 12,
+      "THAI": 8,
+      "OTHER": 6,
+      "DEVANAGARI": 5,
+      "CJK+HIRAGANA": 3,
+      "HEBREW": 3,
+      "HIRAGANA": 3,
+      "ARMENIAN": 1,
+      "BENGALI": 1,
+      "GEORGIAN": 1
+    }
+  },
+  "sampling_verification": {
+    "seed": 42,
+    "sample_rows": 30000,
+    "same_order_as_pandas_seed_42_sample": true,
+    "same_set_as_pandas_seed_42_sample": true,
+    "sample_is_subset_of_full": true
+  },
+  "interpretation_note": "Script labels are deterministic Unicode character categories, not inferred human languages."
+}

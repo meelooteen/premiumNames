@@ -1,0 +1,16 @@
+{
+  "queries": 10,
+  "methods": [
+    "Cosine",
+    "MMR",
+    "GPT-4o",
+    "GPT-4o-mini",
+    "GPT-4",
+    "Llama 3.3 70B",
+    "Llama 3.2 1B",
+    "Llama 3.2 3B"
+  ],
+  "final_names_per_query_method": 10,
+  "all_eight_methods_retained": true,
+  "expert_list_order": "randomized, as confirmed by the author; mapping supplied later"
+}

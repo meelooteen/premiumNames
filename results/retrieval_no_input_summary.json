@@ -1,0 +1,68 @@
+{
+  "overlap_reference": "historical OpenAI expanded-description/expanded-query cosine top 10",
+  "conditions": 6,
+  "queries": 10,
+  "bm25": {
+    "conditions": [
+      "BM25 expanded descriptions + original query",
+      "BM25 raw domain names + original query"
+    ],
+    "queries": 10,
+    "ranked_depth": 200,
+    "bm25_parameters": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "tokenization": "Unicode word tokens; punctuation and domain-name separators removed",
+    "expanded_description_count": 29999,
+    "missing_expanded_descriptions": [
+      "0uz.com"
+    ],
+    "missing_description_fallback": "raw domain-name string used for the one missing description",
+    "timing_seconds": {
+      "expanded_description_index_build": 6.899088499834761,
+      "raw_name_index_build": 0.13955299998633564,
+      "expanded_description_ten_query_search": 0.09578309999778867,
+      "raw_name_ten_query_search": 0.02587599982507527
+    },
+    "index_statistics": {
+      "expanded_description_vocabulary": 61743,
+      "expanded_description_nonzero_term_counts": 6657591,
+      "expanded_description_numeric_storage_bytes": 54121648,
+      "raw_name_vocabulary": 30247,
+      "raw_name_nonzero_term_counts": 60527,
+      "raw_name_numeric_storage_bytes": 967184
+    }
+  },
+  "bge": {
+    "model": "BAAI/bge-small-en-v1.5",
+    "library": "fastembed 0.4.2",
+    "documents": 30000,
+    "queries": 10,
+    "vector_dimensions": 384,
+    "missing_descriptions": [
+      "0uz.com"
+    ],
+    "missing_description_fallback": "raw domain-name string",
+    "query_instruction": "FastEmbed query_embed model-specific query processing",
+    "document_truncation": "model default maximum token length; longer descriptions are truncated",
+    "vector_source": "loaded cached revision vector file",
+    "model_load_seconds": 0.1471192000899464,
+    "document_embedding_seconds": null,
+    "raw_name_vector_source": "loaded cached revision vector file",
+    "raw_name_embedding_seconds": null,
+    "query_embedding_seconds": 0.3595800001639873,
+    "search_and_sensitivity_seconds": 1.595461399992928,
+    "paid_api_cost_usd": 0
+  },
+  "artifact_sizes_bytes": {
+    "historical_openai_faiss_index": 368640045,
+    "bge_expanded_description_vectors": 46080128,
+    "bge_raw_name_vectors": 46080128
+  },
+  "metric_interpretation": {
+    "top10_overlap": "descriptive agreement with the historical complete retrieval, not relevance",
+    "objective_diversity": "mean pairwise cosine distance, 1 - cosine similarity",
+    "depth_stability": "set overlap/Jaccard of top-10 outputs against candidate depth 100"
+  }
+}

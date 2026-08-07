@@ -1,0 +1,41 @@
+{
+  "method": "Llama 3.2 1B",
+  "expert_results": {
+    "ordinal": {
+      "adjusted_mean": 5.22544650599165,
+      "cluster_95_ci": [
+        4.802174542945059,
+        5.648718469038242
+      ],
+      "rank_of_adjusted_mean": 1,
+      "holm_significant_pairwise_contrasts": 0,
+      "comparisons": 7
+    },
+    "relevance": {
+      "adjusted_mean": 7.32165754389952,
+      "cluster_95_ci": [
+        6.766618029080254,
+        7.876697058718786
+      ],
+      "rank_of_adjusted_mean": 3,
+      "holm_significant_pairwise_contrasts": 0,
+      "comparisons": 7
+    },
+    "variety": {
+      "adjusted_mean": 6.95380825662965,
+      "cluster_95_ci": [
+        6.209343322007415,
+        7.698273191251886
+      ],
+      "rank_of_adjusted_mean": 7,
+      "holm_significant_pairwise_contrasts": 3,
+      "comparisons": 7
+    }
+  },
+  "student_results": {
+    "mean": 5.779629629629629,
+    "rank_of_raw_mean": 7,
+    "scale": "1-10 list-level student preference score"
+  },
+  "interpretation_rule": "Expert 1-8 preference ranks and student 1-10 list scores are analyzed separately and are not directly compared. A leading expert mean is not interpreted as evidence that model size caused superior performance."
+}

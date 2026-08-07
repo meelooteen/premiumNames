@@ -1,0 +1,74 @@
+{
+  "ordinal": {
+    "metric": "ordinal",
+    "scale": "1-8 rank, higher is preferred",
+    "model": "Gaussian marginal GEE on the observed score scale",
+    "formula": "score ~ method + query_id",
+    "cluster": "evaluator_id",
+    "working_correlation": "exchangeable",
+    "covariance": "bias-reduced cluster-robust",
+    "clusters": 22,
+    "observations": 880,
+    "converged": true,
+    "method_omnibus": {
+      "chi_square": 10.733262889039944,
+      "df": 7,
+      "p_value": 0.15068457019891132
+    },
+    "query_omnibus": {
+      "chi_square": 10.136251234409695,
+      "df": 10,
+      "p_value": 0.4286219841053121
+    },
+    "interaction": "Not fitted as a primary term: 88 method-query cells with only 9-12 blocks per query would be over-parameterized relative to 22 evaluator clusters. Query-specific raw results are reported separately.",
+    "ordinal_caution": "For preference, GEE is used as a marginal rank-score model, not as an interval-scale claim. Tie-aware paired results and evaluator-clustered bootstrap intervals are reported as validation."
+  },
+  "relevance": {
+    "metric": "relevance",
+    "scale": "1-10 list-level rating, higher is better",
+    "model": "Gaussian marginal GEE on the observed score scale",
+    "formula": "score ~ method + query_id",
+    "cluster": "evaluator_id",
+    "working_correlation": "exchangeable",
+    "covariance": "bias-reduced cluster-robust",
+    "clusters": 22,
+    "observations": 880,
+    "converged": true,
+    "method_omnibus": {
+      "chi_square": 19.1112070934128,
+      "df": 7,
+      "p_value": 0.007846018221752463
+    },
+    "query_omnibus": {
+      "chi_square": 20.842429986619468,
+      "df": 10,
+      "p_value": 0.02221950386990212
+    },
+    "interaction": "Not fitted as a primary term: 88 method-query cells with only 9-12 blocks per query would be over-parameterized relative to 22 evaluator clusters. Query-specific raw results are reported separately.",
+    "ordinal_caution": null
+  },
+  "variety": {
+    "metric": "variety",
+    "scale": "1-10 list-level rating, higher is better",
+    "model": "Gaussian marginal GEE on the observed score scale",
+    "formula": "score ~ method + query_id",
+    "cluster": "evaluator_id",
+    "working_correlation": "exchangeable",
+    "covariance": "bias-reduced cluster-robust",
+    "clusters": 22,
+    "observations": 880,
+    "converged": true,
+    "method_omnibus": {
+      "chi_square": 28.86603176833937,
+      "df": 7,
+      "p_value": 0.00015305515027926207
+    },
+    "query_omnibus": {
+      "chi_square": 14.090008500858143,
+      "df": 10,
+      "p_value": 0.1689254924591764
+    },
+    "interaction": "Not fitted as a primary term: 88 method-query cells with only 9-12 blocks per query would be over-parameterized relative to 22 evaluator clusters. Query-specific raw results are reported separately.",
+    "ordinal_caution": null
+  }
+}

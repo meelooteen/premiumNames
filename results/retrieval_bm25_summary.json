@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    "BM25 expanded descriptions + original query",
+    "BM25 raw domain names + original query"
+  ],
+  "queries": 10,
+  "ranked_depth": 200,
+  "bm25_parameters": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "tokenization": "Unicode word tokens; punctuation and domain-name separators removed",
+  "expanded_description_count": 29999,
+  "missing_expanded_descriptions": [
+    "0uz.com"
+  ],
+  "missing_description_fallback": "raw domain-name string used for the one missing description",
+  "timing_seconds": {
+    "expanded_description_index_build": 6.899088499834761,
+    "raw_name_index_build": 0.13955299998633564,
+    "expanded_description_ten_query_search": 0.09578309999778867,
+    "raw_name_ten_query_search": 0.02587599982507527
+  },
+  "index_statistics": {
+    "expanded_description_vocabulary": 61743,
+    "expanded_description_nonzero_term_counts": 6657591,
+    "expanded_description_numeric_storage_bytes": 54121648,
+    "raw_name_vocabulary": 30247,
+    "raw_name_nonzero_term_counts": 60527,
+    "raw_name_numeric_storage_bytes": 967184
+  }
+}

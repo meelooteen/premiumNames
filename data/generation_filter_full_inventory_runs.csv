@@ -1,0 +1,201 @@
+query_id,run,generated_unique,sample_30k_hits,sample_30k_hit_names,full_697k_hits,full_697k_hit_names,full_hits_outside_sample
+1,1,373,0,,4,jerseyarena.com; jerseyoutlet.com; basketballlegends.com; hoopdynasty.com,jerseyarena.com; jerseyoutlet.com; basketballlegends.com; hoopdynasty.com
+1,2,1015,0,,5,netculture.com; slamtech.com; slamsquad.com; jerseyoutlet.com; hoopquest.com,netculture.com; slamtech.com; slamsquad.com; jerseyoutlet.com; hoopquest.com
+2,1,299,0,,0,,
+2,2,272,0,,0,,
+3,1,411,0,,1,dazzledesigns.com,dazzledesigns.com
+3,2,501,0,,0,,
+4,1,364,0,,1,winelounge.com,winelounge.com
+4,2,272,0,,0,,
+5,1,573,0,,3,woofandwag.com; pawfectmatch.com; canineconnection.com,woofandwag.com; pawfectmatch.com; canineconnection.com
+5,2,286,0,,1,woofandwag.com,woofandwag.com
+6,1,361,0,,1,jetwp.com,jetwp.com
+6,2,336,0,,0,,
+7,1,277,0,,0,,
+7,2,375,0,,1,learnwiseai.com,learnwiseai.com
+8,1,300,0,,1,lenderhub.com,lenderhub.com
+8,2,335,0,,2,toollink.com; toolsavvy.com,toollink.com; toolsavvy.com
+9,1,341,0,,0,,
+9,2,389,0,,0,,
+10,1,644,0,,4,hydrawear.com; hydrasphere.com; fluidpath.com; hydrabliss.com,hydrawear.com; hydrasphere.com; fluidpath.com; hydrabliss.com
+10,2,415,0,,0,,
+1,3,280,0,,6,jerseyarena.com; jerseyoutlet.com; hoopdynasty.com; hoopstories.com; basketballglobal.com; jerseyfans.com,jerseyarena.com; jerseyoutlet.com; hoopdynasty.com; hoopstories.com; basketballglobal.com; jerseyfans.com
+1,4,406,0,,4,jerseyarena.com; hoopnews.com; basketball247.com; hoopquest.com,jerseyarena.com; hoopnews.com; basketball247.com; hoopquest.com
+1,5,337,0,,3,jerseygo.com; jerseyarena.com; jerseydelivery.com,jerseygo.com; jerseyarena.com; jerseydelivery.com
+1,6,318,1,jumphoop.com,5,hoopshop.com; networthy.com; hoopdynasty.com; jumphoop.com; basketballlegends.com,hoopshop.com; networthy.com; hoopdynasty.com; basketballlegends.com
+1,7,268,0,,5,hoopheroes.com; networthy.com; basketballlegends.com; netculture.com; jerseyarena.com,hoopheroes.com; networthy.com; basketballlegends.com; netculture.com; jerseyarena.com
+1,8,399,0,,3,networx.com; swishzone.com; hoopquest.com,networx.com; swishzone.com; hoopquest.com
+1,9,325,0,,3,hoophead.com; hoopdynasty.com; courthub.com,hoophead.com; hoopdynasty.com; courthub.com
+1,10,369,0,,5,hoopnews.com; hoopshop.com; hoopquest.com; jerseyoutlet.com; courtpress.com,hoopnews.com; hoopshop.com; hoopquest.com; jerseyoutlet.com; courtpress.com
+1,11,588,0,,5,hoopnews.com; jerseyarena.com; courtblog.com; courthub.com; courtloop.com,hoopnews.com; jerseyarena.com; courtblog.com; courthub.com; courtloop.com
+1,12,317,0,,3,hoophouse.com; netedge.com; netculture.com,hoophouse.com; netedge.com; netculture.com
+1,13,514,0,,1,jerseyarena.com,jerseyarena.com
+1,14,822,0,,2,jerseyarena.com; basketballlegends.com,jerseyarena.com; basketballlegends.com
+1,15,377,0,,2,hoopstars.com; hoopshop.com,hoopstars.com; hoopshop.com
+1,16,317,0,,2,netheads.com; jerseyarena.com,netheads.com; jerseyarena.com
+1,17,344,0,,2,jerseyarena.com; hoopquest.com,jerseyarena.com; hoopquest.com
+1,18,476,0,,6,hoopnews.com; jerseyoutlet.com; courthub.com; basketworks.com; courtguide.com; hoopco.com,hoopnews.com; jerseyoutlet.com; courthub.com; basketworks.com; courtguide.com; hoopco.com
+1,19,347,0,,3,jerseydelivery.com; jerseyoutlet.com; courtguide.com,jerseydelivery.com; jerseyoutlet.com; courtguide.com
+1,20,340,0,,2,jerseyoutlet.com; jerseyarena.com,jerseyoutlet.com; jerseyarena.com
+2,3,308,0,,3,elegantessentials.com; culturalconnection.com; charmingbeauty.com,elegantessentials.com; culturalconnection.com; charmingbeauty.com
+2,4,532,0,,0,,
+2,5,415,0,,1,silkhaven.com,silkhaven.com
+2,6,262,0,,0,,
+2,7,309,0,,0,,
+2,8,375,0,,2,fabulousfinds.com; chinesedestination.com,fabulousfinds.com; chinesedestination.com
+2,9,309,0,,0,,
+2,10,315,0,,2,lotusluxe.com; chicpanda.com,lotusluxe.com; chicpanda.com
+2,11,287,0,,2,heritageharvest.com; elegantessentials.com,heritageharvest.com; elegantessentials.com
+2,12,268,0,,0,,
+2,13,505,0,,2,silkysecrets.com; silkhaven.com,silkysecrets.com; silkhaven.com
+2,14,399,0,,0,,
+2,15,450,0,,1,sinoluxury.com,sinoluxury.com
+2,16,352,0,,0,,
+2,17,475,0,,0,,
+2,18,327,0,,0,,
+2,19,255,0,,1,luxuryoasis.com,luxuryoasis.com
+2,20,310,0,,2,embracechina.com; heritagecrafts.com,embracechina.com; heritagecrafts.com
+3,3,492,0,,0,,
+3,4,268,0,,2,artistictech.com; designandcraft.com,artistictech.com; designandcraft.com
+3,5,451,0,,0,,
+3,6,323,0,,0,,
+3,7,282,0,,1,designerdreams.com,designerdreams.com
+3,8,344,0,,0,,
+3,9,306,0,,0,,
+3,10,408,0,,2,creativesphere.com; designalchemy.com,creativesphere.com; designalchemy.com
+3,11,386,0,,0,,
+3,12,395,0,,0,,
+3,13,313,0,,0,,
+3,14,382,1,happycanvas.com,3,creativeuniverse.com; designmagic.com; happycanvas.com,creativeuniverse.com; designmagic.com
+3,15,392,0,,1,creativesphere.com,creativesphere.com
+3,16,357,0,,0,,
+3,17,327,0,,0,,
+3,18,358,0,,0,,
+3,19,289,0,,0,,
+3,20,383,0,,0,,
+4,3,277,0,,1,smartwines.com,smartwines.com
+4,4,810,0,,1,primowines.com,primowines.com
+4,5,284,0,,0,,
+4,6,317,0,,0,,
+4,7,266,0,,0,,
+4,8,379,1,premiumpour.com,5,decentwines.com; grapeexpectations.com; premiumpour.com; craftedwines.com; labelluxe.com,decentwines.com; grapeexpectations.com; craftedwines.com; labelluxe.com
+4,9,338,0,,0,,
+4,10,374,0,,2,chateauwines.com; winesbydesign.com,chateauwines.com; winesbydesign.com
+4,11,348,1,premiumpour.com,1,premiumpour.com,
+4,12,400,0,,1,craftedwines.com,craftedwines.com
+4,13,419,0,,0,,
+4,14,256,0,,1,craftedwines.com,craftedwines.com
+4,15,285,0,,0,,
+4,16,458,0,,0,,
+4,17,374,0,,1,bespokewines.com,bespokewines.com
+4,18,423,0,,1,chateauwines.com,chateauwines.com
+4,19,316,0,,1,chateauwines.com,chateauwines.com
+4,20,305,0,,2,grapeexpectations.com; smartwines.com,grapeexpectations.com; smartwines.com
+5,3,319,0,,2,barkmate.com; canineconnection.com,barkmate.com; canineconnection.com
+5,4,364,0,,2,pawfectmatch.com; puptalk.com,pawfectmatch.com; puptalk.com
+5,5,378,0,,1,pawfectmatch.com,pawfectmatch.com
+5,6,245,0,,3,furryfinder.com; woofandwag.com; barkmate.com,furryfinder.com; woofandwag.com; barkmate.com
+5,7,420,0,,3,pawfectmatch.com; canineconnection.com; barkmate.com,pawfectmatch.com; canineconnection.com; barkmate.com
+5,8,464,0,,1,pawfectmatch.com,pawfectmatch.com
+5,9,564,0,,2,pawfectmatch.com; woofandwag.com,pawfectmatch.com; woofandwag.com
+5,10,356,0,,1,puppyfriends.com,puppyfriends.com
+5,11,914,0,,4,pawfectmatch.com; woofandwag.com; heartpaws.com; barkgroup.com,pawfectmatch.com; woofandwag.com; heartpaws.com; barkgroup.com
+5,12,330,0,,1,pawfectmatch.com,pawfectmatch.com
+5,13,345,0,,1,dogdude.com,dogdude.com
+5,14,329,0,,0,,
+5,15,337,0,,3,woofandwag.com; canineconnection.com; barkmate.com,woofandwag.com; canineconnection.com; barkmate.com
+5,16,362,0,,1,woofandwag.com,woofandwag.com
+5,17,337,0,,1,barkmate.com,barkmate.com
+5,18,330,0,,4,pawfectmatch.com; canineconnection.com; pawhub.com; woofandwag.com,pawfectmatch.com; canineconnection.com; pawhub.com; woofandwag.com
+5,19,272,0,,3,pawfectmatch.com; canineconnection.com; barkmate.com,pawfectmatch.com; canineconnection.com; barkmate.com
+5,20,276,0,,3,woofandwag.com; canineconnection.com; pawhome.com,woofandwag.com; canineconnection.com; pawhome.com
+6,3,339,0,,0,,
+6,4,399,0,,0,,
+6,5,419,0,,1,lightningfastweb.com,lightningfastweb.com
+6,6,367,0,,0,,
+6,7,317,0,,0,,
+6,8,377,0,,1,wpgalaxy.com,wpgalaxy.com
+6,9,324,0,,0,,
+6,10,285,0,,0,,
+6,11,344,0,,0,,
+6,12,293,0,,1,rapidfirehost.com,rapidfirehost.com
+6,13,372,0,,0,,
+6,14,473,0,,0,,
+6,15,393,0,,1,jetwp.com,jetwp.com
+6,16,309,0,,0,,
+6,17,775,0,,0,,
+6,18,365,0,,0,,
+6,19,255,0,,0,,
+6,20,260,0,,0,,
+7,3,335,0,,1,learnwiseai.com,learnwiseai.com
+7,4,377,0,,1,tutortrek.com,tutortrek.com
+7,5,407,0,,0,,
+7,6,330,0,,3,eduquest.com; tutorwizard.com; learnwiseai.com,eduquest.com; tutorwizard.com; learnwiseai.com
+7,7,318,0,,2,connecteducation.com; tutorpath.com,connecteducation.com; tutorpath.com
+7,8,341,0,,1,learnwiseai.com,learnwiseai.com
+7,9,381,0,,2,ailearners.com; edufusion.com,ailearners.com; edufusion.com
+7,10,291,0,,1,learnwiseai.com,learnwiseai.com
+7,11,457,0,,2,learnwiseai.com; edurise.com,learnwiseai.com; edurise.com
+7,12,450,0,,3,learnwiseai.com; tutorpath.com; tutorgrid.com,learnwiseai.com; tutorpath.com; tutorgrid.com
+7,13,319,0,,1,learnwiseai.com,learnwiseai.com
+7,14,410,0,,1,learnwiseai.com,learnwiseai.com
+7,15,313,0,,0,,
+7,16,406,1,educationevolution.com,5,personalizedtutor.com; edufusion.com; educationevolution.com; tutortribe.com; learnwiseai.com,personalizedtutor.com; edufusion.com; tutortribe.com; learnwiseai.com
+7,17,484,0,,1,personalizedtutor.com,personalizedtutor.com
+7,18,332,0,,1,personalizedtutor.com,personalizedtutor.com
+7,19,329,0,,1,learnwiseai.com,learnwiseai.com
+7,20,478,0,,2,scholarsphere.com; learnwiseai.com,scholarsphere.com; learnwiseai.com
+8,3,459,0,,3,toolsavvy.com; toolnet.com; gearwave.com,toolsavvy.com; toolnet.com; gearwave.com
+8,4,379,1,toolshares.com,6,toolcloud.com; gearuni.com; sharingtools.com; toolunit.com; toolfind.com; toolshares.com,toolcloud.com; gearuni.com; sharingtools.com; toolunit.com; toolfind.com
+8,5,459,0,,3,toolsavvy.com; toolnet.com; toollink.com,toolsavvy.com; toolnet.com; toollink.com
+8,6,556,0,,5,tooldemand.com; toolsavvy.com; sharingtools.com; gearvibe.com; lendability.com,tooldemand.com; toolsavvy.com; sharingtools.com; gearvibe.com; lendability.com
+8,7,409,0,,4,toollink.com; tooltree.com; toolninja.com; gear2go.com,toollink.com; tooltree.com; toolninja.com; gear2go.com
+8,8,565,1,gearcart.com,7,toolcloud.com; toolnet.com; gearbay.com; toolfocus.com; usergear.com; toolsavvy.com; gearcart.com,toolcloud.com; toolnet.com; gearbay.com; toolfocus.com; usergear.com; toolsavvy.com
+8,9,460,0,,6,geekygear.com; toolsavvy.com; toolcrew.com; toollink.com; toolnet.com; gearunit.com,geekygear.com; toolsavvy.com; toolcrew.com; toollink.com; toolnet.com; gearunit.com
+8,10,334,0,,2,sharingtools.com; gearwave.com,sharingtools.com; gearwave.com
+8,11,285,0,,0,,
+8,12,344,0,,2,toolsavvy.com; getatool.com,toolsavvy.com; getatool.com
+8,13,473,0,,3,sharingtools.com; toolsavvy.com; toolcloud.com,sharingtools.com; toolsavvy.com; toolcloud.com
+8,14,360,0,,1,toollink.com,toollink.com
+8,15,327,0,,2,toolboard.com; gearwave.com,toolboard.com; gearwave.com
+8,16,377,0,,3,toollink.com; toolsavvy.com; letusshare.com,toollink.com; toolsavvy.com; letusshare.com
+8,17,357,0,,0,,
+8,18,393,0,,1,gearbay.com,gearbay.com
+8,19,340,0,,0,,
+8,20,321,0,,5,toolcloud.com; toollink.com; toolsupplier.com; gearunit.com; toolshark.com,toolcloud.com; toollink.com; toolsupplier.com; gearunit.com; toolshark.com
+9,3,410,0,,0,,
+9,4,450,0,,0,,
+9,5,271,0,,0,,
+9,6,366,0,,0,,
+9,7,335,0,,0,,
+9,8,321,0,,0,,
+9,9,331,0,,0,,
+9,10,365,0,,0,,
+9,11,284,0,,0,,
+9,12,452,0,,0,,
+9,13,351,0,,0,,
+9,14,404,0,,0,,
+9,15,417,0,,0,,
+9,16,361,0,,0,,
+9,17,334,0,,0,,
+9,18,390,0,,0,,
+9,19,341,0,,0,,
+9,20,244,0,,0,,
+10,3,610,0,,3,hydrawear.com; aquaalert.com; aquatide.com,hydrawear.com; aquaalert.com; aquatide.com
+10,4,319,0,,1,fluidpath.com,fluidpath.com
+10,5,382,0,,4,aquaapp.com; fluidwise.com; aquafield.com; fluidpath.com,aquaapp.com; fluidwise.com; aquafield.com; fluidpath.com
+10,6,579,0,,3,aquatide.com; aquaguide.com; aquanode.com,aquatide.com; aquaguide.com; aquanode.com
+10,7,377,0,,0,,
+10,8,629,0,,2,hydraguard.com; hydra360.com,hydraguard.com; hydra360.com
+10,9,257,0,,0,,
+10,10,362,0,,1,aquaholics.com,aquaholics.com
+10,11,314,0,,0,,
+10,12,358,0,,0,,
+10,13,401,0,,1,hydroclarity.com,hydroclarity.com
+10,14,329,0,,1,hydrawear.com,hydrawear.com
+10,15,303,0,,0,,
+10,16,347,0,,1,hydrasphere.com,hydrasphere.com
+10,17,284,0,,1,fluidwise.com,fluidwise.com
+10,18,919,0,,0,,
+10,19,337,0,,4,dailydrip.com; aquaalert.com; aquaexpert.com; aquaapp.com,dailydrip.com; aquaalert.com; aquaexpert.com; aquaapp.com
+10,20,341,0,,1,aquatrend.com,aquatrend.com

@@ -1,0 +1,29 @@
+method_a,method_b,blocks,wins_for_b,ties,wins_for_a,median_difference_b_minus_a,paired_rank_biserial_b_minus_a,wilcoxon_raw_p_value,caution,wilcoxon_holm_adjusted_p_value
+Cosine,MMR,110,55,4,51,0.5,0.0585434667607124,0.5956034686750185,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+Cosine,GPT-4o,110,67,1,42,1.0,0.22735613010842368,0.038310276024214975,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,0.9577569006053743
+Cosine,GPT-4o-mini,110,61,2,47,1.0,0.20319401970778117,0.06561352506920116,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+Cosine,GPT-4,110,61,6,43,1.0,0.3086080586080586,0.005983250818513123,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,0.1615477720998543
+Cosine,Llama 3.3 70B,110,62,5,43,1.0,0.231266846361186,0.03870214237704809,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,0.9577569006053743
+Cosine,Llama 3.2 1B,110,68,3,39,2.0,0.3430252682589131,0.001987697371847296,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,0.05565552641172429
+Cosine,Llama 3.2 3B,110,65,4,41,1.5,0.20225709751366602,0.06954703121678102,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+MMR,GPT-4o,110,59,5,46,1.0,0.14699011680143756,0.1886194018380194,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+MMR,GPT-4o-mini,110,62,1,47,1.0,0.1462885738115096,0.18250150375186758,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+MMR,GPT-4,110,62,4,44,1.0,0.20119908305413509,0.07063401927483134,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+MMR,Llama 3.3 70B,110,58,3,49,1.0,0.1353409484250606,0.22211967708494673,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+MMR,Llama 3.2 1B,110,62,3,45,1.0,0.2512980269989616,0.023500603843617802,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,0.6110156999340629
+MMR,Llama 3.2 3B,110,62,3,45,1.0,0.15178262374524057,0.17136418519078767,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o,GPT-4o-mini,110,59,2,49,1.0,-0.0006795786612300374,0.9950512650564449,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o,GPT-4,110,55,3,52,0.5,0.03997923156801662,0.7176817566200567,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o,Llama 3.3 70B,110,54,4,52,0.0,-0.006700758243695997,0.9520600330796181,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o,Llama 3.2 1B,110,56,3,51,1.0,0.13361024575977848,0.22793075925957773,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o,Llama 3.2 3B,110,56,3,51,1.0,0.0008653513326410523,0.993765749314996,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o-mini,GPT-4,110,59,1,50,1.0,0.05387823185988323,0.6233951608618769,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o-mini,Llama 3.3 70B,110,58,2,50,1.0,0.006455997281685355,0.9533412421155701,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o-mini,Llama 3.2 1B,110,55,4,51,0.5,0.1354258508199612,0.22398029620593385,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4o-mini,Llama 3.2 3B,110,48,4,58,-1.0,0.027332040204549463,0.806141930466612,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4,Llama 3.3 70B,110,49,2,59,-1.0,-0.06252123683316343,0.5691663714100057,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4,Llama 3.2 1B,110,57,5,48,1.0,0.07672955974842767,0.4924884099475205,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+GPT-4,Llama 3.2 3B,110,53,2,55,-0.5,-0.06812776078831125,0.536332147483408,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+Llama 3.3 70B,Llama 3.2 1B,110,60,2,48,1.0,0.17957866123003738,0.10027250308611732,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+Llama 3.3 70B,Llama 3.2 3B,110,54,7,49,0.0,-0.0007468259895444362,0.9947061474433622,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0
+Llama 3.2 1B,Llama 3.2 3B,110,43,9,58,-1.0,-0.1541448262473306,0.16999418430527613,Wilcoxon p-values are supplemental because blocks repeat within evaluator.,1.0

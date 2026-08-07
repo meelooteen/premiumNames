@@ -1,0 +1,24 @@
+{
+  "recorded_on": "2026-08-07",
+  "code_license": "MIT",
+  "data_and_documentation_license": "CC BY 4.0",
+  "artifacts": {
+    "revision_analysis_scripts": "public",
+    "original_namegenie_scripts": "private/hash only",
+    "prompt_templates_and_model_settings": "public",
+    "sample_inventory_30000": "public after redistribution rights are confirmed",
+    "full_inventory_697291": "private/hash only",
+    "generated_descriptions_for_sample": "public after redistribution rights are confirmed",
+    "sanitized_rankings_and_recommendation_lists": "public",
+    "deidentified_expert_evaluation_data": "public",
+    "deidentified_student_evaluation_data": "public",
+    "final_relevance_judgments": "public"
+  },
+  "excluded": [
+    "API credentials",
+    "raw debug logs",
+    "participant names or contact details",
+    "completed questionnaire scans",
+    "unrelated development code"
+  ]
+}

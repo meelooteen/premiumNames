@@ -1,0 +1,65 @@
+{
+  "source": "namegenie\\testData\\results.xlsx",
+  "evaluation_blocks": 110,
+  "evaluators": 22,
+  "blocks_per_evaluator": {
+    "minimum": 5,
+    "maximum": 5,
+    "distribution": {
+      "5": 22
+    }
+  },
+  "query_ids": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8",
+    "Q9",
+    "Q10",
+    "Q11"
+  ],
+  "query_block_counts": {
+    "Q1": 10,
+    "Q2": 10,
+    "Q3": 11,
+    "Q4": 9,
+    "Q5": 10,
+    "Q6": 12,
+    "Q7": 9,
+    "Q8": 10,
+    "Q9": 10,
+    "Q10": 9,
+    "Q11": 10
+  },
+  "method_columns_decoded": true,
+  "method_key": {
+    "1": "Cosine",
+    "2": "MMR",
+    "3": "GPT-4o",
+    "4": "GPT-4o-mini",
+    "5": "GPT-4",
+    "6": "Llama 3.3 70B",
+    "7": "Llama 3.2 1B",
+    "8": "Llama 3.2 3B"
+  },
+  "list_randomization": "confirmed by author; the workbook stores scores decoded to method identity",
+  "exact_duplicate_score_and_query_rows": 0,
+  "repeated_evaluator_query_assignments": [
+    {
+      "evaluator_id": "E05",
+      "query_id": "Q6",
+      "blocks": 2
+    },
+    {
+      "evaluator_id": "E08",
+      "query_id": "Q3",
+      "blocks": 2
+    }
+  ],
+  "interpretation_of_repeated_assignments": "Retained as observed allocation records. Repeated observations are clustered by evaluator; no data-entry error is presumed.",
+  "personal_information_in_release_outputs": false
+}

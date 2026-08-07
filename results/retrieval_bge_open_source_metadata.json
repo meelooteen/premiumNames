@@ -1,0 +1,21 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "library": "fastembed 0.4.2",
+  "documents": 30000,
+  "queries": 10,
+  "vector_dimensions": 384,
+  "missing_descriptions": [
+    "0uz.com"
+  ],
+  "missing_description_fallback": "raw domain-name string",
+  "query_instruction": "FastEmbed query_embed model-specific query processing",
+  "document_truncation": "model default maximum token length; longer descriptions are truncated",
+  "vector_source": "loaded cached revision vector file",
+  "model_load_seconds": 0.1471192000899464,
+  "document_embedding_seconds": null,
+  "raw_name_vector_source": "loaded cached revision vector file",
+  "raw_name_embedding_seconds": null,
+  "query_embedding_seconds": 0.3595800001639873,
+  "search_and_sensitivity_seconds": 1.595461399992928,
+  "paid_api_cost_usd": 0
+}

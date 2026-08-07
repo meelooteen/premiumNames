@@ -1,0 +1,10 @@
+stage,count
+API calls,200
+Candidates requested,100000
+Run-level unique parseable candidate occurrences,76260
+Globally unique parseable domain names,49175
+Repeated run-level candidate occurrences,27085
+"30,000-inventory hit occurrences",7
+"697,291-inventory hit occurrences",272
+"Unique 30,000-inventory matched names",6
+"Unique 697,291-inventory matched names",144

@@ -1,0 +1,33 @@
+{
+  "api_calls": 200,
+  "queries": 10,
+  "runs_per_query": 20,
+  "requested_candidates": 100000,
+  "run_level_unique_parseable_candidate_occurrences": 76260,
+  "globally_unique_parseable_domain_names": 49175,
+  "denominator_definition": "The hit-rate denominator is the sum of names made unique within each API response. The same name generated in two different calls contributes two candidate occurrences.",
+  "token_accounting": {
+    "saved_api_usage_objects": false,
+    "input_content_tokens": 29120,
+    "estimated_chat_message_overhead_tokens": 1800,
+    "estimated_total_input_tokens": 30920,
+    "output_tokens": 454914,
+    "output_characters": 1729975,
+    "pricing_usd_per_million": {
+      "input": 0.15,
+      "output": 0.6
+    },
+    "reconstructed_total_cost_usd": 0.27758639999999996,
+    "cost_per_run_level_unique_candidate_occurrence_usd": 3.6399999999999995e-06
+  },
+  "complete_gpt_4o_mini_search_cost": {
+    "mean_query_expansion_input_tokens": 88.6,
+    "mean_query_expansion_output_tokens": 171.1,
+    "mean_query_expansion_cost_usd": 0.00011594999999999999,
+    "mean_query_embedding_tokens": 172.2,
+    "mean_query_embedding_cost_usd": 2.2386e-05,
+    "gpt_4o_mini_reranking_cost_usd": 0.00073155,
+    "total_cost_per_search_usd": 0.0008698859999999999
+  },
+  "wording_requirement": "Use 'run-level unique parseable candidate occurrences', not '76,260 globally unique names'. Describe token totals as reconstructed from preserved prompts and outputs."
+}

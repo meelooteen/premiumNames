@@ -1,0 +1,72 @@
+[
+  {
+    "source": "namegenie/1-cleaning-data.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 1032,
+    "sha256": "b47152473a9ec73abbb841c58bc7c429d9d87638145eba8bd818720a68f252bc"
+  },
+  {
+    "source": "namegenie/2-generate-documents.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 2926,
+    "sha256": "bf4aed92a43ae4016544c526d090d0d28f5661f2b50fd736b2aa067393d05027"
+  },
+  {
+    "source": "namegenie/3-send-batches.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 4228,
+    "sha256": "a760c909bf6a0f5529b208f64890a814d47247a69defffca5b916b7a63a6c1ac"
+  },
+  {
+    "source": "namegenie/4-retrieve-batches.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 3795,
+    "sha256": "02ec4ba773c64d04b43648eddab1971ccada15e1a617a65bdb7671bb357cf090"
+  },
+  {
+    "source": "namegenie/5-create-FAISS-vectors.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 3046,
+    "sha256": "7be17aa979f2463d239d96cc6bf91e8ae69b0ab6926ab0070254e342a29725ac"
+  },
+  {
+    "source": "namegenie/6-query.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 14009,
+    "sha256": "60f2f84ba39abdc3ec6c7e7b3f27e82b14a5090395ecbc17178ad1333baefcca"
+  },
+  {
+    "source": "namegenie/7-multiquery.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 15862,
+    "sha256": "e46aa75a505d6179eb9a73bb43c9ff1dcc17241c635cb4c8e2ca868bee01e769"
+  },
+  {
+    "source": "generation_filter_efficiency_experiment.py",
+    "status": "private/hash only",
+    "reason": "Original development code is not part of the public curated reproduction package.",
+    "bytes": 14647,
+    "sha256": "8580c817f01b9bca7e4b48c17c98a4b5273afed029744c4284ad00eb5adcb50c"
+  },
+  {
+    "source": "namegenie/domains_clean.csv",
+    "status": "private/hash only",
+    "reason": "Marketplace-scale inventory is not redistributable through this package.",
+    "bytes": 9360241,
+    "sha256": "ba0ab1b2a4b24b4ca35a78330198fa1db3698e27825710fcb700234f35f511b1"
+  },
+  {
+    "source": "namegenie/domains_sample.csv",
+    "status": "private/hash only",
+    "reason": "Redistribution rights have not yet been confirmed.",
+    "bytes": 432661,
+    "sha256": "2d800d73b129f3b769380382e1a505fb3d6e2710c8b59529b140b78b9aa2fe07"
+  }
+]

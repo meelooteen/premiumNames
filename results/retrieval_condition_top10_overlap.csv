@@ -1,0 +1,61 @@
+query_id,condition,top10_overlap_with_historical_openai_complete,top10_jaccard_with_historical_openai_complete
+Q1,BGE expanded descriptions + expanded query,6,0.42857142857142855
+Q1,BGE expanded descriptions + original query,6,0.42857142857142855
+Q1,BGE raw domain names + expanded query,3,0.17647058823529413
+Q1,BGE raw domain names + original query,3,0.17647058823529413
+Q1,BM25 expanded descriptions + original query,7,0.5384615384615384
+Q1,BM25 raw domain names + original query,2,0.1111111111111111
+Q10,BGE expanded descriptions + expanded query,7,0.5384615384615384
+Q10,BGE expanded descriptions + original query,6,0.42857142857142855
+Q10,BGE raw domain names + expanded query,3,0.17647058823529413
+Q10,BGE raw domain names + original query,3,0.17647058823529413
+Q10,BM25 expanded descriptions + original query,3,0.17647058823529413
+Q10,BM25 raw domain names + original query,0,0.0
+Q2,BGE expanded descriptions + expanded query,2,0.1111111111111111
+Q2,BGE expanded descriptions + original query,3,0.17647058823529413
+Q2,BGE raw domain names + expanded query,1,0.05263157894736842
+Q2,BGE raw domain names + original query,1,0.05263157894736842
+Q2,BM25 expanded descriptions + original query,0,0.0
+Q2,BM25 raw domain names + original query,0,0.0
+Q3,BGE expanded descriptions + expanded query,0,0.0
+Q3,BGE expanded descriptions + original query,2,0.1111111111111111
+Q3,BGE raw domain names + expanded query,0,0.0
+Q3,BGE raw domain names + original query,1,0.05263157894736842
+Q3,BM25 expanded descriptions + original query,0,0.0
+Q3,BM25 raw domain names + original query,0,0.0
+Q4,BGE expanded descriptions + expanded query,4,0.25
+Q4,BGE expanded descriptions + original query,1,0.05263157894736842
+Q4,BGE raw domain names + expanded query,3,0.17647058823529413
+Q4,BGE raw domain names + original query,2,0.1111111111111111
+Q4,BM25 expanded descriptions + original query,0,0.0
+Q4,BM25 raw domain names + original query,0,0.0
+Q5,BGE expanded descriptions + expanded query,6,0.42857142857142855
+Q5,BGE expanded descriptions + original query,5,0.3333333333333333
+Q5,BGE raw domain names + expanded query,5,0.3333333333333333
+Q5,BGE raw domain names + original query,4,0.25
+Q5,BM25 expanded descriptions + original query,2,0.1111111111111111
+Q5,BM25 raw domain names + original query,0,0.0
+Q6,BGE expanded descriptions + expanded query,6,0.42857142857142855
+Q6,BGE expanded descriptions + original query,6,0.42857142857142855
+Q6,BGE raw domain names + expanded query,4,0.25
+Q6,BGE raw domain names + original query,5,0.3333333333333333
+Q6,BM25 expanded descriptions + original query,4,0.25
+Q6,BM25 raw domain names + original query,0,0.0
+Q7,BGE expanded descriptions + expanded query,2,0.1111111111111111
+Q7,BGE expanded descriptions + original query,1,0.05263157894736842
+Q7,BGE raw domain names + expanded query,3,0.17647058823529413
+Q7,BGE raw domain names + original query,2,0.1111111111111111
+Q7,BM25 expanded descriptions + original query,4,0.25
+Q7,BM25 raw domain names + original query,0,0.0
+Q8,BGE expanded descriptions + expanded query,4,0.25
+Q8,BGE expanded descriptions + original query,5,0.3333333333333333
+Q8,BGE raw domain names + expanded query,1,0.05263157894736842
+Q8,BGE raw domain names + original query,2,0.1111111111111111
+Q8,BM25 expanded descriptions + original query,1,0.05263157894736842
+Q8,BM25 raw domain names + original query,0,0.0
+Q9,BGE expanded descriptions + expanded query,4,0.25
+Q9,BGE expanded descriptions + original query,5,0.3333333333333333
+Q9,BGE raw domain names + expanded query,2,0.1111111111111111
+Q9,BGE raw domain names + original query,2,0.1111111111111111
+Q9,BM25 expanded descriptions + original query,2,0.1111111111111111
+Q9,BM25 raw domain names + original query,0,0.0

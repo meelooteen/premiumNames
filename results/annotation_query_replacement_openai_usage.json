@@ -1,0 +1,17 @@
+{
+  "completed_at_utc": "2026-08-07T09:49:12.664946+00:00",
+  "reason": "The Chinese-diaspora retail scenario was replaced before completion of the new candidate-level relevance assessment because non-Chinese-speaking assessors required translation to judge many candidate names.",
+  "target_query_id": "Q2",
+  "source_expert_query_id": "Q11",
+  "original_query": "A mobile repair service for household items like furniture, appliances, and electronics. Skilled technicians visit customers at home, providing quick, affordable repairs to extend the lifespan of belongings. This reduces waste, promotes sustainability, and caters to busy individuals or those without easy access to repair shops.",
+  "expanded_query": "Our mobile repair service specializes in the repair of a wide range of household items, including furniture, appliances, and electronics, ensuring that your beloved belongings can be restored to their original functionality without the hassle of transporting them to a repair shop. Our team consists of skilled technicians who are trained to visit customers at their homes, providing efficient and affordable repair solutions tailored to meet the unique needs of each individual. By opting for our service, you not only save time but also contribute to reducing waste and promoting sustainability, as we help extend the lifespan of your possessions. This service is particularly beneficial for busy individuals, families, and those who may have limited access to traditional repair facilities. With our commitment to quality and customer satisfaction, we aim to make the repair process as convenient and effective as possible, allowing you to enjoy your items for years to come.",
+  "expansion_model": "gpt-4o-mini",
+  "expansion_temperature": 0.7,
+  "expansion_max_tokens": 500,
+  "embedding_model": "text-embedding-3-large",
+  "expansion_prompt_tokens": 103,
+  "expansion_completion_tokens": 167,
+  "embedding_input_tokens": 224,
+  "actual_cost_usd": 0.00014476999999999998,
+  "credentials_stored": false
+}

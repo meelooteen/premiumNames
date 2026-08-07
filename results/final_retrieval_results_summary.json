@@ -1,0 +1,37 @@
+{
+  "annotation": {
+    "completed_at_utc": "2026-08-07T12:54:09.158929+00:00",
+    "frozen_pool_pairs": 1044,
+    "matching_independent_scores_accepted": 623,
+    "disagreements_resolved": 421,
+    "ordinal_krippendorff_alpha_before_adjudication": 0.5806292586459614,
+    "final_score_counts": {
+      "0": 509,
+      "1": 271,
+      "2": 264
+    },
+    "resolved_to_industry_employee_score": 220,
+    "resolved_to_author_score": 171,
+    "resolved_to_intermediate_score": 30,
+    "all_evaluated_top_10_candidates_judged": true,
+    "annotation_pool_changed_after_issue": false
+  },
+  "metric_interpretation": {
+    "ndcg_at_10_and_precision_at_10": "Exact for the frozen pool because every evaluated top-10 candidate was judged.",
+    "pooled_map_and_relative_recall": "Pool-based metrics over judged candidates; they are not exhaustive recall over the full inventory."
+  },
+  "primary_findings": {
+    "highest_mean_top_10_condition": "OpenAI complete cosine retrieval",
+    "highest_mean_ndcg_at_10": 0.7914546054277297,
+    "highest_mean_precision_at_10": 0.94,
+    "openai_vs_bge_complete_ndcg_holm_adjusted_p": 0.60546875,
+    "bge_complete_relative_recall_at_100": 0.6681789428312361,
+    "bge_complete_relative_recall_at_200": 0.7869708736453493
+  },
+  "interpretive_limits": [
+    "There are ten computational query scenarios.",
+    "Do not interpret nonsignificant differences as proof of equivalence.",
+    "Do not call pooled relative recall exhaustive inventory recall.",
+    "The historical participant studies rated complete recommendation lists; the new judgments evaluate individual retrieved candidates."
+  ]
+}

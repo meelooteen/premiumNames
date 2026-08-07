@@ -1,0 +1,6 @@
+metric,comparison,mean_difference,paired_effect_dz,paired_bootstrap_95_ci_low,paired_bootstrap_95_ci_high,exact_sign_flip_raw_p_value,holm_adjusted_p_value
+nDCG@10,BGE expanded descriptions + expanded query minus OpenAI complete cosine retrieval,-0.1210599666150795,-0.679541498469256,-0.228931592508386,-0.0203904287355262,0.060546875,0.60546875
+nDCG@10,BGE expanded descriptions + original query minus BGE raw domain names + original query,0.1256526875847249,0.6572498770161065,0.0152031458459532,0.2416114423689773,0.06640625,0.60546875
+nDCG@10,BGE expanded descriptions + expanded query minus BGE expanded descriptions + original query,0.0523594694394542,0.5756671621283651,-0.0025663344554083,0.1054851777801164,0.099609375,0.60546875
+nDCG@10,BGE expanded descriptions + expanded query minus BGE raw domain names + original query,0.1780121570241791,1.5362579921455697,0.113076681162669,0.2474415248688889,0.001953125,0.041015625
+nDCG@10,BM25 expanded descriptions + original query minus BM25 raw domain names + original query,0.3971710428045628,1.6471220957255843,0.2544308232543206,0.5384339727802575,0.001953125,0.041015625

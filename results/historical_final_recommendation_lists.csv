@@ -1,0 +1,801 @@
+query_id,method,rank,domain_name,source_log
+Q1,Cosine,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,2,bball360.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,3,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,4,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,5,hoopbags.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,6,buyjersey.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,7,basketball.ch,20250123_212745_retrieval_output.txt
+Q1,Cosine,8,luckynba.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,9,hoopsqueens.com,20250123_212745_retrieval_output.txt
+Q1,Cosine,10,hooprecords.com,20250123_212745_retrieval_output.txt
+Q1,MMR,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,MMR,2,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,MMR,3,bball360.com,20250123_212745_retrieval_output.txt
+Q1,MMR,4,hoopbags.com,20250123_212745_retrieval_output.txt
+Q1,MMR,5,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,MMR,6,basketball.ch,20250123_212745_retrieval_output.txt
+Q1,MMR,7,news.jewelry,20250123_212745_retrieval_output.txt
+Q1,MMR,8,buyjersey.com,20250123_212745_retrieval_output.txt
+Q1,MMR,9,luckynba.com,20250123_212745_retrieval_output.txt
+Q1,MMR,10,courtwear.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,2,bball360.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,3,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,4,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,5,hoopsqueens.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,6,nbadrafts.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,7,jumphoop.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,8,courtwear.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,9,sportsus.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o,10,sports60.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,2,bball360.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,3,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,4,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,5,buyjersey.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,6,luckynba.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,7,hoopsqueens.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,8,nbadrafts.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,9,kickjerseys.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4o-mini,10,courtwear.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,2,bball360.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,3,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,4,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,5,hoopbags.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,6,buyjersey.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,7,basketball.ch,20250123_212745_retrieval_output.txt
+Q1,GPT-4,8,luckynba.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,9,hoopsqueens.com,20250123_212745_retrieval_output.txt
+Q1,GPT-4,10,hooprecords.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,2,bball360.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,3,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,4,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,5,hoopbags.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,6,buyjersey.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,7,luckynba.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,8,hoopsqueens.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,9,hooprecords.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.3 70B,10,nbadrafts.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,2,bball360.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,3,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,4,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,5,hoopbags.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,6,buyjersey.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,7,basketball.ch,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,8,luckynba.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,9,hoopsqueens.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 1B,10,hooprecords.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,1,basketball-jerseys.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,2,bball360.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,3,nbaaction.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,4,basketstats.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,5,hoopbags.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,6,buyjersey.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,7,luckynba.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,8,hoopsqueens.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,9,hooprecords.com,20250123_212745_retrieval_output.txt
+Q1,Llama 3.2 3B,10,nbadrafts.com,20250123_212745_retrieval_output.txt
+Q2,Cosine,1,xiaocangpin.com,20250123_212941_retrieval_output.txt
+Q2,Cosine,2,worldstore.cn,20250123_212941_retrieval_output.txt
+Q2,Cosine,3,zhongyingbao.com,20250123_212941_retrieval_output.txt
+Q2,Cosine,4,chinarn.com,20250123_212941_retrieval_output.txt
+Q2,Cosine,5,onyxchina.com,20250123_212941_retrieval_output.txt
+Q2,Cosine,6,chinacre.com,20250123_212941_retrieval_output.txt
+Q2,Cosine,7,diamondstore.cn,20250123_212941_retrieval_output.txt
+Q2,Cosine,8,taotiemall.com,20250123_212941_retrieval_output.txt
+Q2,Cosine,9,theworldstore.com,20250123_212941_retrieval_output.txt
+Q2,Cosine,10,taomall.com,20250123_212941_retrieval_output.txt
+Q2,MMR,1,xiaocangpin.com,20250123_212941_retrieval_output.txt
+Q2,MMR,2,irishstore.com,20250123_212941_retrieval_output.txt
+Q2,MMR,3,chinesefranchises.com,20250123_212941_retrieval_output.txt
+Q2,MMR,4,worldstore.cn,20250123_212941_retrieval_output.txt
+Q2,MMR,5,pandaapparel.com,20250123_212941_retrieval_output.txt
+Q2,MMR,6,taotiemall.com,20250123_212941_retrieval_output.txt
+Q2,MMR,7,chinarn.com,20250123_212941_retrieval_output.txt
+Q2,MMR,8,shoplili.com,20250123_212941_retrieval_output.txt
+Q2,MMR,9,elephantshop.com,20250123_212941_retrieval_output.txt
+Q2,MMR,10,diamondstore.cn,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,1,theworldstore.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,2,chinesefranchises.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,3,chinarich.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,4,shopwithtaobao.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,5,sinojewel.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,6,china4you.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,7,chinesea.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,8,shangyongbao.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,9,ilovechina.cn,20250123_212941_retrieval_output.txt
+Q2,GPT-4o,10,dreammall.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,1,xiaocangpin.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,2,diamondstore.cn,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,3,onyxchina.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,4,sinojewel.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,5,beautyessentials.cn,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,6,chinacre.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,7,shouhouhao.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,8,daraz.cn,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,9,hongbeibao.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4o-mini,10,taomall.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,1,worldstore.cn,20250123_212941_retrieval_output.txt
+Q2,GPT-4,2,onyxchina.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,3,diamondstore.cn,20250123_212941_retrieval_output.txt
+Q2,GPT-4,4,theworldstore.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,5,shopwithtaobao.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,6,cnstyle.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,7,chinesefranchises.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,8,china4you.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,9,sinojewel.com,20250123_212941_retrieval_output.txt
+Q2,GPT-4,10,hychinese.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,1,chinarn.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,2,chinezinha.com.br,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,3,chinaroundup.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,4,chinesefranchises.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,5,china4you.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,6,sinojewel.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,7,chinamkj.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,8,chinaunion.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,9,ilovechina.cn,20250123_212941_retrieval_output.txt
+Q2,Llama 3.3 70B,10,hychinese.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,1,chinarn.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,2,chinarich.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,3,chinesea.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,4,chinezinha.com.br,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,5,ilovechina.cn,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,6,china4you.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,7,chinesefranchises.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,8,sinojewel.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,9,zhongyingbao.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 1B,10,xiaocangpin.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,1,chinarn.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,2,chinarich.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,3,chinesea.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,4,chinezinha.com.br,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,5,china4you.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,6,chinesefranchises.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,7,sinojewel.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,8,zhongyingbao.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,9,hongbeibao.com,20250123_212941_retrieval_output.txt
+Q2,Llama 3.2 3B,10,zhongcang.com,20250123_212941_retrieval_output.txt
+Q3,Cosine,1,ansagency.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,2,videosoftware.co.uk,20250123_213209_retrieval_output.txt
+Q3,Cosine,3,weysoft.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,4,agencyhere.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,5,swiftdevelopment.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,6,creatiogroup.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,7,devilsoft.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,8,webbstudios.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,9,azcreative.com,20250123_213209_retrieval_output.txt
+Q3,Cosine,10,somedev.com,20250123_213209_retrieval_output.txt
+Q3,MMR,1,ansagency.com,20250123_213209_retrieval_output.txt
+Q3,MMR,2,videosoftware.co.uk,20250123_213209_retrieval_output.txt
+Q3,MMR,3,swiftdevelopment.com,20250123_213209_retrieval_output.txt
+Q3,MMR,4,cactuscreative.com,20250123_213209_retrieval_output.txt
+Q3,MMR,5,gameino.com,20250123_213209_retrieval_output.txt
+Q3,MMR,6,storyboardai.com,20250123_213209_retrieval_output.txt
+Q3,MMR,7,brillworxproductions.com,20250123_213209_retrieval_output.txt
+Q3,MMR,8,weysoft.com,20250123_213209_retrieval_output.txt
+Q3,MMR,9,dynamicstuff.com,20250123_213209_retrieval_output.txt
+Q3,MMR,10,yoyoagents.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,1,swiftdevelopment.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,2,creatiogroup.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,3,novaagency.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,4,forgegames.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,5,visusoft.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,6,dynamicstuff.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,7,creativescape.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,8,studioar.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,9,devfolio.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o,10,storyboardai.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,1,novaagency.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,2,dynamicstuff.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,3,pixelcove.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,4,animazion.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,5,brightgames.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,6,playtech.ai,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,7,forgegames.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,8,studioar.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,9,web3daw.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4o-mini,10,imagry.ai,20250123_213209_retrieval_output.txt
+Q3,GPT-4,1,creatiogroup.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,2,swiftdevelopment.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,3,webbstudios.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,4,azcreative.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,5,somedev.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,6,gdstudios.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,7,visusoft.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,8,dynamicstuff.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,9,amigostudios.com,20250123_213209_retrieval_output.txt
+Q3,GPT-4,10,adobeflex.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,1,creatiogroup.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,2,azcreative.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,3,cactuscreative.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,4,creativescape.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,5,crearty.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,6,devfolio.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,7,ideavi.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,8,ideasfirm.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,9,adastrastudio.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.3 70B,10,pixiestudios.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,1,creatiogroup.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,2,azcreative.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,3,cactuscreative.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,4,creativescape.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,5,crearty.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,6,beamstudios.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,7,adastrastudio.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,8,pixiestudios.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,9,ideahq.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 1B,10,divinestudio.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,1,azcreative.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,2,creatiogroup.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,3,cactuscreative.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,4,brillworxproductions.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,5,creativescape.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,6,propelagency.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,7,ideahq.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,8,nashagency.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,9,adastrastudio.com,20250123_213209_retrieval_output.txt
+Q3,Llama 3.2 3B,10,pixelcove.com,20250123_213209_retrieval_output.txt
+Q4,Cosine,1,rarest.wine,20250123_214606_retrieval_output.txt
+Q4,Cosine,2,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,3,internetwinecellar.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,4,asapwines.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,5,rivierawines.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,6,designerwine.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,7,minewine.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,8,avenuewine.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,9,wineetc.com,20250123_214606_retrieval_output.txt
+Q4,Cosine,10,wine2die4.com,20250123_214606_retrieval_output.txt
+Q4,MMR,1,rarest.wine,20250123_214606_retrieval_output.txt
+Q4,MMR,2,classystore.com,20250123_214606_retrieval_output.txt
+Q4,MMR,3,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,MMR,4,pubstore.com,20250123_214606_retrieval_output.txt
+Q4,MMR,5,alcoholdrink.com,20250123_214606_retrieval_output.txt
+Q4,MMR,6,asapwines.com,20250123_214606_retrieval_output.txt
+Q4,MMR,7,wine.marketing,20250123_214606_retrieval_output.txt
+Q4,MMR,8,premiumpour.com,20250123_214606_retrieval_output.txt
+Q4,MMR,9,avenuewine.com,20250123_214606_retrieval_output.txt
+Q4,MMR,10,rivierawines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,1,rarest.wine,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,2,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,3,internetwinecellar.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,4,designerwine.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,5,wineetc.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,6,wine2die4.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,7,wineonly.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,8,premiumpour.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,9,vinebars.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o,10,valleyvino.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,1,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,2,vinebars.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,3,wineetc.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,4,fairwine.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,5,winespain.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,6,designerwine.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,7,vinewines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,8,eurekawines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,9,fallwine.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4o-mini,10,wineryevent.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,1,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,2,internetwinecellar.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,3,asapwines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,4,rivierawines.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,5,avenuewine.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,6,wineetc.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,7,fairwine.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,8,wineonly.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,9,premiumpour.com,20250123_214606_retrieval_output.txt
+Q4,GPT-4,10,vinebars.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,1,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,2,internetwinecellar.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,3,rivierawines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,4,designerwine.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,5,wineetc.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,6,wineonly.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,7,vinewines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,8,winerytimes.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,9,eurekawines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.3 70B,10,valleyvino.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,1,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,2,internetwinecellar.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,3,rivierawines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,4,designerwine.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,5,wineetc.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,6,wineonly.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,7,vinotas.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,8,vinewines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,9,winerytimes.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 1B,10,eurekawines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,1,worldclasswines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,2,internetwinecellar.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,3,designerwine.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,4,wineetc.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,5,wineonly.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,6,vinewines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,7,winerytimes.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,8,eurekawines.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,9,valleyvino.com,20250123_214606_retrieval_output.txt
+Q4,Llama 3.2 3B,10,vinepro.com,20250123_214606_retrieval_output.txt
+Q5,Cosine,1,puplinks.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,2,mydogs.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,3,doggiediary.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,4,doggypaws.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,5,dogbank.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,6,pawsbuddy.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,7,hobbydogs.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,8,joinpet.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,9,pawslover.com,20250123_214852_retrieval_output.txt
+Q5,Cosine,10,dogestack.com,20250123_214852_retrieval_output.txt
+Q5,MMR,1,puplinks.com,20250123_214852_retrieval_output.txt
+Q5,MMR,2,mydogs.com,20250123_214852_retrieval_output.txt
+Q5,MMR,3,doggiediary.com,20250123_214852_retrieval_output.txt
+Q5,MMR,4,joinpet.com,20250123_214852_retrieval_output.txt
+Q5,MMR,5,dogbank.com,20250123_214852_retrieval_output.txt
+Q5,MMR,6,doggypaws.com,20250123_214852_retrieval_output.txt
+Q5,MMR,7,furryfeed.com,20250123_214852_retrieval_output.txt
+Q5,MMR,8,dogestack.com,20250123_214852_retrieval_output.txt
+Q5,MMR,9,barkmore.com,20250123_214852_retrieval_output.txt
+Q5,MMR,10,hobbydogs.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,1,doggiediary.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,2,doggypaws.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,3,pawsbuddy.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,4,pawslover.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,5,alldogs.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,6,dogshero.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,7,barkmore.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,8,furryfeed.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,9,homebark.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o,10,dogmother.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,1,doggiediary.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,2,dogbank.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,3,pawsbuddy.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,4,pawslover.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,5,alldogs.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,6,dogshero.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,7,barkmore.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,8,joinpet.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,9,doggysuite.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4o-mini,10,ruffnready.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,1,mydogs.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,2,doggiediary.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,3,doggypaws.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,4,pawsbuddy.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,5,hobbydogs.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,6,joinpet.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,7,pawslover.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,8,dogshero.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,9,barkmore.com,20250123_214852_retrieval_output.txt
+Q5,GPT-4,10,petzpals.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,1,mydogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,2,dogshero.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,3,pawsbuddy.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,4,pawslover.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,5,alldogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,6,hobbydogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,7,dogbike.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,8,puplinks.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,9,pethomes.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.3 70B,10,petsvillage.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,1,mydogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,2,dogshero.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,3,alldogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,4,pawslover.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,5,dogbank.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,6,puplinks.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,7,pawsbuddy.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,8,petconnect.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,9,dogswork.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 1B,10,dogmother.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,1,mydogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,2,dogshero.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,3,alldogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,4,pawslover.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,5,puplinks.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,6,pawsbuddy.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,7,hobbydogs.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,8,joinpet.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,9,petconnect.com,20250123_214852_retrieval_output.txt
+Q5,Llama 3.2 3B,10,helpingpaws.com,20250123_214852_retrieval_output.txt
+Q6,Cosine,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,2,host4you.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,3,righthost.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,4,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,5,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,6,wehosp.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,7,redhost.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,8,hosttoday.com,20250123_215628_retrieval_output.txt
+Q6,Cosine,9,webhost4life.net,20250123_215628_retrieval_output.txt
+Q6,Cosine,10,hostadvisor.com,20250123_215628_retrieval_output.txt
+Q6,MMR,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,MMR,2,wehosp.com,20250123_215628_retrieval_output.txt
+Q6,MMR,3,host4you.com,20250123_215628_retrieval_output.txt
+Q6,MMR,4,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,MMR,5,türkiyehosting.com,20250123_215628_retrieval_output.txt
+Q6,MMR,6,webpim.com,20250123_215628_retrieval_output.txt
+Q6,MMR,7,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,MMR,8,weprez.com,20250123_215628_retrieval_output.txt
+Q6,MMR,9,indiahost.com,20250123_215628_retrieval_output.txt
+Q6,MMR,10,righthost.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,2,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,3,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,4,hostadvisor.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,5,cloudhostingai.xyz,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,6,roxhost.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,7,vpscode.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,8,webpim.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,9,hostalert.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o,10,managedclouds.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,2,hostadvisor.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,3,hostgoal.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,4,hosthere.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,5,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,6,webhost4life.net,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,7,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,8,weprez.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,9,whichweb.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4o-mini,10,hostdemo.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,2,host4you.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,3,righthost.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,4,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,5,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,6,redhost.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,7,hosttoday.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,8,webhost4life.net,20250123_215628_retrieval_output.txt
+Q6,GPT-4,9,hostadvisor.com,20250123_215628_retrieval_output.txt
+Q6,GPT-4,10,serverprovider.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,2,host4you.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,3,righthost.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,4,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,5,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,6,hostadvisor.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,7,hosttoday.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,8,webhost4life.net,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,9,wordcamp-switzerland.ch,20250123_215628_retrieval_output.txt
+Q6,Llama 3.3 70B,10,hostgoal.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,2,host4you.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,3,righthost.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,4,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,5,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,6,hostadvisor.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,7,webhost4life.net,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,8,hosttoday.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,9,hosthere.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 1B,10,hostmag.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,1,bestwebhosting.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,2,host4you.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,3,righthost.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,4,webhost360.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,5,wpshow.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,6,hostadvisor.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,7,webhost4life.net,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,8,hosttoday.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,9,hosthere.com,20250123_215628_retrieval_output.txt
+Q6,Llama 3.2 3B,10,serverprovider.com,20250123_215628_retrieval_output.txt
+Q7,Cosine,1,tutoredge.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,2,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,3,tuterz.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,4,collegetutoring.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,5,geektutor.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,6,tutornyc.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,7,progtutor.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,8,tutbird.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,9,tuitionprograms.com,20250123_215946_retrieval_output.txt
+Q7,Cosine,10,teacheroncall.com,20250123_215946_retrieval_output.txt
+Q7,MMR,1,tutoredge.com,20250123_215946_retrieval_output.txt
+Q7,MMR,2,progtutor.com,20250123_215946_retrieval_output.txt
+Q7,MMR,3,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,MMR,4,tuterz.com,20250123_215946_retrieval_output.txt
+Q7,MMR,5,edpuzzles.com,20250123_215946_retrieval_output.txt
+Q7,MMR,6,tuitionprograms.com,20250123_215946_retrieval_output.txt
+Q7,MMR,7,teachaman.com,20250123_215946_retrieval_output.txt
+Q7,MMR,8,personalisedlearning.com,20250123_215946_retrieval_output.txt
+Q7,MMR,9,mathtrainers.com,20250123_215946_retrieval_output.txt
+Q7,MMR,10,teacheroncall.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,1,tutoredge.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,2,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,3,collegetutoring.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,4,geektutor.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,5,progtutor.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,6,tutornyc.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,7,teacheroncall.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,8,personalisedlearning.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,9,testbuddy.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o,10,dynamiceducation.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,1,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,2,collegetutoring.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,3,tutornyc.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,4,personalisedlearning.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,5,edutarget.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,6,teacheroncall.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,7,dynamiceducation.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,8,smarttutorials.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,9,teachuniverse.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4o-mini,10,studyyeah.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,1,tutoredge.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,2,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,3,tuterz.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,4,collegetutoring.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,5,progtutor.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,6,tuitionprograms.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,7,teacheroncall.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,8,personalisedlearning.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,9,edutarget.com,20250123_215946_retrieval_output.txt
+Q7,GPT-4,10,eduexpert.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,1,tutoredge.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,2,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,3,collegetutoring.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,4,geektutor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,5,tutornyc.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,6,progtutor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,7,teacheroncall.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,8,mathtrainers.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,9,mathmentor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.3 70B,10,videoclassroom.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,1,tutoredge.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,2,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,3,collegetutoring.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,4,geektutor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,5,tutornyc.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,6,progtutor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,7,mathtrainers.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,8,personalisedlearning.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,9,edutarget.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 1B,10,eduexpert.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,1,tutoredge.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,2,tutorsmart.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,3,collegetutoring.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,4,geektutor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,5,tutornyc.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,6,progtutor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,7,teacheroncall.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,8,mathtrainers.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,9,mathmentor.com,20250123_215946_retrieval_output.txt
+Q7,Llama 3.2 3B,10,dynamiceducation.com,20250123_215946_retrieval_output.txt
+Q8,Cosine,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,Cosine,2,productrental.com,20250123_220025_retrieval_output.txt
+Q8,Cosine,3,i.rentals,20250123_220025_retrieval_output.txt
+Q8,Cosine,4,rent4all.com,20250123_220025_retrieval_output.txt
+Q8,Cosine,5,homeowners.app,20250123_220025_retrieval_output.txt
+Q8,Cosine,6,pagerent.com,20250123_220025_retrieval_output.txt
+Q8,Cosine,7,toolmob.com,20250123_220025_retrieval_output.txt
+Q8,Cosine,8,rentalseeking.com,20250123_220025_retrieval_output.txt
+Q8,Cosine,9,swapbar.com,20250123_220025_retrieval_output.txt
+Q8,Cosine,10,thingsbank.com,20250123_220025_retrieval_output.txt
+Q8,MMR,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,MMR,2,i.rentals,20250123_220025_retrieval_output.txt
+Q8,MMR,3,homeowners.app,20250123_220025_retrieval_output.txt
+Q8,MMR,4,productrental.com,20250123_220025_retrieval_output.txt
+Q8,MMR,5,swapbar.com,20250123_220025_retrieval_output.txt
+Q8,MMR,6,thingsbank.com,20250123_220025_retrieval_output.txt
+Q8,MMR,7,rent4all.com,20250123_220025_retrieval_output.txt
+Q8,MMR,8,curbfinder.com,20250123_220025_retrieval_output.txt
+Q8,MMR,9,recancel.com,20250123_220025_retrieval_output.txt
+Q8,MMR,10,simplylisting.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,2,toolmob.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,3,thingsbank.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,4,tools360.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,5,toolsware.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,6,heavyequipmentrentals.net,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,7,toolhook.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,8,usitoo.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,9,rentshops.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o,10,hirebigstuff.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,2,toolmob.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,3,tools360.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,4,toolsware.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,5,toolhook.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,6,thingsbank.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,7,thingswap.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,8,usitoo.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,9,hirebigstuff.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4o-mini,10,equiptrade.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,2,productrental.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,3,i.rentals,20250123_220025_retrieval_output.txt
+Q8,GPT-4,4,rent4all.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,5,toolmob.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,6,rentalseeking.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,7,tools360.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,8,toolsware.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,9,renterest.com,20250123_220025_retrieval_output.txt
+Q8,GPT-4,10,rentinghere.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,2,productrental.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,3,rent4all.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,4,toolmob.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,5,tools360.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,6,toolhook.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,7,usitoo.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,8,leaflend.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,9,toolkiosk.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.3 70B,10,locatools.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,2,toolmob.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,3,tools360.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,4,toolhook.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,5,bauertools.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,6,truetools.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,7,toolkiosk.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,8,locatools.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,9,padtool.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 1B,10,toolsguru.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,1,toolshares.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,2,toolmob.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,3,tools360.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,4,toolhook.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,5,bauertools.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,6,truetools.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,7,toolkiosk.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,8,locatools.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,9,padtool.com,20250123_220025_retrieval_output.txt
+Q8,Llama 3.2 3B,10,toolsguru.com,20250123_220025_retrieval_output.txt
+Q9,Cosine,1,lessfood.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,2,foodinitiative.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,3,foodmend.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,4,hungercorp.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,5,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,6,foodwhere.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,7,mealrack.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,8,foodscany.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,9,servewith.com,20250123_220216_retrieval_output.txt
+Q9,Cosine,10,simpleproduce.com,20250123_220216_retrieval_output.txt
+Q9,MMR,1,lessfood.com,20250123_220216_retrieval_output.txt
+Q9,MMR,2,foodinitiative.com,20250123_220216_retrieval_output.txt
+Q9,MMR,3,foodmend.com,20250123_220216_retrieval_output.txt
+Q9,MMR,4,hungercorp.com,20250123_220216_retrieval_output.txt
+Q9,MMR,5,foodwhere.com,20250123_220216_retrieval_output.txt
+Q9,MMR,6,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,MMR,7,mealrack.com,20250123_220216_retrieval_output.txt
+Q9,MMR,8,weeklyhero.com,20250123_220216_retrieval_output.txt
+Q9,MMR,9,teamnosh.com,20250123_220216_retrieval_output.txt
+Q9,MMR,10,servewith.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,1,foodinitiative.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,2,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,3,servewith.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,4,feedafrica.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,5,worldwasteproject.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,6,urbanfood.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,7,onerecycle.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,8,ourfarmer.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,9,reuse.co,20250123_220216_retrieval_output.txt
+Q9,GPT-4o,10,donotwaste.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,1,hungercorp.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,2,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,3,foodwhere.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,4,worldwasteproject.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,5,feedafrica.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,6,donotwaste.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,7,foodark.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,8,servewith.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,9,mealrack.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4o-mini,10,mealplace.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,1,foodinitiative.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,2,hungercorp.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,3,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,4,mealrack.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,5,feedafrica.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,6,prepmeals.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,7,worldwasteproject.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,8,donotwaste.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,9,solutionfoods.com,20250123_220216_retrieval_output.txt
+Q9,GPT-4,10,reapurpose.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,1,foodinitiative.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,2,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,3,worldwasteproject.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,4,donotwaste.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,5,hatewaste.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,6,foodark.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,7,solutionfoods.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,8,reapurpose.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,9,foodmend.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.3 70B,10,lessfood.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,1,foodinitiative.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,2,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,3,servewith.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,4,foodark.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,5,worldwasteproject.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,6,donotwaste.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,7,reuse.co,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,8,solutionfoods.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,9,reapurpose.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 1B,10,foodcoach.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,1,foodinitiative.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,2,feedthepeople.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,3,worldwasteproject.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,4,donotwaste.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,5,hatewaste.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,6,reuse.co,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,7,comprecycle.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,8,trirecycle.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,9,onerecycle.com,20250123_220216_retrieval_output.txt
+Q9,Llama 3.2 3B,10,recyceln.ai,20250123_220216_retrieval_output.txt
+Q10,Cosine,1,watercaddie.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,2,bodytracker.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,3,sweatrater.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,4,vitahydrate.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,5,wristscanner.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,6,alertness.ai,20250123_220622_retrieval_output.txt
+Q10,Cosine,7,urineai.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,8,healthsensors.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,9,h2rz.com,20250123_220622_retrieval_output.txt
+Q10,Cosine,10,hydroserum.com,20250123_220622_retrieval_output.txt
+Q10,MMR,1,watercaddie.com,20250123_220622_retrieval_output.txt
+Q10,MMR,2,bodytracker.com,20250123_220622_retrieval_output.txt
+Q10,MMR,3,alertness.ai,20250123_220622_retrieval_output.txt
+Q10,MMR,4,sweatrater.com,20250123_220622_retrieval_output.txt
+Q10,MMR,5,wristscanner.com,20250123_220622_retrieval_output.txt
+Q10,MMR,6,urineai.com,20250123_220622_retrieval_output.txt
+Q10,MMR,7,hydrotech.ai,20250123_220622_retrieval_output.txt
+Q10,MMR,8,wellwager.com,20250123_220622_retrieval_output.txt
+Q10,MMR,9,hydroserum.com,20250123_220622_retrieval_output.txt
+Q10,MMR,10,faceband.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,1,vitahydrate.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,2,healthsensors.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,3,hydrotech.ai,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,4,fitdrink.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,5,workout.ai,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,6,alkaline.ai,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,7,iotsmartwatches.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,8,wikifit.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,9,aifitin.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o,10,wellhero.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,1,hydrotech.ai,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,2,healthsensors.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,3,vitahydrate.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,4,hydrowin.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,5,sweatdate.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,6,hydrafeed.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,7,alertness.ai,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,8,moistaf.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,9,h2rz.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4o-mini,10,healthkit.cn,20250123_220622_retrieval_output.txt
+Q10,GPT-4,1,watercaddie.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4,2,vitahydrate.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4,3,healthsensors.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4,4,h2rz.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4,5,hydroserum.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4,6,hydrotech.ai,20250123_220622_retrieval_output.txt
+Q10,GPT-4,7,watered.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4,8,fitdrink.com,20250123_220622_retrieval_output.txt
+Q10,GPT-4,9,workout.ai,20250123_220622_retrieval_output.txt
+Q10,GPT-4,10,alkaline.ai,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,1,watercaddie.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,2,hydroderma.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,3,hydrategas.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,4,h2odesign.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,5,sweatrater.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,6,bodytracker.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,7,vitahydrate.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,8,healthsensors.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,9,hydrotech.ai,20250123_220622_retrieval_output.txt
+Q10,Llama 3.3 70B,10,fitdrink.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,1,watercaddie.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,2,sweatrater.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,3,vitahydrate.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,4,hydroderma.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,5,fitdrink.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,6,hydrotech.ai,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,7,healthsensors.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,8,h2rz.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,9,hydrashave.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 1B,10,aquafia.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,1,watercaddie.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,2,hydrotech.ai,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,3,healthsensors.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,4,hydroderma.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,5,fitdrink.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,6,heattracking.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,7,vitalpatch.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,8,hydrowin.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,9,aquafia.com,20250123_220622_retrieval_output.txt
+Q10,Llama 3.2 3B,10,hydrategas.com,20250123_220622_retrieval_output.txt

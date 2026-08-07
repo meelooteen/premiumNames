@@ -1,0 +1,2641 @@
+evaluator_id,evaluation_block,query_id,method_number,method,metric,score
+E01,1,Q5,1,Cosine,ordinal,2.0
+E01,1,Q5,1,Cosine,relevance,5.0
+E01,1,Q5,1,Cosine,variety,8.0
+E01,1,Q5,2,MMR,ordinal,4.0
+E01,1,Q5,2,MMR,relevance,6.0
+E01,1,Q5,2,MMR,variety,9.0
+E01,1,Q5,3,GPT-4o,ordinal,1.0
+E01,1,Q5,3,GPT-4o,relevance,5.0
+E01,1,Q5,3,GPT-4o,variety,7.0
+E01,1,Q5,4,GPT-4o-mini,ordinal,8.0
+E01,1,Q5,4,GPT-4o-mini,relevance,10.0
+E01,1,Q5,4,GPT-4o-mini,variety,9.0
+E01,1,Q5,5,GPT-4,ordinal,3.0
+E01,1,Q5,5,GPT-4,relevance,6.0
+E01,1,Q5,5,GPT-4,variety,6.0
+E01,1,Q5,6,Llama 3.3 70B,ordinal,5.0
+E01,1,Q5,6,Llama 3.3 70B,relevance,7.0
+E01,1,Q5,6,Llama 3.3 70B,variety,9.0
+E01,1,Q5,7,Llama 3.2 1B,ordinal,6.0
+E01,1,Q5,7,Llama 3.2 1B,relevance,7.0
+E01,1,Q5,7,Llama 3.2 1B,variety,8.0
+E01,1,Q5,8,Llama 3.2 3B,ordinal,7.0
+E01,1,Q5,8,Llama 3.2 3B,relevance,10.0
+E01,1,Q5,8,Llama 3.2 3B,variety,6.0
+E01,2,Q3,1,Cosine,ordinal,2.0
+E01,2,Q3,1,Cosine,relevance,6.0
+E01,2,Q3,1,Cosine,variety,10.0
+E01,2,Q3,2,MMR,ordinal,7.0
+E01,2,Q3,2,MMR,relevance,8.0
+E01,2,Q3,2,MMR,variety,10.0
+E01,2,Q3,3,GPT-4o,ordinal,3.0
+E01,2,Q3,3,GPT-4o,relevance,5.0
+E01,2,Q3,3,GPT-4o,variety,9.0
+E01,2,Q3,4,GPT-4o-mini,ordinal,1.0
+E01,2,Q3,4,GPT-4o-mini,relevance,6.0
+E01,2,Q3,4,GPT-4o-mini,variety,9.0
+E01,2,Q3,5,GPT-4,ordinal,8.0
+E01,2,Q3,5,GPT-4,relevance,10.0
+E01,2,Q3,5,GPT-4,variety,7.0
+E01,2,Q3,6,Llama 3.3 70B,ordinal,5.0
+E01,2,Q3,6,Llama 3.3 70B,relevance,6.0
+E01,2,Q3,6,Llama 3.3 70B,variety,6.0
+E01,2,Q3,7,Llama 3.2 1B,ordinal,6.0
+E01,2,Q3,7,Llama 3.2 1B,relevance,4.0
+E01,2,Q3,7,Llama 3.2 1B,variety,8.0
+E01,2,Q3,8,Llama 3.2 3B,ordinal,4.0
+E01,2,Q3,8,Llama 3.2 3B,relevance,5.0
+E01,2,Q3,8,Llama 3.2 3B,variety,8.0
+E01,3,Q8,1,Cosine,ordinal,1.0
+E01,3,Q8,1,Cosine,relevance,7.0
+E01,3,Q8,1,Cosine,variety,7.0
+E01,3,Q8,2,MMR,ordinal,4.0
+E01,3,Q8,2,MMR,relevance,7.0
+E01,3,Q8,2,MMR,variety,6.0
+E01,3,Q8,3,GPT-4o,ordinal,5.0
+E01,3,Q8,3,GPT-4o,relevance,8.0
+E01,3,Q8,3,GPT-4o,variety,8.0
+E01,3,Q8,4,GPT-4o-mini,ordinal,7.0
+E01,3,Q8,4,GPT-4o-mini,relevance,9.0
+E01,3,Q8,4,GPT-4o-mini,variety,9.0
+E01,3,Q8,5,GPT-4,ordinal,3.0
+E01,3,Q8,5,GPT-4,relevance,8.0
+E01,3,Q8,5,GPT-4,variety,9.0
+E01,3,Q8,6,Llama 3.3 70B,ordinal,2.0
+E01,3,Q8,6,Llama 3.3 70B,relevance,8.0
+E01,3,Q8,6,Llama 3.3 70B,variety,9.0
+E01,3,Q8,7,Llama 3.2 1B,ordinal,8.0
+E01,3,Q8,7,Llama 3.2 1B,relevance,9.0
+E01,3,Q8,7,Llama 3.2 1B,variety,10.0
+E01,3,Q8,8,Llama 3.2 3B,ordinal,6.0
+E01,3,Q8,8,Llama 3.2 3B,relevance,7.0
+E01,3,Q8,8,Llama 3.2 3B,variety,10.0
+E01,4,Q6,1,Cosine,ordinal,5.0
+E01,4,Q6,1,Cosine,relevance,7.0
+E01,4,Q6,1,Cosine,variety,5.0
+E01,4,Q6,2,MMR,ordinal,6.0
+E01,4,Q6,2,MMR,relevance,8.0
+E01,4,Q6,2,MMR,variety,6.0
+E01,4,Q6,3,GPT-4o,ordinal,2.0
+E01,4,Q6,3,GPT-4o,relevance,6.0
+E01,4,Q6,3,GPT-4o,variety,7.0
+E01,4,Q6,4,GPT-4o-mini,ordinal,1.0
+E01,4,Q6,4,GPT-4o-mini,relevance,7.0
+E01,4,Q6,4,GPT-4o-mini,variety,9.0
+E01,4,Q6,5,GPT-4,ordinal,3.0
+E01,4,Q6,5,GPT-4,relevance,7.0
+E01,4,Q6,5,GPT-4,variety,8.0
+E01,4,Q6,6,Llama 3.3 70B,ordinal,7.0
+E01,4,Q6,6,Llama 3.3 70B,relevance,8.0
+E01,4,Q6,6,Llama 3.3 70B,variety,6.0
+E01,4,Q6,7,Llama 3.2 1B,ordinal,8.0
+E01,4,Q6,7,Llama 3.2 1B,relevance,9.0
+E01,4,Q6,7,Llama 3.2 1B,variety,8.0
+E01,4,Q6,8,Llama 3.2 3B,ordinal,4.0
+E01,4,Q6,8,Llama 3.2 3B,relevance,7.0
+E01,4,Q6,8,Llama 3.2 3B,variety,6.0
+E01,5,Q7,1,Cosine,ordinal,6.0
+E01,5,Q7,1,Cosine,relevance,7.0
+E01,5,Q7,1,Cosine,variety,9.0
+E01,5,Q7,2,MMR,ordinal,7.0
+E01,5,Q7,2,MMR,relevance,7.0
+E01,5,Q7,2,MMR,variety,10.0
+E01,5,Q7,3,GPT-4o,ordinal,8.0
+E01,5,Q7,3,GPT-4o,relevance,6.0
+E01,5,Q7,3,GPT-4o,variety,8.0
+E01,5,Q7,4,GPT-4o-mini,ordinal,3.0
+E01,5,Q7,4,GPT-4o-mini,relevance,6.0
+E01,5,Q7,4,GPT-4o-mini,variety,5.0
+E01,5,Q7,5,GPT-4,ordinal,5.0
+E01,5,Q7,5,GPT-4,relevance,8.0
+E01,5,Q7,5,GPT-4,variety,5.0
+E01,5,Q7,6,Llama 3.3 70B,ordinal,2.0
+E01,5,Q7,6,Llama 3.3 70B,relevance,8.0
+E01,5,Q7,6,Llama 3.3 70B,variety,6.0
+E01,5,Q7,7,Llama 3.2 1B,ordinal,1.0
+E01,5,Q7,7,Llama 3.2 1B,relevance,7.0
+E01,5,Q7,7,Llama 3.2 1B,variety,4.0
+E01,5,Q7,8,Llama 3.2 3B,ordinal,1.0
+E01,5,Q7,8,Llama 3.2 3B,relevance,7.0
+E01,5,Q7,8,Llama 3.2 3B,variety,4.0
+E02,6,Q8,1,Cosine,ordinal,2.0
+E02,6,Q8,1,Cosine,relevance,5.0
+E02,6,Q8,1,Cosine,variety,9.0
+E02,6,Q8,2,MMR,ordinal,1.0
+E02,6,Q8,2,MMR,relevance,7.0
+E02,6,Q8,2,MMR,variety,8.0
+E02,6,Q8,3,GPT-4o,ordinal,4.0
+E02,6,Q8,3,GPT-4o,relevance,4.0
+E02,6,Q8,3,GPT-4o,variety,9.0
+E02,6,Q8,4,GPT-4o-mini,ordinal,6.0
+E02,6,Q8,4,GPT-4o-mini,relevance,7.0
+E02,6,Q8,4,GPT-4o-mini,variety,8.0
+E02,6,Q8,5,GPT-4,ordinal,3.0
+E02,6,Q8,5,GPT-4,relevance,6.0
+E02,6,Q8,5,GPT-4,variety,10.0
+E02,6,Q8,6,Llama 3.3 70B,ordinal,7.0
+E02,6,Q8,6,Llama 3.3 70B,relevance,6.0
+E02,6,Q8,6,Llama 3.3 70B,variety,8.0
+E02,6,Q8,7,Llama 3.2 1B,ordinal,8.0
+E02,6,Q8,7,Llama 3.2 1B,relevance,9.0
+E02,6,Q8,7,Llama 3.2 1B,variety,10.0
+E02,6,Q8,8,Llama 3.2 3B,ordinal,5.0
+E02,6,Q8,8,Llama 3.2 3B,relevance,5.0
+E02,6,Q8,8,Llama 3.2 3B,variety,10.0
+E02,7,Q4,1,Cosine,ordinal,3.0
+E02,7,Q4,1,Cosine,relevance,10.0
+E02,7,Q4,1,Cosine,variety,10.0
+E02,7,Q4,2,MMR,ordinal,1.0
+E02,7,Q4,2,MMR,relevance,2.0
+E02,7,Q4,2,MMR,variety,10.0
+E02,7,Q4,3,GPT-4o,ordinal,4.0
+E02,7,Q4,3,GPT-4o,relevance,8.0
+E02,7,Q4,3,GPT-4o,variety,10.0
+E02,7,Q4,4,GPT-4o-mini,ordinal,2.0
+E02,7,Q4,4,GPT-4o-mini,relevance,2.0
+E02,7,Q4,4,GPT-4o-mini,variety,8.0
+E02,7,Q4,5,GPT-4,ordinal,5.0
+E02,7,Q4,5,GPT-4,relevance,6.0
+E02,7,Q4,5,GPT-4,variety,10.0
+E02,7,Q4,6,Llama 3.3 70B,ordinal,8.0
+E02,7,Q4,6,Llama 3.3 70B,relevance,6.0
+E02,7,Q4,6,Llama 3.3 70B,variety,10.0
+E02,7,Q4,7,Llama 3.2 1B,ordinal,7.0
+E02,7,Q4,7,Llama 3.2 1B,relevance,6.0
+E02,7,Q4,7,Llama 3.2 1B,variety,8.0
+E02,7,Q4,8,Llama 3.2 3B,ordinal,6.0
+E02,7,Q4,8,Llama 3.2 3B,relevance,7.0
+E02,7,Q4,8,Llama 3.2 3B,variety,9.0
+E02,8,Q1,1,Cosine,ordinal,8.0
+E02,8,Q1,1,Cosine,relevance,10.0
+E02,8,Q1,1,Cosine,variety,10.0
+E02,8,Q1,2,MMR,ordinal,6.0
+E02,8,Q1,2,MMR,relevance,8.0
+E02,8,Q1,2,MMR,variety,10.0
+E02,8,Q1,3,GPT-4o,ordinal,1.0
+E02,8,Q1,3,GPT-4o,relevance,8.0
+E02,8,Q1,3,GPT-4o,variety,10.0
+E02,8,Q1,4,GPT-4o-mini,ordinal,2.0
+E02,8,Q1,4,GPT-4o-mini,relevance,5.0
+E02,8,Q1,4,GPT-4o-mini,variety,10.0
+E02,8,Q1,5,GPT-4,ordinal,7.0
+E02,8,Q1,5,GPT-4,relevance,9.0
+E02,8,Q1,5,GPT-4,variety,9.0
+E02,8,Q1,6,Llama 3.3 70B,ordinal,4.0
+E02,8,Q1,6,Llama 3.3 70B,relevance,6.0
+E02,8,Q1,6,Llama 3.3 70B,variety,10.0
+E02,8,Q1,7,Llama 3.2 1B,ordinal,5.0
+E02,8,Q1,7,Llama 3.2 1B,relevance,9.0
+E02,8,Q1,7,Llama 3.2 1B,variety,9.0
+E02,8,Q1,8,Llama 3.2 3B,ordinal,4.0
+E02,8,Q1,8,Llama 3.2 3B,relevance,6.0
+E02,8,Q1,8,Llama 3.2 3B,variety,10.0
+E02,9,Q3,1,Cosine,ordinal,1.0
+E02,9,Q3,1,Cosine,relevance,8.0
+E02,9,Q3,1,Cosine,variety,10.0
+E02,9,Q3,2,MMR,ordinal,4.0
+E02,9,Q3,2,MMR,relevance,7.0
+E02,9,Q3,2,MMR,variety,10.0
+E02,9,Q3,3,GPT-4o,ordinal,3.0
+E02,9,Q3,3,GPT-4o,relevance,9.0
+E02,9,Q3,3,GPT-4o,variety,10.0
+E02,9,Q3,4,GPT-4o-mini,ordinal,1.0
+E02,9,Q3,4,GPT-4o-mini,relevance,6.0
+E02,9,Q3,4,GPT-4o-mini,variety,10.0
+E02,9,Q3,5,GPT-4,ordinal,7.0
+E02,9,Q3,5,GPT-4,relevance,10.0
+E02,9,Q3,5,GPT-4,variety,10.0
+E02,9,Q3,6,Llama 3.3 70B,ordinal,5.0
+E02,9,Q3,6,Llama 3.3 70B,relevance,9.0
+E02,9,Q3,6,Llama 3.3 70B,variety,10.0
+E02,9,Q3,7,Llama 3.2 1B,ordinal,6.0
+E02,9,Q3,7,Llama 3.2 1B,relevance,10.0
+E02,9,Q3,7,Llama 3.2 1B,variety,10.0
+E02,9,Q3,8,Llama 3.2 3B,ordinal,8.0
+E02,9,Q3,8,Llama 3.2 3B,relevance,10.0
+E02,9,Q3,8,Llama 3.2 3B,variety,10.0
+E02,10,Q9,1,Cosine,ordinal,2.0
+E02,10,Q9,1,Cosine,relevance,8.0
+E02,10,Q9,1,Cosine,variety,8.0
+E02,10,Q9,2,MMR,ordinal,1.0
+E02,10,Q9,2,MMR,relevance,3.0
+E02,10,Q9,2,MMR,variety,9.0
+E02,10,Q9,3,GPT-4o,ordinal,3.0
+E02,10,Q9,3,GPT-4o,relevance,7.0
+E02,10,Q9,3,GPT-4o,variety,9.0
+E02,10,Q9,4,GPT-4o-mini,ordinal,6.0
+E02,10,Q9,4,GPT-4o-mini,relevance,8.0
+E02,10,Q9,4,GPT-4o-mini,variety,10.0
+E02,10,Q9,5,GPT-4,ordinal,7.0
+E02,10,Q9,5,GPT-4,relevance,8.0
+E02,10,Q9,5,GPT-4,variety,10.0
+E02,10,Q9,6,Llama 3.3 70B,ordinal,4.0
+E02,10,Q9,6,Llama 3.3 70B,relevance,7.0
+E02,10,Q9,6,Llama 3.3 70B,variety,7.0
+E02,10,Q9,7,Llama 3.2 1B,ordinal,5.0
+E02,10,Q9,7,Llama 3.2 1B,relevance,4.0
+E02,10,Q9,7,Llama 3.2 1B,variety,9.0
+E02,10,Q9,8,Llama 3.2 3B,ordinal,8.0
+E02,10,Q9,8,Llama 3.2 3B,relevance,9.0
+E02,10,Q9,8,Llama 3.2 3B,variety,10.0
+E03,11,Q6,1,Cosine,ordinal,4.0
+E03,11,Q6,1,Cosine,relevance,9.0
+E03,11,Q6,1,Cosine,variety,6.0
+E03,11,Q6,2,MMR,ordinal,5.0
+E03,11,Q6,2,MMR,relevance,9.0
+E03,11,Q6,2,MMR,variety,7.0
+E03,11,Q6,3,GPT-4o,ordinal,6.0
+E03,11,Q6,3,GPT-4o,relevance,10.0
+E03,11,Q6,3,GPT-4o,variety,8.0
+E03,11,Q6,4,GPT-4o-mini,ordinal,7.0
+E03,11,Q6,4,GPT-4o-mini,relevance,10.0
+E03,11,Q6,4,GPT-4o-mini,variety,9.0
+E03,11,Q6,5,GPT-4,ordinal,6.0
+E03,11,Q6,5,GPT-4,relevance,10.0
+E03,11,Q6,5,GPT-4,variety,8.0
+E03,11,Q6,6,Llama 3.3 70B,ordinal,7.0
+E03,11,Q6,6,Llama 3.3 70B,relevance,10.0
+E03,11,Q6,6,Llama 3.3 70B,variety,9.0
+E03,11,Q6,7,Llama 3.2 1B,ordinal,8.0
+E03,11,Q6,7,Llama 3.2 1B,relevance,10.0
+E03,11,Q6,7,Llama 3.2 1B,variety,10.0
+E03,11,Q6,8,Llama 3.2 3B,ordinal,7.0
+E03,11,Q6,8,Llama 3.2 3B,relevance,10.0
+E03,11,Q6,8,Llama 3.2 3B,variety,9.0
+E03,12,Q5,1,Cosine,ordinal,5.0
+E03,12,Q5,1,Cosine,relevance,10.0
+E03,12,Q5,1,Cosine,variety,8.0
+E03,12,Q5,2,MMR,ordinal,5.0
+E03,12,Q5,2,MMR,relevance,10.0
+E03,12,Q5,2,MMR,variety,8.0
+E03,12,Q5,3,GPT-4o,ordinal,7.0
+E03,12,Q5,3,GPT-4o,relevance,10.0
+E03,12,Q5,3,GPT-4o,variety,9.0
+E03,12,Q5,4,GPT-4o-mini,ordinal,8.0
+E03,12,Q5,4,GPT-4o-mini,relevance,9.0
+E03,12,Q5,4,GPT-4o-mini,variety,9.0
+E03,12,Q5,5,GPT-4,ordinal,7.0
+E03,12,Q5,5,GPT-4,relevance,9.0
+E03,12,Q5,5,GPT-4,variety,10.0
+E03,12,Q5,6,Llama 3.3 70B,ordinal,6.0
+E03,12,Q5,6,Llama 3.3 70B,relevance,8.0
+E03,12,Q5,6,Llama 3.3 70B,variety,9.0
+E03,12,Q5,7,Llama 3.2 1B,ordinal,8.0
+E03,12,Q5,7,Llama 3.2 1B,relevance,10.0
+E03,12,Q5,7,Llama 3.2 1B,variety,8.0
+E03,12,Q5,8,Llama 3.2 3B,ordinal,8.0
+E03,12,Q5,8,Llama 3.2 3B,relevance,9.0
+E03,12,Q5,8,Llama 3.2 3B,variety,9.0
+E03,13,Q4,1,Cosine,ordinal,7.0
+E03,13,Q4,1,Cosine,relevance,9.0
+E03,13,Q4,1,Cosine,variety,9.0
+E03,13,Q4,2,MMR,ordinal,7.0
+E03,13,Q4,2,MMR,relevance,8.0
+E03,13,Q4,2,MMR,variety,10.0
+E03,13,Q4,3,GPT-4o,ordinal,6.0
+E03,13,Q4,3,GPT-4o,relevance,9.0
+E03,13,Q4,3,GPT-4o,variety,8.0
+E03,13,Q4,4,GPT-4o-mini,ordinal,8.0
+E03,13,Q4,4,GPT-4o-mini,relevance,10.0
+E03,13,Q4,4,GPT-4o-mini,variety,9.0
+E03,13,Q4,5,GPT-4,ordinal,8.0
+E03,13,Q4,5,GPT-4,relevance,10.0
+E03,13,Q4,5,GPT-4,variety,9.0
+E03,13,Q4,6,Llama 3.3 70B,ordinal,7.0
+E03,13,Q4,6,Llama 3.3 70B,relevance,10.0
+E03,13,Q4,6,Llama 3.3 70B,variety,8.0
+E03,13,Q4,7,Llama 3.2 1B,ordinal,5.0
+E03,13,Q4,7,Llama 3.2 1B,relevance,10.0
+E03,13,Q4,7,Llama 3.2 1B,variety,7.0
+E03,13,Q4,8,Llama 3.2 3B,ordinal,7.0
+E03,13,Q4,8,Llama 3.2 3B,relevance,10.0
+E03,13,Q4,8,Llama 3.2 3B,variety,8.0
+E03,14,Q11,1,Cosine,ordinal,7.0
+E03,14,Q11,1,Cosine,relevance,10.0
+E03,14,Q11,1,Cosine,variety,8.0
+E03,14,Q11,2,MMR,ordinal,8.0
+E03,14,Q11,2,MMR,relevance,9.0
+E03,14,Q11,2,MMR,variety,10.0
+E03,14,Q11,3,GPT-4o,ordinal,6.0
+E03,14,Q11,3,GPT-4o,relevance,7.0
+E03,14,Q11,3,GPT-4o,variety,9.0
+E03,14,Q11,4,GPT-4o-mini,ordinal,6.0
+E03,14,Q11,4,GPT-4o-mini,relevance,7.0
+E03,14,Q11,4,GPT-4o-mini,variety,9.0
+E03,14,Q11,5,GPT-4,ordinal,5.0
+E03,14,Q11,5,GPT-4,relevance,6.0
+E03,14,Q11,5,GPT-4,variety,9.0
+E03,14,Q11,6,Llama 3.3 70B,ordinal,5.0
+E03,14,Q11,6,Llama 3.3 70B,relevance,6.0
+E03,14,Q11,6,Llama 3.3 70B,variety,9.0
+E03,14,Q11,7,Llama 3.2 1B,ordinal,4.0
+E03,14,Q11,7,Llama 3.2 1B,relevance,5.0
+E03,14,Q11,7,Llama 3.2 1B,variety,7.0
+E03,14,Q11,8,Llama 3.2 3B,ordinal,3.0
+E03,14,Q11,8,Llama 3.2 3B,relevance,5.0
+E03,14,Q11,8,Llama 3.2 3B,variety,6.0
+E03,15,Q10,1,Cosine,ordinal,5.0
+E03,15,Q10,1,Cosine,relevance,8.0
+E03,15,Q10,1,Cosine,variety,10.0
+E03,15,Q10,2,MMR,ordinal,5.0
+E03,15,Q10,2,MMR,relevance,8.0
+E03,15,Q10,2,MMR,variety,10.0
+E03,15,Q10,3,GPT-4o,ordinal,7.0
+E03,15,Q10,3,GPT-4o,relevance,9.0
+E03,15,Q10,3,GPT-4o,variety,10.0
+E03,15,Q10,4,GPT-4o-mini,ordinal,7.0
+E03,15,Q10,4,GPT-4o-mini,relevance,9.0
+E03,15,Q10,4,GPT-4o-mini,variety,10.0
+E03,15,Q10,5,GPT-4,ordinal,8.0
+E03,15,Q10,5,GPT-4,relevance,10.0
+E03,15,Q10,5,GPT-4,variety,10.0
+E03,15,Q10,6,Llama 3.3 70B,ordinal,5.0
+E03,15,Q10,6,Llama 3.3 70B,relevance,8.0
+E03,15,Q10,6,Llama 3.3 70B,variety,10.0
+E03,15,Q10,7,Llama 3.2 1B,ordinal,6.0
+E03,15,Q10,7,Llama 3.2 1B,relevance,9.0
+E03,15,Q10,7,Llama 3.2 1B,variety,9.0
+E03,15,Q10,8,Llama 3.2 3B,ordinal,6.0
+E03,15,Q10,8,Llama 3.2 3B,relevance,9.0
+E03,15,Q10,8,Llama 3.2 3B,variety,9.0
+E04,16,Q8,1,Cosine,ordinal,7.0
+E04,16,Q8,1,Cosine,relevance,6.0
+E04,16,Q8,1,Cosine,variety,6.0
+E04,16,Q8,2,MMR,ordinal,8.0
+E04,16,Q8,2,MMR,relevance,10.0
+E04,16,Q8,2,MMR,variety,10.0
+E04,16,Q8,3,GPT-4o,ordinal,8.0
+E04,16,Q8,3,GPT-4o,relevance,7.0
+E04,16,Q8,3,GPT-4o,variety,6.0
+E04,16,Q8,4,GPT-4o-mini,ordinal,6.0
+E04,16,Q8,4,GPT-4o-mini,relevance,7.0
+E04,16,Q8,4,GPT-4o-mini,variety,7.0
+E04,16,Q8,5,GPT-4,ordinal,5.0
+E04,16,Q8,5,GPT-4,relevance,6.0
+E04,16,Q8,5,GPT-4,variety,7.0
+E04,16,Q8,6,Llama 3.3 70B,ordinal,6.0
+E04,16,Q8,6,Llama 3.3 70B,relevance,7.0
+E04,16,Q8,6,Llama 3.3 70B,variety,7.0
+E04,16,Q8,7,Llama 3.2 1B,ordinal,7.0
+E04,16,Q8,7,Llama 3.2 1B,relevance,9.0
+E04,16,Q8,7,Llama 3.2 1B,variety,9.0
+E04,16,Q8,8,Llama 3.2 3B,ordinal,8.0
+E04,16,Q8,8,Llama 3.2 3B,relevance,9.0
+E04,16,Q8,8,Llama 3.2 3B,variety,9.0
+E04,17,Q5,1,Cosine,ordinal,6.0
+E04,17,Q5,1,Cosine,relevance,8.0
+E04,17,Q5,1,Cosine,variety,8.0
+E04,17,Q5,2,MMR,ordinal,7.0
+E04,17,Q5,2,MMR,relevance,9.0
+E04,17,Q5,2,MMR,variety,9.0
+E04,17,Q5,3,GPT-4o,ordinal,5.0
+E04,17,Q5,3,GPT-4o,relevance,6.0
+E04,17,Q5,3,GPT-4o,variety,6.0
+E04,17,Q5,4,GPT-4o-mini,ordinal,7.0
+E04,17,Q5,4,GPT-4o-mini,relevance,7.0
+E04,17,Q5,4,GPT-4o-mini,variety,8.0
+E04,17,Q5,5,GPT-4,ordinal,6.0
+E04,17,Q5,5,GPT-4,relevance,7.0
+E04,17,Q5,5,GPT-4,variety,7.0
+E04,17,Q5,6,Llama 3.3 70B,ordinal,6.0
+E04,17,Q5,6,Llama 3.3 70B,relevance,7.0
+E04,17,Q5,6,Llama 3.3 70B,variety,7.0
+E04,17,Q5,7,Llama 3.2 1B,ordinal,5.0
+E04,17,Q5,7,Llama 3.2 1B,relevance,5.0
+E04,17,Q5,7,Llama 3.2 1B,variety,6.0
+E04,17,Q5,8,Llama 3.2 3B,ordinal,6.0
+E04,17,Q5,8,Llama 3.2 3B,relevance,6.0
+E04,17,Q5,8,Llama 3.2 3B,variety,6.0
+E04,18,Q3,1,Cosine,ordinal,7.0
+E04,18,Q3,1,Cosine,relevance,7.0
+E04,18,Q3,1,Cosine,variety,7.0
+E04,18,Q3,2,MMR,ordinal,6.0
+E04,18,Q3,2,MMR,relevance,6.0
+E04,18,Q3,2,MMR,variety,7.0
+E04,18,Q3,3,GPT-4o,ordinal,6.0
+E04,18,Q3,3,GPT-4o,relevance,7.0
+E04,18,Q3,3,GPT-4o,variety,7.0
+E04,18,Q3,4,GPT-4o-mini,ordinal,5.0
+E04,18,Q3,4,GPT-4o-mini,relevance,6.0
+E04,18,Q3,4,GPT-4o-mini,variety,6.0
+E04,18,Q3,5,GPT-4,ordinal,6.0
+E04,18,Q3,5,GPT-4,relevance,7.0
+E04,18,Q3,5,GPT-4,variety,6.0
+E04,18,Q3,6,Llama 3.3 70B,ordinal,7.0
+E04,18,Q3,6,Llama 3.3 70B,relevance,7.0
+E04,18,Q3,6,Llama 3.3 70B,variety,8.0
+E04,18,Q3,7,Llama 3.2 1B,ordinal,6.0
+E04,18,Q3,7,Llama 3.2 1B,relevance,5.0
+E04,18,Q3,7,Llama 3.2 1B,variety,6.0
+E04,18,Q3,8,Llama 3.2 3B,ordinal,5.0
+E04,18,Q3,8,Llama 3.2 3B,relevance,4.0
+E04,18,Q3,8,Llama 3.2 3B,variety,5.0
+E04,19,Q6,1,Cosine,ordinal,4.0
+E04,19,Q6,1,Cosine,relevance,4.0
+E04,19,Q6,1,Cosine,variety,3.0
+E04,19,Q6,2,MMR,ordinal,6.0
+E04,19,Q6,2,MMR,relevance,8.0
+E04,19,Q6,2,MMR,variety,7.0
+E04,19,Q6,3,GPT-4o,ordinal,6.0
+E04,19,Q6,3,GPT-4o,relevance,7.0
+E04,19,Q6,3,GPT-4o,variety,8.0
+E04,19,Q6,4,GPT-4o-mini,ordinal,7.0
+E04,19,Q6,4,GPT-4o-mini,relevance,8.0
+E04,19,Q6,4,GPT-4o-mini,variety,8.0
+E04,19,Q6,5,GPT-4,ordinal,4.0
+E04,19,Q6,5,GPT-4,relevance,6.0
+E04,19,Q6,5,GPT-4,variety,5.0
+E04,19,Q6,6,Llama 3.3 70B,ordinal,8.0
+E04,19,Q6,6,Llama 3.3 70B,relevance,10.0
+E04,19,Q6,6,Llama 3.3 70B,variety,9.0
+E04,19,Q6,7,Llama 3.2 1B,ordinal,7.0
+E04,19,Q6,7,Llama 3.2 1B,relevance,6.0
+E04,19,Q6,7,Llama 3.2 1B,variety,6.0
+E04,19,Q6,8,Llama 3.2 3B,ordinal,5.0
+E04,19,Q6,8,Llama 3.2 3B,relevance,6.0
+E04,19,Q6,8,Llama 3.2 3B,variety,6.0
+E04,20,Q7,1,Cosine,ordinal,6.0
+E04,20,Q7,1,Cosine,relevance,7.0
+E04,20,Q7,1,Cosine,variety,8.0
+E04,20,Q7,2,MMR,ordinal,8.0
+E04,20,Q7,2,MMR,relevance,10.0
+E04,20,Q7,2,MMR,variety,10.0
+E04,20,Q7,3,GPT-4o,ordinal,7.0
+E04,20,Q7,3,GPT-4o,relevance,9.0
+E04,20,Q7,3,GPT-4o,variety,10.0
+E04,20,Q7,4,GPT-4o-mini,ordinal,4.0
+E04,20,Q7,4,GPT-4o-mini,relevance,7.0
+E04,20,Q7,4,GPT-4o-mini,variety,7.0
+E04,20,Q7,5,GPT-4,ordinal,8.0
+E04,20,Q7,5,GPT-4,relevance,10.0
+E04,20,Q7,5,GPT-4,variety,10.0
+E04,20,Q7,6,Llama 3.3 70B,ordinal,7.0
+E04,20,Q7,6,Llama 3.3 70B,relevance,10.0
+E04,20,Q7,6,Llama 3.3 70B,variety,10.0
+E04,20,Q7,7,Llama 3.2 1B,ordinal,4.0
+E04,20,Q7,7,Llama 3.2 1B,relevance,6.0
+E04,20,Q7,7,Llama 3.2 1B,variety,6.0
+E04,20,Q7,8,Llama 3.2 3B,ordinal,5.0
+E04,20,Q7,8,Llama 3.2 3B,relevance,7.0
+E04,20,Q7,8,Llama 3.2 3B,variety,7.0
+E05,21,Q2,1,Cosine,ordinal,7.0
+E05,21,Q2,1,Cosine,relevance,5.0
+E05,21,Q2,1,Cosine,variety,8.0
+E05,21,Q2,2,MMR,ordinal,5.0
+E05,21,Q2,2,MMR,relevance,5.0
+E05,21,Q2,2,MMR,variety,8.0
+E05,21,Q2,3,GPT-4o,ordinal,6.0
+E05,21,Q2,3,GPT-4o,relevance,5.0
+E05,21,Q2,3,GPT-4o,variety,6.0
+E05,21,Q2,4,GPT-4o-mini,ordinal,7.0
+E05,21,Q2,4,GPT-4o-mini,relevance,6.0
+E05,21,Q2,4,GPT-4o-mini,variety,6.0
+E05,21,Q2,5,GPT-4,ordinal,5.0
+E05,21,Q2,5,GPT-4,relevance,7.0
+E05,21,Q2,5,GPT-4,variety,5.0
+E05,21,Q2,6,Llama 3.3 70B,ordinal,6.0
+E05,21,Q2,6,Llama 3.3 70B,relevance,7.0
+E05,21,Q2,6,Llama 3.3 70B,variety,5.0
+E05,21,Q2,7,Llama 3.2 1B,ordinal,5.0
+E05,21,Q2,7,Llama 3.2 1B,relevance,6.0
+E05,21,Q2,7,Llama 3.2 1B,variety,5.0
+E05,21,Q2,8,Llama 3.2 3B,ordinal,7.0
+E05,21,Q2,8,Llama 3.2 3B,relevance,9.0
+E05,21,Q2,8,Llama 3.2 3B,variety,9.0
+E05,22,Q6,1,Cosine,ordinal,5.0
+E05,22,Q6,1,Cosine,relevance,6.0
+E05,22,Q6,1,Cosine,variety,6.0
+E05,22,Q6,2,MMR,ordinal,5.0
+E05,22,Q6,2,MMR,relevance,8.0
+E05,22,Q6,2,MMR,variety,7.0
+E05,22,Q6,3,GPT-4o,ordinal,5.0
+E05,22,Q6,3,GPT-4o,relevance,7.0
+E05,22,Q6,3,GPT-4o,variety,8.0
+E05,22,Q6,4,GPT-4o-mini,ordinal,4.0
+E05,22,Q6,4,GPT-4o-mini,relevance,6.0
+E05,22,Q6,4,GPT-4o-mini,variety,6.0
+E05,22,Q6,5,GPT-4,ordinal,6.0
+E05,22,Q6,5,GPT-4,relevance,7.0
+E05,22,Q6,5,GPT-4,variety,7.0
+E05,22,Q6,6,Llama 3.3 70B,ordinal,7.0
+E05,22,Q6,6,Llama 3.3 70B,relevance,8.0
+E05,22,Q6,6,Llama 3.3 70B,variety,8.0
+E05,22,Q6,7,Llama 3.2 1B,ordinal,7.0
+E05,22,Q6,7,Llama 3.2 1B,relevance,9.0
+E05,22,Q6,7,Llama 3.2 1B,variety,9.0
+E05,22,Q6,8,Llama 3.2 3B,ordinal,8.0
+E05,22,Q6,8,Llama 3.2 3B,relevance,9.0
+E05,22,Q6,8,Llama 3.2 3B,variety,9.0
+E05,23,Q10,1,Cosine,ordinal,5.0
+E05,23,Q10,1,Cosine,relevance,8.0
+E05,23,Q10,1,Cosine,variety,8.0
+E05,23,Q10,2,MMR,ordinal,6.0
+E05,23,Q10,2,MMR,relevance,7.0
+E05,23,Q10,2,MMR,variety,8.0
+E05,23,Q10,3,GPT-4o,ordinal,7.0
+E05,23,Q10,3,GPT-4o,relevance,7.0
+E05,23,Q10,3,GPT-4o,variety,9.0
+E05,23,Q10,4,GPT-4o-mini,ordinal,8.0
+E05,23,Q10,4,GPT-4o-mini,relevance,9.0
+E05,23,Q10,4,GPT-4o-mini,variety,9.0
+E05,23,Q10,5,GPT-4,ordinal,5.0
+E05,23,Q10,5,GPT-4,relevance,7.0
+E05,23,Q10,5,GPT-4,variety,6.0
+E05,23,Q10,6,Llama 3.3 70B,ordinal,7.0
+E05,23,Q10,6,Llama 3.3 70B,relevance,9.0
+E05,23,Q10,6,Llama 3.3 70B,variety,9.0
+E05,23,Q10,7,Llama 3.2 1B,ordinal,7.0
+E05,23,Q10,7,Llama 3.2 1B,relevance,8.0
+E05,23,Q10,7,Llama 3.2 1B,variety,9.0
+E05,23,Q10,8,Llama 3.2 3B,ordinal,5.0
+E05,23,Q10,8,Llama 3.2 3B,relevance,7.0
+E05,23,Q10,8,Llama 3.2 3B,variety,7.0
+E05,24,Q11,1,Cosine,ordinal,5.0
+E05,24,Q11,1,Cosine,relevance,6.0
+E05,24,Q11,1,Cosine,variety,6.0
+E05,24,Q11,2,MMR,ordinal,6.0
+E05,24,Q11,2,MMR,relevance,7.0
+E05,24,Q11,2,MMR,variety,8.0
+E05,24,Q11,3,GPT-4o,ordinal,7.0
+E05,24,Q11,3,GPT-4o,relevance,8.0
+E05,24,Q11,3,GPT-4o,variety,8.0
+E05,24,Q11,4,GPT-4o-mini,ordinal,8.0
+E05,24,Q11,4,GPT-4o-mini,relevance,8.0
+E05,24,Q11,4,GPT-4o-mini,variety,9.0
+E05,24,Q11,5,GPT-4,ordinal,6.0
+E05,24,Q11,5,GPT-4,relevance,7.0
+E05,24,Q11,5,GPT-4,variety,8.0
+E05,24,Q11,6,Llama 3.3 70B,ordinal,5.0
+E05,24,Q11,6,Llama 3.3 70B,relevance,7.0
+E05,24,Q11,6,Llama 3.3 70B,variety,7.0
+E05,24,Q11,7,Llama 3.2 1B,ordinal,6.0
+E05,24,Q11,7,Llama 3.2 1B,relevance,8.0
+E05,24,Q11,7,Llama 3.2 1B,variety,7.0
+E05,24,Q11,8,Llama 3.2 3B,ordinal,7.0
+E05,24,Q11,8,Llama 3.2 3B,relevance,8.0
+E05,24,Q11,8,Llama 3.2 3B,variety,6.0
+E05,25,Q6,1,Cosine,ordinal,8.0
+E05,25,Q6,1,Cosine,relevance,9.0
+E05,25,Q6,1,Cosine,variety,9.0
+E05,25,Q6,2,MMR,ordinal,7.0
+E05,25,Q6,2,MMR,relevance,9.0
+E05,25,Q6,2,MMR,variety,7.0
+E05,25,Q6,3,GPT-4o,ordinal,7.0
+E05,25,Q6,3,GPT-4o,relevance,7.0
+E05,25,Q6,3,GPT-4o,variety,7.0
+E05,25,Q6,4,GPT-4o-mini,ordinal,6.0
+E05,25,Q6,4,GPT-4o-mini,relevance,8.0
+E05,25,Q6,4,GPT-4o-mini,variety,7.0
+E05,25,Q6,5,GPT-4,ordinal,8.0
+E05,25,Q6,5,GPT-4,relevance,9.0
+E05,25,Q6,5,GPT-4,variety,10.0
+E05,25,Q6,6,Llama 3.3 70B,ordinal,7.0
+E05,25,Q6,6,Llama 3.3 70B,relevance,9.0
+E05,25,Q6,6,Llama 3.3 70B,variety,8.0
+E05,25,Q6,7,Llama 3.2 1B,ordinal,6.0
+E05,25,Q6,7,Llama 3.2 1B,relevance,8.0
+E05,25,Q6,7,Llama 3.2 1B,variety,8.0
+E05,25,Q6,8,Llama 3.2 3B,ordinal,7.0
+E05,25,Q6,8,Llama 3.2 3B,relevance,9.0
+E05,25,Q6,8,Llama 3.2 3B,variety,9.0
+E06,26,Q6,1,Cosine,ordinal,2.0
+E06,26,Q6,1,Cosine,relevance,10.0
+E06,26,Q6,1,Cosine,variety,10.0
+E06,26,Q6,2,MMR,ordinal,3.0
+E06,26,Q6,2,MMR,relevance,10.0
+E06,26,Q6,2,MMR,variety,10.0
+E06,26,Q6,3,GPT-4o,ordinal,7.0
+E06,26,Q6,3,GPT-4o,relevance,10.0
+E06,26,Q6,3,GPT-4o,variety,10.0
+E06,26,Q6,4,GPT-4o-mini,ordinal,8.0
+E06,26,Q6,4,GPT-4o-mini,relevance,10.0
+E06,26,Q6,4,GPT-4o-mini,variety,10.0
+E06,26,Q6,5,GPT-4,ordinal,4.0
+E06,26,Q6,5,GPT-4,relevance,10.0
+E06,26,Q6,5,GPT-4,variety,10.0
+E06,26,Q6,6,Llama 3.3 70B,ordinal,1.0
+E06,26,Q6,6,Llama 3.3 70B,relevance,10.0
+E06,26,Q6,6,Llama 3.3 70B,variety,10.0
+E06,26,Q6,7,Llama 3.2 1B,ordinal,6.0
+E06,26,Q6,7,Llama 3.2 1B,relevance,10.0
+E06,26,Q6,7,Llama 3.2 1B,variety,10.0
+E06,26,Q6,8,Llama 3.2 3B,ordinal,5.0
+E06,26,Q6,8,Llama 3.2 3B,relevance,10.0
+E06,26,Q6,8,Llama 3.2 3B,variety,10.0
+E06,27,Q1,1,Cosine,ordinal,1.0
+E06,27,Q1,1,Cosine,relevance,10.0
+E06,27,Q1,1,Cosine,variety,9.0
+E06,27,Q1,2,MMR,ordinal,2.0
+E06,27,Q1,2,MMR,relevance,10.0
+E06,27,Q1,2,MMR,variety,9.0
+E06,27,Q1,3,GPT-4o,ordinal,7.0
+E06,27,Q1,3,GPT-4o,relevance,10.0
+E06,27,Q1,3,GPT-4o,variety,10.0
+E06,27,Q1,4,GPT-4o-mini,ordinal,8.0
+E06,27,Q1,4,GPT-4o-mini,relevance,10.0
+E06,27,Q1,4,GPT-4o-mini,variety,10.0
+E06,27,Q1,5,GPT-4,ordinal,4.0
+E06,27,Q1,5,GPT-4,relevance,10.0
+E06,27,Q1,5,GPT-4,variety,9.0
+E06,27,Q1,6,Llama 3.3 70B,ordinal,3.0
+E06,27,Q1,6,Llama 3.3 70B,relevance,10.0
+E06,27,Q1,6,Llama 3.3 70B,variety,10.0
+E06,27,Q1,7,Llama 3.2 1B,ordinal,6.0
+E06,27,Q1,7,Llama 3.2 1B,relevance,10.0
+E06,27,Q1,7,Llama 3.2 1B,variety,9.0
+E06,27,Q1,8,Llama 3.2 3B,ordinal,5.0
+E06,27,Q1,8,Llama 3.2 3B,relevance,10.0
+E06,27,Q1,8,Llama 3.2 3B,variety,10.0
+E06,28,Q2,1,Cosine,ordinal,1.0
+E06,28,Q2,1,Cosine,relevance,10.0
+E06,28,Q2,1,Cosine,variety,10.0
+E06,28,Q2,2,MMR,ordinal,2.0
+E06,28,Q2,2,MMR,relevance,10.0
+E06,28,Q2,2,MMR,variety,9.0
+E06,28,Q2,3,GPT-4o,ordinal,7.0
+E06,28,Q2,3,GPT-4o,relevance,10.0
+E06,28,Q2,3,GPT-4o,variety,10.0
+E06,28,Q2,4,GPT-4o-mini,ordinal,8.0
+E06,28,Q2,4,GPT-4o-mini,relevance,10.0
+E06,28,Q2,4,GPT-4o-mini,variety,10.0
+E06,28,Q2,5,GPT-4,ordinal,6.0
+E06,28,Q2,5,GPT-4,relevance,10.0
+E06,28,Q2,5,GPT-4,variety,10.0
+E06,28,Q2,6,Llama 3.3 70B,ordinal,3.0
+E06,28,Q2,6,Llama 3.3 70B,relevance,10.0
+E06,28,Q2,6,Llama 3.3 70B,variety,10.0
+E06,28,Q2,7,Llama 3.2 1B,ordinal,5.0
+E06,28,Q2,7,Llama 3.2 1B,relevance,10.0
+E06,28,Q2,7,Llama 3.2 1B,variety,10.0
+E06,28,Q2,8,Llama 3.2 3B,ordinal,4.0
+E06,28,Q2,8,Llama 3.2 3B,relevance,10.0
+E06,28,Q2,8,Llama 3.2 3B,variety,10.0
+E06,29,Q9,1,Cosine,ordinal,2.0
+E06,29,Q9,1,Cosine,relevance,10.0
+E06,29,Q9,1,Cosine,variety,10.0
+E06,29,Q9,2,MMR,ordinal,1.0
+E06,29,Q9,2,MMR,relevance,10.0
+E06,29,Q9,2,MMR,variety,9.0
+E06,29,Q9,3,GPT-4o,ordinal,7.0
+E06,29,Q9,3,GPT-4o,relevance,10.0
+E06,29,Q9,3,GPT-4o,variety,10.0
+E06,29,Q9,4,GPT-4o-mini,ordinal,8.0
+E06,29,Q9,4,GPT-4o-mini,relevance,10.0
+E06,29,Q9,4,GPT-4o-mini,variety,10.0
+E06,29,Q9,5,GPT-4,ordinal,4.0
+E06,29,Q9,5,GPT-4,relevance,10.0
+E06,29,Q9,5,GPT-4,variety,10.0
+E06,29,Q9,6,Llama 3.3 70B,ordinal,3.0
+E06,29,Q9,6,Llama 3.3 70B,relevance,10.0
+E06,29,Q9,6,Llama 3.3 70B,variety,10.0
+E06,29,Q9,7,Llama 3.2 1B,ordinal,6.0
+E06,29,Q9,7,Llama 3.2 1B,relevance,10.0
+E06,29,Q9,7,Llama 3.2 1B,variety,10.0
+E06,29,Q9,8,Llama 3.2 3B,ordinal,5.0
+E06,29,Q9,8,Llama 3.2 3B,relevance,10.0
+E06,29,Q9,8,Llama 3.2 3B,variety,10.0
+E06,30,Q8,1,Cosine,ordinal,2.0
+E06,30,Q8,1,Cosine,relevance,10.0
+E06,30,Q8,1,Cosine,variety,10.0
+E06,30,Q8,2,MMR,ordinal,1.0
+E06,30,Q8,2,MMR,relevance,10.0
+E06,30,Q8,2,MMR,variety,9.0
+E06,30,Q8,3,GPT-4o,ordinal,8.0
+E06,30,Q8,3,GPT-4o,relevance,10.0
+E06,30,Q8,3,GPT-4o,variety,10.0
+E06,30,Q8,4,GPT-4o-mini,ordinal,7.0
+E06,30,Q8,4,GPT-4o-mini,relevance,10.0
+E06,30,Q8,4,GPT-4o-mini,variety,10.0
+E06,30,Q8,5,GPT-4,ordinal,6.0
+E06,30,Q8,5,GPT-4,relevance,10.0
+E06,30,Q8,5,GPT-4,variety,10.0
+E06,30,Q8,6,Llama 3.3 70B,ordinal,3.0
+E06,30,Q8,6,Llama 3.3 70B,relevance,10.0
+E06,30,Q8,6,Llama 3.3 70B,variety,10.0
+E06,30,Q8,7,Llama 3.2 1B,ordinal,5.0
+E06,30,Q8,7,Llama 3.2 1B,relevance,10.0
+E06,30,Q8,7,Llama 3.2 1B,variety,10.0
+E06,30,Q8,8,Llama 3.2 3B,ordinal,4.0
+E06,30,Q8,8,Llama 3.2 3B,relevance,10.0
+E06,30,Q8,8,Llama 3.2 3B,variety,10.0
+E07,31,Q11,1,Cosine,ordinal,1.0
+E07,31,Q11,1,Cosine,relevance,6.0
+E07,31,Q11,1,Cosine,variety,5.0
+E07,31,Q11,2,MMR,ordinal,7.0
+E07,31,Q11,2,MMR,relevance,7.0
+E07,31,Q11,2,MMR,variety,5.0
+E07,31,Q11,3,GPT-4o,ordinal,2.0
+E07,31,Q11,3,GPT-4o,relevance,6.0
+E07,31,Q11,3,GPT-4o,variety,6.0
+E07,31,Q11,4,GPT-4o-mini,ordinal,4.0
+E07,31,Q11,4,GPT-4o-mini,relevance,6.0
+E07,31,Q11,4,GPT-4o-mini,variety,6.0
+E07,31,Q11,5,GPT-4,ordinal,6.0
+E07,31,Q11,5,GPT-4,relevance,7.0
+E07,31,Q11,5,GPT-4,variety,8.0
+E07,31,Q11,6,Llama 3.3 70B,ordinal,5.0
+E07,31,Q11,6,Llama 3.3 70B,relevance,6.0
+E07,31,Q11,6,Llama 3.3 70B,variety,8.0
+E07,31,Q11,7,Llama 3.2 1B,ordinal,3.0
+E07,31,Q11,7,Llama 3.2 1B,relevance,6.0
+E07,31,Q11,7,Llama 3.2 1B,variety,7.0
+E07,31,Q11,8,Llama 3.2 3B,ordinal,8.0
+E07,31,Q11,8,Llama 3.2 3B,relevance,7.0
+E07,31,Q11,8,Llama 3.2 3B,variety,7.0
+E07,32,Q10,1,Cosine,ordinal,4.0
+E07,32,Q10,1,Cosine,relevance,4.0
+E07,32,Q10,1,Cosine,variety,5.0
+E07,32,Q10,2,MMR,ordinal,2.0
+E07,32,Q10,2,MMR,relevance,4.0
+E07,32,Q10,2,MMR,variety,5.0
+E07,32,Q10,3,GPT-4o,ordinal,1.0
+E07,32,Q10,3,GPT-4o,relevance,4.0
+E07,32,Q10,3,GPT-4o,variety,6.0
+E07,32,Q10,4,GPT-4o-mini,ordinal,3.0
+E07,32,Q10,4,GPT-4o-mini,relevance,4.0
+E07,32,Q10,4,GPT-4o-mini,variety,6.0
+E07,32,Q10,5,GPT-4,ordinal,8.0
+E07,32,Q10,5,GPT-4,relevance,7.0
+E07,32,Q10,5,GPT-4,variety,8.0
+E07,32,Q10,6,Llama 3.3 70B,ordinal,7.0
+E07,32,Q10,6,Llama 3.3 70B,relevance,7.0
+E07,32,Q10,6,Llama 3.3 70B,variety,8.0
+E07,32,Q10,7,Llama 3.2 1B,ordinal,5.0
+E07,32,Q10,7,Llama 3.2 1B,relevance,6.0
+E07,32,Q10,7,Llama 3.2 1B,variety,7.0
+E07,32,Q10,8,Llama 3.2 3B,ordinal,6.0
+E07,32,Q10,8,Llama 3.2 3B,relevance,6.0
+E07,32,Q10,8,Llama 3.2 3B,variety,7.0
+E07,33,Q2,1,Cosine,ordinal,3.0
+E07,33,Q2,1,Cosine,relevance,5.0
+E07,33,Q2,1,Cosine,variety,5.0
+E07,33,Q2,2,MMR,ordinal,1.0
+E07,33,Q2,2,MMR,relevance,5.0
+E07,33,Q2,2,MMR,variety,5.0
+E07,33,Q2,3,GPT-4o,ordinal,7.0
+E07,33,Q2,3,GPT-4o,relevance,8.0
+E07,33,Q2,3,GPT-4o,variety,7.0
+E07,33,Q2,4,GPT-4o-mini,ordinal,8.0
+E07,33,Q2,4,GPT-4o-mini,relevance,8.0
+E07,33,Q2,4,GPT-4o-mini,variety,7.0
+E07,33,Q2,5,GPT-4,ordinal,6.0
+E07,33,Q2,5,GPT-4,relevance,7.0
+E07,33,Q2,5,GPT-4,variety,7.0
+E07,33,Q2,6,Llama 3.3 70B,ordinal,4.0
+E07,33,Q2,6,Llama 3.3 70B,relevance,4.0
+E07,33,Q2,6,Llama 3.3 70B,variety,5.0
+E07,33,Q2,7,Llama 3.2 1B,ordinal,5.0
+E07,33,Q2,7,Llama 3.2 1B,relevance,6.0
+E07,33,Q2,7,Llama 3.2 1B,variety,6.0
+E07,33,Q2,8,Llama 3.2 3B,ordinal,2.0
+E07,33,Q2,8,Llama 3.2 3B,relevance,6.0
+E07,33,Q2,8,Llama 3.2 3B,variety,6.0
+E07,34,Q5,1,Cosine,ordinal,1.0
+E07,34,Q5,1,Cosine,relevance,6.0
+E07,34,Q5,1,Cosine,variety,5.0
+E07,34,Q5,2,MMR,ordinal,4.0
+E07,34,Q5,2,MMR,relevance,7.0
+E07,34,Q5,2,MMR,variety,6.0
+E07,34,Q5,3,GPT-4o,ordinal,7.0
+E07,34,Q5,3,GPT-4o,relevance,8.0
+E07,34,Q5,3,GPT-4o,variety,7.0
+E07,34,Q5,4,GPT-4o-mini,ordinal,6.0
+E07,34,Q5,4,GPT-4o-mini,relevance,6.0
+E07,34,Q5,4,GPT-4o-mini,variety,5.0
+E07,34,Q5,5,GPT-4,ordinal,2.0
+E07,34,Q5,5,GPT-4,relevance,5.0
+E07,34,Q5,5,GPT-4,variety,5.0
+E07,34,Q5,6,Llama 3.3 70B,ordinal,3.0
+E07,34,Q5,6,Llama 3.3 70B,relevance,5.0
+E07,34,Q5,6,Llama 3.3 70B,variety,5.0
+E07,34,Q5,7,Llama 3.2 1B,ordinal,8.0
+E07,34,Q5,7,Llama 3.2 1B,relevance,8.0
+E07,34,Q5,7,Llama 3.2 1B,variety,7.0
+E07,34,Q5,8,Llama 3.2 3B,ordinal,5.0
+E07,34,Q5,8,Llama 3.2 3B,relevance,6.0
+E07,34,Q5,8,Llama 3.2 3B,variety,7.0
+E07,35,Q4,1,Cosine,ordinal,8.0
+E07,35,Q4,1,Cosine,relevance,9.0
+E07,35,Q4,1,Cosine,variety,8.0
+E07,35,Q4,2,MMR,ordinal,5.0
+E07,35,Q4,2,MMR,relevance,7.0
+E07,35,Q4,2,MMR,variety,7.0
+E07,35,Q4,3,GPT-4o,ordinal,6.0
+E07,35,Q4,3,GPT-4o,relevance,8.0
+E07,35,Q4,3,GPT-4o,variety,8.0
+E07,35,Q4,4,GPT-4o-mini,ordinal,3.0
+E07,35,Q4,4,GPT-4o-mini,relevance,6.0
+E07,35,Q4,4,GPT-4o-mini,variety,7.0
+E07,35,Q4,5,GPT-4,ordinal,7.0
+E07,35,Q4,5,GPT-4,relevance,8.0
+E07,35,Q4,5,GPT-4,variety,8.0
+E07,35,Q4,6,Llama 3.3 70B,ordinal,4.0
+E07,35,Q4,6,Llama 3.3 70B,relevance,6.0
+E07,35,Q4,6,Llama 3.3 70B,variety,6.0
+E07,35,Q4,7,Llama 3.2 1B,ordinal,1.0
+E07,35,Q4,7,Llama 3.2 1B,relevance,6.0
+E07,35,Q4,7,Llama 3.2 1B,variety,6.0
+E07,35,Q4,8,Llama 3.2 3B,ordinal,2.0
+E07,35,Q4,8,Llama 3.2 3B,relevance,6.0
+E07,35,Q4,8,Llama 3.2 3B,variety,6.0
+E08,36,Q9,1,Cosine,ordinal,6.0
+E08,36,Q9,1,Cosine,relevance,7.0
+E08,36,Q9,1,Cosine,variety,2.0
+E08,36,Q9,2,MMR,ordinal,8.0
+E08,36,Q9,2,MMR,relevance,9.0
+E08,36,Q9,2,MMR,variety,7.0
+E08,36,Q9,3,GPT-4o,ordinal,2.0
+E08,36,Q9,3,GPT-4o,relevance,6.0
+E08,36,Q9,3,GPT-4o,variety,2.0
+E08,36,Q9,4,GPT-4o-mini,ordinal,3.0
+E08,36,Q9,4,GPT-4o-mini,relevance,6.0
+E08,36,Q9,4,GPT-4o-mini,variety,2.0
+E08,36,Q9,5,GPT-4,ordinal,5.0
+E08,36,Q9,5,GPT-4,relevance,6.0
+E08,36,Q9,5,GPT-4,variety,3.0
+E08,36,Q9,6,Llama 3.3 70B,ordinal,4.0
+E08,36,Q9,6,Llama 3.3 70B,relevance,5.0
+E08,36,Q9,6,Llama 3.3 70B,variety,3.0
+E08,36,Q9,7,Llama 3.2 1B,ordinal,7.0
+E08,36,Q9,7,Llama 3.2 1B,relevance,6.0
+E08,36,Q9,7,Llama 3.2 1B,variety,5.0
+E08,36,Q9,8,Llama 3.2 3B,ordinal,1.0
+E08,36,Q9,8,Llama 3.2 3B,relevance,4.0
+E08,36,Q9,8,Llama 3.2 3B,variety,2.0
+E08,37,Q11,1,Cosine,ordinal,8.0
+E08,37,Q11,1,Cosine,relevance,7.0
+E08,37,Q11,1,Cosine,variety,7.0
+E08,37,Q11,2,MMR,ordinal,5.0
+E08,37,Q11,2,MMR,relevance,4.0
+E08,37,Q11,2,MMR,variety,8.0
+E08,37,Q11,3,GPT-4o,ordinal,3.0
+E08,37,Q11,3,GPT-4o,relevance,5.0
+E08,37,Q11,3,GPT-4o,variety,8.0
+E08,37,Q11,4,GPT-4o-mini,ordinal,4.0
+E08,37,Q11,4,GPT-4o-mini,relevance,5.0
+E08,37,Q11,4,GPT-4o-mini,variety,7.0
+E08,37,Q11,5,GPT-4,ordinal,7.0
+E08,37,Q11,5,GPT-4,relevance,7.0
+E08,37,Q11,5,GPT-4,variety,7.0
+E08,37,Q11,6,Llama 3.3 70B,ordinal,6.0
+E08,37,Q11,6,Llama 3.3 70B,relevance,8.0
+E08,37,Q11,6,Llama 3.3 70B,variety,2.0
+E08,37,Q11,7,Llama 3.2 1B,ordinal,1.0
+E08,37,Q11,7,Llama 3.2 1B,relevance,5.0
+E08,37,Q11,7,Llama 3.2 1B,variety,5.0
+E08,37,Q11,8,Llama 3.2 3B,ordinal,2.0
+E08,37,Q11,8,Llama 3.2 3B,relevance,6.0
+E08,37,Q11,8,Llama 3.2 3B,variety,5.0
+E08,38,Q1,1,Cosine,ordinal,7.0
+E08,38,Q1,1,Cosine,relevance,8.0
+E08,38,Q1,1,Cosine,variety,7.0
+E08,38,Q1,2,MMR,ordinal,1.0
+E08,38,Q1,2,MMR,relevance,6.0
+E08,38,Q1,2,MMR,variety,6.0
+E08,38,Q1,3,GPT-4o,ordinal,2.0
+E08,38,Q1,3,GPT-4o,relevance,6.0
+E08,38,Q1,3,GPT-4o,variety,7.0
+E08,38,Q1,4,GPT-4o-mini,ordinal,8.0
+E08,38,Q1,4,GPT-4o-mini,relevance,9.0
+E08,38,Q1,4,GPT-4o-mini,variety,8.0
+E08,38,Q1,5,GPT-4,ordinal,5.0
+E08,38,Q1,5,GPT-4,relevance,7.0
+E08,38,Q1,5,GPT-4,variety,6.0
+E08,38,Q1,6,Llama 3.3 70B,ordinal,6.0
+E08,38,Q1,6,Llama 3.3 70B,relevance,7.0
+E08,38,Q1,6,Llama 3.3 70B,variety,6.0
+E08,38,Q1,7,Llama 3.2 1B,ordinal,4.0
+E08,38,Q1,7,Llama 3.2 1B,relevance,7.0
+E08,38,Q1,7,Llama 3.2 1B,variety,6.0
+E08,38,Q1,8,Llama 3.2 3B,ordinal,3.0
+E08,38,Q1,8,Llama 3.2 3B,relevance,7.0
+E08,38,Q1,8,Llama 3.2 3B,variety,6.0
+E08,39,Q3,1,Cosine,ordinal,1.0
+E08,39,Q3,1,Cosine,relevance,3.0
+E08,39,Q3,1,Cosine,variety,4.0
+E08,39,Q3,2,MMR,ordinal,6.0
+E08,39,Q3,2,MMR,relevance,8.0
+E08,39,Q3,2,MMR,variety,5.0
+E08,39,Q3,3,GPT-4o,ordinal,2.0
+E08,39,Q3,3,GPT-4o,relevance,6.0
+E08,39,Q3,3,GPT-4o,variety,6.0
+E08,39,Q3,4,GPT-4o-mini,ordinal,8.0
+E08,39,Q3,4,GPT-4o-mini,relevance,9.0
+E08,39,Q3,4,GPT-4o-mini,variety,8.0
+E08,39,Q3,5,GPT-4,ordinal,3.0
+E08,39,Q3,5,GPT-4,relevance,7.0
+E08,39,Q3,5,GPT-4,variety,5.0
+E08,39,Q3,6,Llama 3.3 70B,ordinal,4.0
+E08,39,Q3,6,Llama 3.3 70B,relevance,7.0
+E08,39,Q3,6,Llama 3.3 70B,variety,7.0
+E08,39,Q3,7,Llama 3.2 1B,ordinal,5.0
+E08,39,Q3,7,Llama 3.2 1B,relevance,8.0
+E08,39,Q3,7,Llama 3.2 1B,variety,5.0
+E08,39,Q3,8,Llama 3.2 3B,ordinal,7.0
+E08,39,Q3,8,Llama 3.2 3B,relevance,8.0
+E08,39,Q3,8,Llama 3.2 3B,variety,8.0
+E08,40,Q3,1,Cosine,ordinal,1.0
+E08,40,Q3,1,Cosine,relevance,6.0
+E08,40,Q3,1,Cosine,variety,4.0
+E08,40,Q3,2,MMR,ordinal,3.0
+E08,40,Q3,2,MMR,relevance,5.0
+E08,40,Q3,2,MMR,variety,8.0
+E08,40,Q3,3,GPT-4o,ordinal,2.0
+E08,40,Q3,3,GPT-4o,relevance,7.0
+E08,40,Q3,3,GPT-4o,variety,2.0
+E08,40,Q3,4,GPT-4o-mini,ordinal,6.0
+E08,40,Q3,4,GPT-4o-mini,relevance,8.0
+E08,40,Q3,4,GPT-4o-mini,variety,2.0
+E08,40,Q3,5,GPT-4,ordinal,8.0
+E08,40,Q3,5,GPT-4,relevance,8.0
+E08,40,Q3,5,GPT-4,variety,4.0
+E08,40,Q3,6,Llama 3.3 70B,ordinal,7.0
+E08,40,Q3,6,Llama 3.3 70B,relevance,8.0
+E08,40,Q3,6,Llama 3.3 70B,variety,4.0
+E08,40,Q3,7,Llama 3.2 1B,ordinal,5.0
+E08,40,Q3,7,Llama 3.2 1B,relevance,7.0
+E08,40,Q3,7,Llama 3.2 1B,variety,3.0
+E08,40,Q3,8,Llama 3.2 3B,ordinal,4.0
+E08,40,Q3,8,Llama 3.2 3B,relevance,7.0
+E08,40,Q3,8,Llama 3.2 3B,variety,3.0
+E09,41,Q4,1,Cosine,ordinal,5.0
+E09,41,Q4,1,Cosine,relevance,6.0
+E09,41,Q4,1,Cosine,variety,3.0
+E09,41,Q4,2,MMR,ordinal,8.0
+E09,41,Q4,2,MMR,relevance,9.0
+E09,41,Q4,2,MMR,variety,4.0
+E09,41,Q4,3,GPT-4o,ordinal,6.0
+E09,41,Q4,3,GPT-4o,relevance,7.0
+E09,41,Q4,3,GPT-4o,variety,6.0
+E09,41,Q4,4,GPT-4o-mini,ordinal,2.0
+E09,41,Q4,4,GPT-4o-mini,relevance,4.0
+E09,41,Q4,4,GPT-4o-mini,variety,5.0
+E09,41,Q4,5,GPT-4,ordinal,4.0
+E09,41,Q4,5,GPT-4,relevance,8.0
+E09,41,Q4,5,GPT-4,variety,6.0
+E09,41,Q4,6,Llama 3.3 70B,ordinal,3.0
+E09,41,Q4,6,Llama 3.3 70B,relevance,5.0
+E09,41,Q4,6,Llama 3.3 70B,variety,4.0
+E09,41,Q4,7,Llama 3.2 1B,ordinal,7.0
+E09,41,Q4,7,Llama 3.2 1B,relevance,8.0
+E09,41,Q4,7,Llama 3.2 1B,variety,6.0
+E09,41,Q4,8,Llama 3.2 3B,ordinal,1.0
+E09,41,Q4,8,Llama 3.2 3B,relevance,2.0
+E09,41,Q4,8,Llama 3.2 3B,variety,4.0
+E09,42,Q6,1,Cosine,ordinal,1.0
+E09,42,Q6,1,Cosine,relevance,5.0
+E09,42,Q6,1,Cosine,variety,3.0
+E09,42,Q6,2,MMR,ordinal,3.0
+E09,42,Q6,2,MMR,relevance,6.0
+E09,42,Q6,2,MMR,variety,6.0
+E09,42,Q6,3,GPT-4o,ordinal,6.0
+E09,42,Q6,3,GPT-4o,relevance,8.0
+E09,42,Q6,3,GPT-4o,variety,7.0
+E09,42,Q6,4,GPT-4o-mini,ordinal,5.0
+E09,42,Q6,4,GPT-4o-mini,relevance,7.0
+E09,42,Q6,4,GPT-4o-mini,variety,8.0
+E09,42,Q6,5,GPT-4,ordinal,8.0
+E09,42,Q6,5,GPT-4,relevance,10.0
+E09,42,Q6,5,GPT-4,variety,6.0
+E09,42,Q6,6,Llama 3.3 70B,ordinal,2.0
+E09,42,Q6,6,Llama 3.3 70B,relevance,6.0
+E09,42,Q6,6,Llama 3.3 70B,variety,4.0
+E09,42,Q6,7,Llama 3.2 1B,ordinal,7.0
+E09,42,Q6,7,Llama 3.2 1B,relevance,9.0
+E09,42,Q6,7,Llama 3.2 1B,variety,5.0
+E09,42,Q6,8,Llama 3.2 3B,ordinal,4.0
+E09,42,Q6,8,Llama 3.2 3B,relevance,8.0
+E09,42,Q6,8,Llama 3.2 3B,variety,3.0
+E09,43,Q3,1,Cosine,ordinal,6.0
+E09,43,Q3,1,Cosine,relevance,7.0
+E09,43,Q3,1,Cosine,variety,10.0
+E09,43,Q3,2,MMR,ordinal,7.0
+E09,43,Q3,2,MMR,relevance,7.0
+E09,43,Q3,2,MMR,variety,9.0
+E09,43,Q3,3,GPT-4o,ordinal,5.0
+E09,43,Q3,3,GPT-4o,relevance,6.0
+E09,43,Q3,3,GPT-4o,variety,9.0
+E09,43,Q3,4,GPT-4o-mini,ordinal,8.0
+E09,43,Q3,4,GPT-4o-mini,relevance,10.0
+E09,43,Q3,4,GPT-4o-mini,variety,10.0
+E09,43,Q3,5,GPT-4,ordinal,1.0
+E09,43,Q3,5,GPT-4,relevance,5.0
+E09,43,Q3,5,GPT-4,variety,5.0
+E09,43,Q3,6,Llama 3.3 70B,ordinal,4.0
+E09,43,Q3,6,Llama 3.3 70B,relevance,6.0
+E09,43,Q3,6,Llama 3.3 70B,variety,7.0
+E09,43,Q3,7,Llama 3.2 1B,ordinal,2.0
+E09,43,Q3,7,Llama 3.2 1B,relevance,5.0
+E09,43,Q3,7,Llama 3.2 1B,variety,6.0
+E09,43,Q3,8,Llama 3.2 3B,ordinal,3.0
+E09,43,Q3,8,Llama 3.2 3B,relevance,6.0
+E09,43,Q3,8,Llama 3.2 3B,variety,6.0
+E09,44,Q2,1,Cosine,ordinal,3.0
+E09,44,Q2,1,Cosine,relevance,8.0
+E09,44,Q2,1,Cosine,variety,10.0
+E09,44,Q2,2,MMR,ordinal,1.0
+E09,44,Q2,2,MMR,relevance,6.0
+E09,44,Q2,2,MMR,variety,8.0
+E09,44,Q2,3,GPT-4o,ordinal,8.0
+E09,44,Q2,3,GPT-4o,relevance,10.0
+E09,44,Q2,3,GPT-4o,variety,10.0
+E09,44,Q2,4,GPT-4o-mini,ordinal,5.0
+E09,44,Q2,4,GPT-4o-mini,relevance,10.0
+E09,44,Q2,4,GPT-4o-mini,variety,9.0
+E09,44,Q2,5,GPT-4,ordinal,7.0
+E09,44,Q2,5,GPT-4,relevance,9.0
+E09,44,Q2,5,GPT-4,variety,10.0
+E09,44,Q2,6,Llama 3.3 70B,ordinal,2.0
+E09,44,Q2,6,Llama 3.3 70B,relevance,7.0
+E09,44,Q2,6,Llama 3.3 70B,variety,9.0
+E09,44,Q2,7,Llama 3.2 1B,ordinal,6.0
+E09,44,Q2,7,Llama 3.2 1B,relevance,10.0
+E09,44,Q2,7,Llama 3.2 1B,variety,9.0
+E09,44,Q2,8,Llama 3.2 3B,ordinal,4.0
+E09,44,Q2,8,Llama 3.2 3B,relevance,9.0
+E09,44,Q2,8,Llama 3.2 3B,variety,9.0
+E09,45,Q1,1,Cosine,ordinal,1.0
+E09,45,Q1,1,Cosine,relevance,5.0
+E09,45,Q1,1,Cosine,variety,9.0
+E09,45,Q1,2,MMR,ordinal,2.0
+E09,45,Q1,2,MMR,relevance,6.0
+E09,45,Q1,2,MMR,variety,9.0
+E09,45,Q1,3,GPT-4o,ordinal,3.0
+E09,45,Q1,3,GPT-4o,relevance,6.0
+E09,45,Q1,3,GPT-4o,variety,10.0
+E09,45,Q1,4,GPT-4o-mini,ordinal,7.0
+E09,45,Q1,4,GPT-4o-mini,relevance,9.0
+E09,45,Q1,4,GPT-4o-mini,variety,10.0
+E09,45,Q1,5,GPT-4,ordinal,4.0
+E09,45,Q1,5,GPT-4,relevance,8.0
+E09,45,Q1,5,GPT-4,variety,10.0
+E09,45,Q1,6,Llama 3.3 70B,ordinal,8.0
+E09,45,Q1,6,Llama 3.3 70B,relevance,10.0
+E09,45,Q1,6,Llama 3.3 70B,variety,9.0
+E09,45,Q1,7,Llama 3.2 1B,ordinal,6.0
+E09,45,Q1,7,Llama 3.2 1B,relevance,9.0
+E09,45,Q1,7,Llama 3.2 1B,variety,9.0
+E09,45,Q1,8,Llama 3.2 3B,ordinal,5.0
+E09,45,Q1,8,Llama 3.2 3B,relevance,9.0
+E09,45,Q1,8,Llama 3.2 3B,variety,9.0
+E10,46,Q6,1,Cosine,ordinal,6.0
+E10,46,Q6,1,Cosine,relevance,3.0
+E10,46,Q6,1,Cosine,variety,8.0
+E10,46,Q6,2,MMR,ordinal,7.0
+E10,46,Q6,2,MMR,relevance,6.0
+E10,46,Q6,2,MMR,variety,5.0
+E10,46,Q6,3,GPT-4o,ordinal,8.0
+E10,46,Q6,3,GPT-4o,relevance,8.0
+E10,46,Q6,3,GPT-4o,variety,6.0
+E10,46,Q6,4,GPT-4o-mini,ordinal,1.0
+E10,46,Q6,4,GPT-4o-mini,relevance,5.0
+E10,46,Q6,4,GPT-4o-mini,variety,7.0
+E10,46,Q6,5,GPT-4,ordinal,4.0
+E10,46,Q6,5,GPT-4,relevance,7.0
+E10,46,Q6,5,GPT-4,variety,7.0
+E10,46,Q6,6,Llama 3.3 70B,ordinal,3.0
+E10,46,Q6,6,Llama 3.3 70B,relevance,4.0
+E10,46,Q6,6,Llama 3.3 70B,variety,1.0
+E10,46,Q6,7,Llama 3.2 1B,ordinal,5.0
+E10,46,Q6,7,Llama 3.2 1B,relevance,1.0
+E10,46,Q6,7,Llama 3.2 1B,variety,2.0
+E10,46,Q6,8,Llama 3.2 3B,ordinal,2.0
+E10,46,Q6,8,Llama 3.2 3B,relevance,2.0
+E10,46,Q6,8,Llama 3.2 3B,variety,3.0
+E10,47,Q7,1,Cosine,ordinal,3.0
+E10,47,Q7,1,Cosine,relevance,6.0
+E10,47,Q7,1,Cosine,variety,1.0
+E10,47,Q7,2,MMR,ordinal,6.0
+E10,47,Q7,2,MMR,relevance,5.0
+E10,47,Q7,2,MMR,variety,5.0
+E10,47,Q7,3,GPT-4o,ordinal,2.0
+E10,47,Q7,3,GPT-4o,relevance,2.0
+E10,47,Q7,3,GPT-4o,variety,2.0
+E10,47,Q7,4,GPT-4o-mini,ordinal,1.0
+E10,47,Q7,4,GPT-4o-mini,relevance,1.0
+E10,47,Q7,4,GPT-4o-mini,variety,7.0
+E10,47,Q7,5,GPT-4,ordinal,7.0
+E10,47,Q7,5,GPT-4,relevance,8.0
+E10,47,Q7,5,GPT-4,variety,8.0
+E10,47,Q7,6,Llama 3.3 70B,ordinal,5.0
+E10,47,Q7,6,Llama 3.3 70B,relevance,4.0
+E10,47,Q7,6,Llama 3.3 70B,variety,6.0
+E10,47,Q7,7,Llama 3.2 1B,ordinal,8.0
+E10,47,Q7,7,Llama 3.2 1B,relevance,7.0
+E10,47,Q7,7,Llama 3.2 1B,variety,7.0
+E10,47,Q7,8,Llama 3.2 3B,ordinal,4.0
+E10,47,Q7,8,Llama 3.2 3B,relevance,3.0
+E10,47,Q7,8,Llama 3.2 3B,variety,3.0
+E10,48,Q2,1,Cosine,ordinal,8.0
+E10,48,Q2,1,Cosine,relevance,6.0
+E10,48,Q2,1,Cosine,variety,7.0
+E10,48,Q2,2,MMR,ordinal,6.0
+E10,48,Q2,2,MMR,relevance,3.0
+E10,48,Q2,2,MMR,variety,8.0
+E10,48,Q2,3,GPT-4o,ordinal,1.0
+E10,48,Q2,3,GPT-4o,relevance,2.0
+E10,48,Q2,3,GPT-4o,variety,5.0
+E10,48,Q2,4,GPT-4o-mini,ordinal,2.0
+E10,48,Q2,4,GPT-4o-mini,relevance,4.0
+E10,48,Q2,4,GPT-4o-mini,variety,3.0
+E10,48,Q2,5,GPT-4,ordinal,7.0
+E10,48,Q2,5,GPT-4,relevance,5.0
+E10,48,Q2,5,GPT-4,variety,6.0
+E10,48,Q2,6,Llama 3.3 70B,ordinal,3.0
+E10,48,Q2,6,Llama 3.3 70B,relevance,8.0
+E10,48,Q2,6,Llama 3.3 70B,variety,4.0
+E10,48,Q2,7,Llama 3.2 1B,ordinal,5.0
+E10,48,Q2,7,Llama 3.2 1B,relevance,1.0
+E10,48,Q2,7,Llama 3.2 1B,variety,1.0
+E10,48,Q2,8,Llama 3.2 3B,ordinal,4.0
+E10,48,Q2,8,Llama 3.2 3B,relevance,7.0
+E10,48,Q2,8,Llama 3.2 3B,variety,2.0
+E10,49,Q10,1,Cosine,ordinal,5.0
+E10,49,Q10,1,Cosine,relevance,7.0
+E10,49,Q10,1,Cosine,variety,1.0
+E10,49,Q10,2,MMR,ordinal,1.0
+E10,49,Q10,2,MMR,relevance,2.0
+E10,49,Q10,2,MMR,variety,8.0
+E10,49,Q10,3,GPT-4o,ordinal,2.0
+E10,49,Q10,3,GPT-4o,relevance,1.0
+E10,49,Q10,3,GPT-4o,variety,5.0
+E10,49,Q10,4,GPT-4o-mini,ordinal,4.0
+E10,49,Q10,4,GPT-4o-mini,relevance,5.0
+E10,49,Q10,4,GPT-4o-mini,variety,4.0
+E10,49,Q10,5,GPT-4,ordinal,6.0
+E10,49,Q10,5,GPT-4,relevance,6.0
+E10,49,Q10,5,GPT-4,variety,6.0
+E10,49,Q10,6,Llama 3.3 70B,ordinal,8.0
+E10,49,Q10,6,Llama 3.3 70B,relevance,8.0
+E10,49,Q10,6,Llama 3.3 70B,variety,3.0
+E10,49,Q10,7,Llama 3.2 1B,ordinal,7.0
+E10,49,Q10,7,Llama 3.2 1B,relevance,4.0
+E10,49,Q10,7,Llama 3.2 1B,variety,2.0
+E10,49,Q10,8,Llama 3.2 3B,ordinal,3.0
+E10,49,Q10,8,Llama 3.2 3B,relevance,3.0
+E10,49,Q10,8,Llama 3.2 3B,variety,7.0
+E10,50,Q11,1,Cosine,ordinal,2.0
+E10,50,Q11,1,Cosine,relevance,7.0
+E10,50,Q11,1,Cosine,variety,6.0
+E10,50,Q11,2,MMR,ordinal,1.0
+E10,50,Q11,2,MMR,relevance,1.0
+E10,50,Q11,2,MMR,variety,8.0
+E10,50,Q11,3,GPT-4o,ordinal,8.0
+E10,50,Q11,3,GPT-4o,relevance,2.0
+E10,50,Q11,3,GPT-4o,variety,1.0
+E10,50,Q11,4,GPT-4o-mini,ordinal,6.0
+E10,50,Q11,4,GPT-4o-mini,relevance,8.0
+E10,50,Q11,4,GPT-4o-mini,variety,7.0
+E10,50,Q11,5,GPT-4,ordinal,7.0
+E10,50,Q11,5,GPT-4,relevance,3.0
+E10,50,Q11,5,GPT-4,variety,5.0
+E10,50,Q11,6,Llama 3.3 70B,ordinal,4.0
+E10,50,Q11,6,Llama 3.3 70B,relevance,5.0
+E10,50,Q11,6,Llama 3.3 70B,variety,3.0
+E10,50,Q11,7,Llama 3.2 1B,ordinal,5.0
+E10,50,Q11,7,Llama 3.2 1B,relevance,4.0
+E10,50,Q11,7,Llama 3.2 1B,variety,2.0
+E10,50,Q11,8,Llama 3.2 3B,ordinal,3.0
+E10,50,Q11,8,Llama 3.2 3B,relevance,6.0
+E10,50,Q11,8,Llama 3.2 3B,variety,4.0
+E11,51,Q4,1,Cosine,ordinal,8.0
+E11,51,Q4,1,Cosine,relevance,10.0
+E11,51,Q4,1,Cosine,variety,9.0
+E11,51,Q4,2,MMR,ordinal,7.0
+E11,51,Q4,2,MMR,relevance,6.0
+E11,51,Q4,2,MMR,variety,10.0
+E11,51,Q4,3,GPT-4o,ordinal,6.0
+E11,51,Q4,3,GPT-4o,relevance,8.0
+E11,51,Q4,3,GPT-4o,variety,9.0
+E11,51,Q4,4,GPT-4o-mini,ordinal,2.0
+E11,51,Q4,4,GPT-4o-mini,relevance,7.0
+E11,51,Q4,4,GPT-4o-mini,variety,6.0
+E11,51,Q4,5,GPT-4,ordinal,4.0
+E11,51,Q4,5,GPT-4,relevance,6.0
+E11,51,Q4,5,GPT-4,variety,8.0
+E11,51,Q4,6,Llama 3.3 70B,ordinal,3.0
+E11,51,Q4,6,Llama 3.3 70B,relevance,9.0
+E11,51,Q4,6,Llama 3.3 70B,variety,5.0
+E11,51,Q4,7,Llama 3.2 1B,ordinal,5.0
+E11,51,Q4,7,Llama 3.2 1B,relevance,8.0
+E11,51,Q4,7,Llama 3.2 1B,variety,6.0
+E11,51,Q4,8,Llama 3.2 3B,ordinal,1.0
+E11,51,Q4,8,Llama 3.2 3B,relevance,6.0
+E11,51,Q4,8,Llama 3.2 3B,variety,2.0
+E11,52,Q5,1,Cosine,ordinal,8.0
+E11,52,Q5,1,Cosine,relevance,10.0
+E11,52,Q5,1,Cosine,variety,10.0
+E11,52,Q5,2,MMR,ordinal,7.0
+E11,52,Q5,2,MMR,relevance,9.0
+E11,52,Q5,2,MMR,variety,10.0
+E11,52,Q5,3,GPT-4o,ordinal,4.0
+E11,52,Q5,3,GPT-4o,relevance,9.0
+E11,52,Q5,3,GPT-4o,variety,9.0
+E11,52,Q5,4,GPT-4o-mini,ordinal,3.0
+E11,52,Q5,4,GPT-4o-mini,relevance,8.0
+E11,52,Q5,4,GPT-4o-mini,variety,10.0
+E11,52,Q5,5,GPT-4,ordinal,1.0
+E11,52,Q5,5,GPT-4,relevance,9.0
+E11,52,Q5,5,GPT-4,variety,8.0
+E11,52,Q5,6,Llama 3.3 70B,ordinal,2.0
+E11,52,Q5,6,Llama 3.3 70B,relevance,10.0
+E11,52,Q5,6,Llama 3.3 70B,variety,9.0
+E11,52,Q5,7,Llama 3.2 1B,ordinal,6.0
+E11,52,Q5,7,Llama 3.2 1B,relevance,8.0
+E11,52,Q5,7,Llama 3.2 1B,variety,9.0
+E11,52,Q5,8,Llama 3.2 3B,ordinal,5.0
+E11,52,Q5,8,Llama 3.2 3B,relevance,8.0
+E11,52,Q5,8,Llama 3.2 3B,variety,10.0
+E11,53,Q9,1,Cosine,ordinal,1.0
+E11,53,Q9,1,Cosine,relevance,4.0
+E11,53,Q9,1,Cosine,variety,8.0
+E11,53,Q9,2,MMR,ordinal,2.0
+E11,53,Q9,2,MMR,relevance,3.0
+E11,53,Q9,2,MMR,variety,8.0
+E11,53,Q9,3,GPT-4o,ordinal,8.0
+E11,53,Q9,3,GPT-4o,relevance,9.0
+E11,53,Q9,3,GPT-4o,variety,7.0
+E11,53,Q9,4,GPT-4o-mini,ordinal,3.0
+E11,53,Q9,4,GPT-4o-mini,relevance,8.0
+E11,53,Q9,4,GPT-4o-mini,variety,8.0
+E11,53,Q9,5,GPT-4,ordinal,4.0
+E11,53,Q9,5,GPT-4,relevance,8.0
+E11,53,Q9,5,GPT-4,variety,10.0
+E11,53,Q9,6,Llama 3.3 70B,ordinal,5.0
+E11,53,Q9,6,Llama 3.3 70B,relevance,7.0
+E11,53,Q9,6,Llama 3.3 70B,variety,9.0
+E11,53,Q9,7,Llama 3.2 1B,ordinal,6.0
+E11,53,Q9,7,Llama 3.2 1B,relevance,3.0
+E11,53,Q9,7,Llama 3.2 1B,variety,8.0
+E11,53,Q9,8,Llama 3.2 3B,ordinal,7.0
+E11,53,Q9,8,Llama 3.2 3B,relevance,6.0
+E11,53,Q9,8,Llama 3.2 3B,variety,5.0
+E11,54,Q10,1,Cosine,ordinal,6.0
+E11,54,Q10,1,Cosine,relevance,5.0
+E11,54,Q10,1,Cosine,variety,8.0
+E11,54,Q10,2,MMR,ordinal,4.0
+E11,54,Q10,2,MMR,relevance,4.0
+E11,54,Q10,2,MMR,variety,8.0
+E11,54,Q10,3,GPT-4o,ordinal,3.0
+E11,54,Q10,3,GPT-4o,relevance,4.0
+E11,54,Q10,3,GPT-4o,variety,5.0
+E11,54,Q10,4,GPT-4o-mini,ordinal,8.0
+E11,54,Q10,4,GPT-4o-mini,relevance,10.0
+E11,54,Q10,4,GPT-4o-mini,variety,10.0
+E11,54,Q10,5,GPT-4,ordinal,5.0
+E11,54,Q10,5,GPT-4,relevance,2.0
+E11,54,Q10,5,GPT-4,variety,8.0
+E11,54,Q10,6,Llama 3.3 70B,ordinal,7.0
+E11,54,Q10,6,Llama 3.3 70B,relevance,3.0
+E11,54,Q10,6,Llama 3.3 70B,variety,7.0
+E11,54,Q10,7,Llama 3.2 1B,ordinal,2.0
+E11,54,Q10,7,Llama 3.2 1B,relevance,2.0
+E11,54,Q10,7,Llama 3.2 1B,variety,7.0
+E11,54,Q10,8,Llama 3.2 3B,ordinal,2.0
+E11,54,Q10,8,Llama 3.2 3B,relevance,2.0
+E11,54,Q10,8,Llama 3.2 3B,variety,7.0
+E11,55,Q11,1,Cosine,ordinal,4.0
+E11,55,Q11,1,Cosine,relevance,9.0
+E11,55,Q11,1,Cosine,variety,8.0
+E11,55,Q11,2,MMR,ordinal,1.0
+E11,55,Q11,2,MMR,relevance,9.0
+E11,55,Q11,2,MMR,variety,7.0
+E11,55,Q11,3,GPT-4o,ordinal,2.0
+E11,55,Q11,3,GPT-4o,relevance,10.0
+E11,55,Q11,3,GPT-4o,variety,7.0
+E11,55,Q11,4,GPT-4o-mini,ordinal,3.0
+E11,55,Q11,4,GPT-4o-mini,relevance,8.0
+E11,55,Q11,4,GPT-4o-mini,variety,8.0
+E11,55,Q11,5,GPT-4,ordinal,6.0
+E11,55,Q11,5,GPT-4,relevance,9.0
+E11,55,Q11,5,GPT-4,variety,7.0
+E11,55,Q11,6,Llama 3.3 70B,ordinal,5.0
+E11,55,Q11,6,Llama 3.3 70B,relevance,10.0
+E11,55,Q11,6,Llama 3.3 70B,variety,8.0
+E11,55,Q11,7,Llama 3.2 1B,ordinal,8.0
+E11,55,Q11,7,Llama 3.2 1B,relevance,10.0
+E11,55,Q11,7,Llama 3.2 1B,variety,10.0
+E11,55,Q11,8,Llama 3.2 3B,ordinal,7.0
+E11,55,Q11,8,Llama 3.2 3B,relevance,10.0
+E11,55,Q11,8,Llama 3.2 3B,variety,7.0
+E12,56,Q5,1,Cosine,ordinal,1.0
+E12,56,Q5,1,Cosine,relevance,7.0
+E12,56,Q5,1,Cosine,variety,9.0
+E12,56,Q5,2,MMR,ordinal,8.0
+E12,56,Q5,2,MMR,relevance,9.0
+E12,56,Q5,2,MMR,variety,9.0
+E12,56,Q5,3,GPT-4o,ordinal,2.0
+E12,56,Q5,3,GPT-4o,relevance,7.0
+E12,56,Q5,3,GPT-4o,variety,8.0
+E12,56,Q5,4,GPT-4o-mini,ordinal,3.0
+E12,56,Q5,4,GPT-4o-mini,relevance,7.0
+E12,56,Q5,4,GPT-4o-mini,variety,8.0
+E12,56,Q5,5,GPT-4,ordinal,5.0
+E12,56,Q5,5,GPT-4,relevance,8.0
+E12,56,Q5,5,GPT-4,variety,9.0
+E12,56,Q5,6,Llama 3.3 70B,ordinal,7.0
+E12,56,Q5,6,Llama 3.3 70B,relevance,8.0
+E12,56,Q5,6,Llama 3.3 70B,variety,9.0
+E12,56,Q5,7,Llama 3.2 1B,ordinal,6.0
+E12,56,Q5,7,Llama 3.2 1B,relevance,8.0
+E12,56,Q5,7,Llama 3.2 1B,variety,8.0
+E12,56,Q5,8,Llama 3.2 3B,ordinal,4.0
+E12,56,Q5,8,Llama 3.2 3B,relevance,9.0
+E12,56,Q5,8,Llama 3.2 3B,variety,9.0
+E12,57,Q9,1,Cosine,ordinal,2.0
+E12,57,Q9,1,Cosine,relevance,8.0
+E12,57,Q9,1,Cosine,variety,8.0
+E12,57,Q9,2,MMR,ordinal,5.0
+E12,57,Q9,2,MMR,relevance,8.0
+E12,57,Q9,2,MMR,variety,9.0
+E12,57,Q9,3,GPT-4o,ordinal,7.0
+E12,57,Q9,3,GPT-4o,relevance,8.0
+E12,57,Q9,3,GPT-4o,variety,9.0
+E12,57,Q9,4,GPT-4o-mini,ordinal,8.0
+E12,57,Q9,4,GPT-4o-mini,relevance,9.0
+E12,57,Q9,4,GPT-4o-mini,variety,9.0
+E12,57,Q9,5,GPT-4,ordinal,3.0
+E12,57,Q9,5,GPT-4,relevance,8.0
+E12,57,Q9,5,GPT-4,variety,7.0
+E12,57,Q9,6,Llama 3.3 70B,ordinal,1.0
+E12,57,Q9,6,Llama 3.3 70B,relevance,7.0
+E12,57,Q9,6,Llama 3.3 70B,variety,7.0
+E12,57,Q9,7,Llama 3.2 1B,ordinal,4.0
+E12,57,Q9,7,Llama 3.2 1B,relevance,8.0
+E12,57,Q9,7,Llama 3.2 1B,variety,8.0
+E12,57,Q9,8,Llama 3.2 3B,ordinal,6.0
+E12,57,Q9,8,Llama 3.2 3B,relevance,7.0
+E12,57,Q9,8,Llama 3.2 3B,variety,8.0
+E12,58,Q1,1,Cosine,ordinal,4.0
+E12,58,Q1,1,Cosine,relevance,7.0
+E12,58,Q1,1,Cosine,variety,7.0
+E12,58,Q1,2,MMR,ordinal,3.0
+E12,58,Q1,2,MMR,relevance,8.0
+E12,58,Q1,2,MMR,variety,8.0
+E12,58,Q1,3,GPT-4o,ordinal,1.0
+E12,58,Q1,3,GPT-4o,relevance,8.0
+E12,58,Q1,3,GPT-4o,variety,7.0
+E12,58,Q1,4,GPT-4o-mini,ordinal,5.0
+E12,58,Q1,4,GPT-4o-mini,relevance,7.0
+E12,58,Q1,4,GPT-4o-mini,variety,8.0
+E12,58,Q1,5,GPT-4,ordinal,2.0
+E12,58,Q1,5,GPT-4,relevance,8.0
+E12,58,Q1,5,GPT-4,variety,8.0
+E12,58,Q1,6,Llama 3.3 70B,ordinal,6.0
+E12,58,Q1,6,Llama 3.3 70B,relevance,8.0
+E12,58,Q1,6,Llama 3.3 70B,variety,8.0
+E12,58,Q1,7,Llama 3.2 1B,ordinal,7.0
+E12,58,Q1,7,Llama 3.2 1B,relevance,8.0
+E12,58,Q1,7,Llama 3.2 1B,variety,7.0
+E12,58,Q1,8,Llama 3.2 3B,ordinal,8.0
+E12,58,Q1,8,Llama 3.2 3B,relevance,9.0
+E12,58,Q1,8,Llama 3.2 3B,variety,8.0
+E12,59,Q3,1,Cosine,ordinal,7.0
+E12,59,Q3,1,Cosine,relevance,9.0
+E12,59,Q3,1,Cosine,variety,9.0
+E12,59,Q3,2,MMR,ordinal,8.0
+E12,59,Q3,2,MMR,relevance,8.0
+E12,59,Q3,2,MMR,variety,9.0
+E12,59,Q3,3,GPT-4o,ordinal,4.0
+E12,59,Q3,3,GPT-4o,relevance,8.0
+E12,59,Q3,3,GPT-4o,variety,8.0
+E12,59,Q3,4,GPT-4o-mini,ordinal,5.0
+E12,59,Q3,4,GPT-4o-mini,relevance,8.0
+E12,59,Q3,4,GPT-4o-mini,variety,9.0
+E12,59,Q3,5,GPT-4,ordinal,6.0
+E12,59,Q3,5,GPT-4,relevance,8.0
+E12,59,Q3,5,GPT-4,variety,8.0
+E12,59,Q3,6,Llama 3.3 70B,ordinal,2.0
+E12,59,Q3,6,Llama 3.3 70B,relevance,9.0
+E12,59,Q3,6,Llama 3.3 70B,variety,8.0
+E12,59,Q3,7,Llama 3.2 1B,ordinal,1.0
+E12,59,Q3,7,Llama 3.2 1B,relevance,8.0
+E12,59,Q3,7,Llama 3.2 1B,variety,7.0
+E12,59,Q3,8,Llama 3.2 3B,ordinal,3.0
+E12,59,Q3,8,Llama 3.2 3B,relevance,9.0
+E12,59,Q3,8,Llama 3.2 3B,variety,9.0
+E12,60,Q4,1,Cosine,ordinal,8.0
+E12,60,Q4,1,Cosine,relevance,9.0
+E12,60,Q4,1,Cosine,variety,9.0
+E12,60,Q4,2,MMR,ordinal,4.0
+E12,60,Q4,2,MMR,relevance,8.0
+E12,60,Q4,2,MMR,variety,7.0
+E12,60,Q4,3,GPT-4o,ordinal,7.0
+E12,60,Q4,3,GPT-4o,relevance,8.0
+E12,60,Q4,3,GPT-4o,variety,7.0
+E12,60,Q4,4,GPT-4o-mini,ordinal,1.0
+E12,60,Q4,4,GPT-4o-mini,relevance,8.0
+E12,60,Q4,4,GPT-4o-mini,variety,8.0
+E12,60,Q4,5,GPT-4,ordinal,6.0
+E12,60,Q4,5,GPT-4,relevance,8.0
+E12,60,Q4,5,GPT-4,variety,9.0
+E12,60,Q4,6,Llama 3.3 70B,ordinal,3.0
+E12,60,Q4,6,Llama 3.3 70B,relevance,8.0
+E12,60,Q4,6,Llama 3.3 70B,variety,7.0
+E12,60,Q4,7,Llama 3.2 1B,ordinal,5.0
+E12,60,Q4,7,Llama 3.2 1B,relevance,8.0
+E12,60,Q4,7,Llama 3.2 1B,variety,7.0
+E12,60,Q4,8,Llama 3.2 3B,ordinal,2.0
+E12,60,Q4,8,Llama 3.2 3B,relevance,7.0
+E12,60,Q4,8,Llama 3.2 3B,variety,7.0
+E13,61,Q7,1,Cosine,ordinal,4.0
+E13,61,Q7,1,Cosine,relevance,6.0
+E13,61,Q7,1,Cosine,variety,4.0
+E13,61,Q7,2,MMR,ordinal,3.0
+E13,61,Q7,2,MMR,relevance,3.0
+E13,61,Q7,2,MMR,variety,6.0
+E13,61,Q7,3,GPT-4o,ordinal,1.0
+E13,61,Q7,3,GPT-4o,relevance,7.0
+E13,61,Q7,3,GPT-4o,variety,5.0
+E13,61,Q7,4,GPT-4o-mini,ordinal,2.0
+E13,61,Q7,4,GPT-4o-mini,relevance,7.0
+E13,61,Q7,4,GPT-4o-mini,variety,4.0
+E13,61,Q7,5,GPT-4,ordinal,6.0
+E13,61,Q7,5,GPT-4,relevance,5.0
+E13,61,Q7,5,GPT-4,variety,6.0
+E13,61,Q7,6,Llama 3.3 70B,ordinal,5.0
+E13,61,Q7,6,Llama 3.3 70B,relevance,6.0
+E13,61,Q7,6,Llama 3.3 70B,variety,4.0
+E13,61,Q7,7,Llama 3.2 1B,ordinal,7.0
+E13,61,Q7,7,Llama 3.2 1B,relevance,9.0
+E13,61,Q7,7,Llama 3.2 1B,variety,5.0
+E13,61,Q7,8,Llama 3.2 3B,ordinal,8.0
+E13,61,Q7,8,Llama 3.2 3B,relevance,9.0
+E13,61,Q7,8,Llama 3.2 3B,variety,5.0
+E13,62,Q8,1,Cosine,ordinal,7.0
+E13,62,Q8,1,Cosine,relevance,8.0
+E13,62,Q8,1,Cosine,variety,7.0
+E13,62,Q8,2,MMR,ordinal,6.0
+E13,62,Q8,2,MMR,relevance,7.0
+E13,62,Q8,2,MMR,variety,7.0
+E13,62,Q8,3,GPT-4o,ordinal,8.0
+E13,62,Q8,3,GPT-4o,relevance,8.0
+E13,62,Q8,3,GPT-4o,variety,9.0
+E13,62,Q8,4,GPT-4o-mini,ordinal,2.0
+E13,62,Q8,4,GPT-4o-mini,relevance,4.0
+E13,62,Q8,4,GPT-4o-mini,variety,8.0
+E13,62,Q8,5,GPT-4,ordinal,3.0
+E13,62,Q8,5,GPT-4,relevance,6.0
+E13,62,Q8,5,GPT-4,variety,7.0
+E13,62,Q8,6,Llama 3.3 70B,ordinal,5.0
+E13,62,Q8,6,Llama 3.3 70B,relevance,5.0
+E13,62,Q8,6,Llama 3.3 70B,variety,8.0
+E13,62,Q8,7,Llama 3.2 1B,ordinal,4.0
+E13,62,Q8,7,Llama 3.2 1B,relevance,5.0
+E13,62,Q8,7,Llama 3.2 1B,variety,7.0
+E13,62,Q8,8,Llama 3.2 3B,ordinal,1.0
+E13,62,Q8,8,Llama 3.2 3B,relevance,3.0
+E13,62,Q8,8,Llama 3.2 3B,variety,7.0
+E13,63,Q9,1,Cosine,ordinal,1.0
+E13,63,Q9,1,Cosine,relevance,4.0
+E13,63,Q9,1,Cosine,variety,8.0
+E13,63,Q9,2,MMR,ordinal,2.0
+E13,63,Q9,2,MMR,relevance,3.0
+E13,63,Q9,2,MMR,variety,8.0
+E13,63,Q9,3,GPT-4o,ordinal,4.0
+E13,63,Q9,3,GPT-4o,relevance,6.0
+E13,63,Q9,3,GPT-4o,variety,8.0
+E13,63,Q9,4,GPT-4o-mini,ordinal,3.0
+E13,63,Q9,4,GPT-4o-mini,relevance,6.0
+E13,63,Q9,4,GPT-4o-mini,variety,8.0
+E13,63,Q9,5,GPT-4,ordinal,5.0
+E13,63,Q9,5,GPT-4,relevance,8.0
+E13,63,Q9,5,GPT-4,variety,7.0
+E13,63,Q9,6,Llama 3.3 70B,ordinal,8.0
+E13,63,Q9,6,Llama 3.3 70B,relevance,9.0
+E13,63,Q9,6,Llama 3.3 70B,variety,8.0
+E13,63,Q9,7,Llama 3.2 1B,ordinal,7.0
+E13,63,Q9,7,Llama 3.2 1B,relevance,8.0
+E13,63,Q9,7,Llama 3.2 1B,variety,7.0
+E13,63,Q9,8,Llama 3.2 3B,ordinal,6.0
+E13,63,Q9,8,Llama 3.2 3B,relevance,7.0
+E13,63,Q9,8,Llama 3.2 3B,variety,7.0
+E13,64,Q10,1,Cosine,ordinal,2.0
+E13,64,Q10,1,Cosine,relevance,5.0
+E13,64,Q10,1,Cosine,variety,6.0
+E13,64,Q10,2,MMR,ordinal,1.0
+E13,64,Q10,2,MMR,relevance,5.0
+E13,64,Q10,2,MMR,variety,7.0
+E13,64,Q10,3,GPT-4o,ordinal,3.0
+E13,64,Q10,3,GPT-4o,relevance,7.0
+E13,64,Q10,3,GPT-4o,variety,8.0
+E13,64,Q10,4,GPT-4o-mini,ordinal,4.0
+E13,64,Q10,4,GPT-4o-mini,relevance,6.0
+E13,64,Q10,4,GPT-4o-mini,variety,7.0
+E13,64,Q10,5,GPT-4,ordinal,7.0
+E13,64,Q10,5,GPT-4,relevance,6.0
+E13,64,Q10,5,GPT-4,variety,7.0
+E13,64,Q10,6,Llama 3.3 70B,ordinal,8.0
+E13,64,Q10,6,Llama 3.3 70B,relevance,8.0
+E13,64,Q10,6,Llama 3.3 70B,variety,8.0
+E13,64,Q10,7,Llama 3.2 1B,ordinal,6.0
+E13,64,Q10,7,Llama 3.2 1B,relevance,6.0
+E13,64,Q10,7,Llama 3.2 1B,variety,5.0
+E13,64,Q10,8,Llama 3.2 3B,ordinal,5.0
+E13,64,Q10,8,Llama 3.2 3B,relevance,6.0
+E13,64,Q10,8,Llama 3.2 3B,variety,5.0
+E13,65,Q11,1,Cosine,ordinal,2.0
+E13,65,Q11,1,Cosine,relevance,4.0
+E13,65,Q11,1,Cosine,variety,6.0
+E13,65,Q11,2,MMR,ordinal,1.0
+E13,65,Q11,2,MMR,relevance,4.0
+E13,65,Q11,2,MMR,variety,6.0
+E13,65,Q11,3,GPT-4o,ordinal,4.0
+E13,65,Q11,3,GPT-4o,relevance,7.0
+E13,65,Q11,3,GPT-4o,variety,6.0
+E13,65,Q11,4,GPT-4o-mini,ordinal,3.0
+E13,65,Q11,4,GPT-4o-mini,relevance,5.0
+E13,65,Q11,4,GPT-4o-mini,variety,5.0
+E13,65,Q11,5,GPT-4,ordinal,8.0
+E13,65,Q11,5,GPT-4,relevance,8.0
+E13,65,Q11,5,GPT-4,variety,8.0
+E13,65,Q11,6,Llama 3.3 70B,ordinal,6.0
+E13,65,Q11,6,Llama 3.3 70B,relevance,7.0
+E13,65,Q11,6,Llama 3.3 70B,variety,6.0
+E13,65,Q11,7,Llama 3.2 1B,ordinal,5.0
+E13,65,Q11,7,Llama 3.2 1B,relevance,7.0
+E13,65,Q11,7,Llama 3.2 1B,variety,6.0
+E13,65,Q11,8,Llama 3.2 3B,ordinal,7.0
+E13,65,Q11,8,Llama 3.2 3B,relevance,7.0
+E13,65,Q11,8,Llama 3.2 3B,variety,6.0
+E14,66,Q5,1,Cosine,ordinal,2.0
+E14,66,Q5,1,Cosine,relevance,5.0
+E14,66,Q5,1,Cosine,variety,9.0
+E14,66,Q5,2,MMR,ordinal,4.0
+E14,66,Q5,2,MMR,relevance,3.0
+E14,66,Q5,2,MMR,variety,10.0
+E14,66,Q5,3,GPT-4o,ordinal,3.0
+E14,66,Q5,3,GPT-4o,relevance,4.0
+E14,66,Q5,3,GPT-4o,variety,10.0
+E14,66,Q5,4,GPT-4o-mini,ordinal,5.0
+E14,66,Q5,4,GPT-4o-mini,relevance,2.0
+E14,66,Q5,4,GPT-4o-mini,variety,9.0
+E14,66,Q5,5,GPT-4,ordinal,1.0
+E14,66,Q5,5,GPT-4,relevance,5.0
+E14,66,Q5,5,GPT-4,variety,9.0
+E14,66,Q5,6,Llama 3.3 70B,ordinal,8.0
+E14,66,Q5,6,Llama 3.3 70B,relevance,2.0
+E14,66,Q5,6,Llama 3.3 70B,variety,8.0
+E14,66,Q5,7,Llama 3.2 1B,ordinal,6.0
+E14,66,Q5,7,Llama 3.2 1B,relevance,2.0
+E14,66,Q5,7,Llama 3.2 1B,variety,8.0
+E14,66,Q5,8,Llama 3.2 3B,ordinal,7.0
+E14,66,Q5,8,Llama 3.2 3B,relevance,2.0
+E14,66,Q5,8,Llama 3.2 3B,variety,8.0
+E14,67,Q2,1,Cosine,ordinal,5.0
+E14,67,Q2,1,Cosine,relevance,8.0
+E14,67,Q2,1,Cosine,variety,9.0
+E14,67,Q2,2,MMR,ordinal,8.0
+E14,67,Q2,2,MMR,relevance,7.0
+E14,67,Q2,2,MMR,variety,10.0
+E14,67,Q2,3,GPT-4o,ordinal,6.0
+E14,67,Q2,3,GPT-4o,relevance,7.0
+E14,67,Q2,3,GPT-4o,variety,8.0
+E14,67,Q2,4,GPT-4o-mini,ordinal,7.0
+E14,67,Q2,4,GPT-4o-mini,relevance,7.0
+E14,67,Q2,4,GPT-4o-mini,variety,9.0
+E14,67,Q2,5,GPT-4,ordinal,3.0
+E14,67,Q2,5,GPT-4,relevance,9.0
+E14,67,Q2,5,GPT-4,variety,9.0
+E14,67,Q2,6,Llama 3.3 70B,ordinal,4.0
+E14,67,Q2,6,Llama 3.3 70B,relevance,8.0
+E14,67,Q2,6,Llama 3.3 70B,variety,10.0
+E14,67,Q2,7,Llama 3.2 1B,ordinal,2.0
+E14,67,Q2,7,Llama 3.2 1B,relevance,9.0
+E14,67,Q2,7,Llama 3.2 1B,variety,10.0
+E14,67,Q2,8,Llama 3.2 3B,ordinal,1.0
+E14,67,Q2,8,Llama 3.2 3B,relevance,9.0
+E14,67,Q2,8,Llama 3.2 3B,variety,10.0
+E14,68,Q9,1,Cosine,ordinal,6.0
+E14,68,Q9,1,Cosine,relevance,6.0
+E14,68,Q9,1,Cosine,variety,10.0
+E14,68,Q9,2,MMR,ordinal,7.0
+E14,68,Q9,2,MMR,relevance,6.0
+E14,68,Q9,2,MMR,variety,10.0
+E14,68,Q9,3,GPT-4o,ordinal,8.0
+E14,68,Q9,3,GPT-4o,relevance,5.0
+E14,68,Q9,3,GPT-4o,variety,9.0
+E14,68,Q9,4,GPT-4o-mini,ordinal,5.0
+E14,68,Q9,4,GPT-4o-mini,relevance,7.0
+E14,68,Q9,4,GPT-4o-mini,variety,9.0
+E14,68,Q9,5,GPT-4,ordinal,4.0
+E14,68,Q9,5,GPT-4,relevance,7.0
+E14,68,Q9,5,GPT-4,variety,9.0
+E14,68,Q9,6,Llama 3.3 70B,ordinal,3.0
+E14,68,Q9,6,Llama 3.3 70B,relevance,8.0
+E14,68,Q9,6,Llama 3.3 70B,variety,9.0
+E14,68,Q9,7,Llama 3.2 1B,ordinal,1.0
+E14,68,Q9,7,Llama 3.2 1B,relevance,8.0
+E14,68,Q9,7,Llama 3.2 1B,variety,9.0
+E14,68,Q9,8,Llama 3.2 3B,ordinal,2.0
+E14,68,Q9,8,Llama 3.2 3B,relevance,8.0
+E14,68,Q9,8,Llama 3.2 3B,variety,9.0
+E14,69,Q8,1,Cosine,ordinal,4.0
+E14,69,Q8,1,Cosine,relevance,8.0
+E14,69,Q8,1,Cosine,variety,10.0
+E14,69,Q8,2,MMR,ordinal,6.0
+E14,69,Q8,2,MMR,relevance,7.0
+E14,69,Q8,2,MMR,variety,10.0
+E14,69,Q8,3,GPT-4o,ordinal,7.0
+E14,69,Q8,3,GPT-4o,relevance,7.0
+E14,69,Q8,3,GPT-4o,variety,10.0
+E14,69,Q8,4,GPT-4o-mini,ordinal,5.0
+E14,69,Q8,4,GPT-4o-mini,relevance,7.0
+E14,69,Q8,4,GPT-4o-mini,variety,10.0
+E14,69,Q8,5,GPT-4,ordinal,2.0
+E14,69,Q8,5,GPT-4,relevance,9.0
+E14,69,Q8,5,GPT-4,variety,10.0
+E14,69,Q8,6,Llama 3.3 70B,ordinal,1.0
+E14,69,Q8,6,Llama 3.3 70B,relevance,9.0
+E14,69,Q8,6,Llama 3.3 70B,variety,9.0
+E14,69,Q8,7,Llama 3.2 1B,ordinal,3.0
+E14,69,Q8,7,Llama 3.2 1B,relevance,9.0
+E14,69,Q8,7,Llama 3.2 1B,variety,10.0
+E14,69,Q8,8,Llama 3.2 3B,ordinal,8.0
+E14,69,Q8,8,Llama 3.2 3B,relevance,7.0
+E14,69,Q8,8,Llama 3.2 3B,variety,7.0
+E14,70,Q1,1,Cosine,ordinal,2.0
+E14,70,Q1,1,Cosine,relevance,7.0
+E14,70,Q1,1,Cosine,variety,9.0
+E14,70,Q1,2,MMR,ordinal,4.0
+E14,70,Q1,2,MMR,relevance,7.0
+E14,70,Q1,2,MMR,variety,9.0
+E14,70,Q1,3,GPT-4o,ordinal,8.0
+E14,70,Q1,3,GPT-4o,relevance,5.0
+E14,70,Q1,3,GPT-4o,variety,9.0
+E14,70,Q1,4,GPT-4o-mini,ordinal,1.0
+E14,70,Q1,4,GPT-4o-mini,relevance,7.0
+E14,70,Q1,4,GPT-4o-mini,variety,10.0
+E14,70,Q1,5,GPT-4,ordinal,6.0
+E14,70,Q1,5,GPT-4,relevance,7.0
+E14,70,Q1,5,GPT-4,variety,9.0
+E14,70,Q1,6,Llama 3.3 70B,ordinal,7.0
+E14,70,Q1,6,Llama 3.3 70B,relevance,6.0
+E14,70,Q1,6,Llama 3.3 70B,variety,9.0
+E14,70,Q1,7,Llama 3.2 1B,ordinal,3.0
+E14,70,Q1,7,Llama 3.2 1B,relevance,7.0
+E14,70,Q1,7,Llama 3.2 1B,variety,9.0
+E14,70,Q1,8,Llama 3.2 3B,ordinal,5.0
+E14,70,Q1,8,Llama 3.2 3B,relevance,7.0
+E14,70,Q1,8,Llama 3.2 3B,variety,9.0
+E15,71,Q6,1,Cosine,ordinal,2.0
+E15,71,Q6,1,Cosine,relevance,6.0
+E15,71,Q6,1,Cosine,variety,6.0
+E15,71,Q6,2,MMR,ordinal,7.0
+E15,71,Q6,2,MMR,relevance,8.0
+E15,71,Q6,2,MMR,variety,8.0
+E15,71,Q6,3,GPT-4o,ordinal,4.0
+E15,71,Q6,3,GPT-4o,relevance,7.0
+E15,71,Q6,3,GPT-4o,variety,7.0
+E15,71,Q6,4,GPT-4o-mini,ordinal,8.0
+E15,71,Q6,4,GPT-4o-mini,relevance,9.0
+E15,71,Q6,4,GPT-4o-mini,variety,10.0
+E15,71,Q6,5,GPT-4,ordinal,5.0
+E15,71,Q6,5,GPT-4,relevance,7.0
+E15,71,Q6,5,GPT-4,variety,6.0
+E15,71,Q6,6,Llama 3.3 70B,ordinal,1.0
+E15,71,Q6,6,Llama 3.3 70B,relevance,6.0
+E15,71,Q6,6,Llama 3.3 70B,variety,7.0
+E15,71,Q6,7,Llama 3.2 1B,ordinal,6.0
+E15,71,Q6,7,Llama 3.2 1B,relevance,8.0
+E15,71,Q6,7,Llama 3.2 1B,variety,6.0
+E15,71,Q6,8,Llama 3.2 3B,ordinal,3.0
+E15,71,Q6,8,Llama 3.2 3B,relevance,6.0
+E15,71,Q6,8,Llama 3.2 3B,variety,7.0
+E15,72,Q2,1,Cosine,ordinal,3.0
+E15,72,Q2,1,Cosine,relevance,6.0
+E15,72,Q2,1,Cosine,variety,8.0
+E15,72,Q2,2,MMR,ordinal,1.0
+E15,72,Q2,2,MMR,relevance,3.0
+E15,72,Q2,2,MMR,variety,10.0
+E15,72,Q2,3,GPT-4o,ordinal,5.0
+E15,72,Q2,3,GPT-4o,relevance,7.0
+E15,72,Q2,3,GPT-4o,variety,9.0
+E15,72,Q2,4,GPT-4o-mini,ordinal,2.0
+E15,72,Q2,4,GPT-4o-mini,relevance,4.0
+E15,72,Q2,4,GPT-4o-mini,variety,8.0
+E15,72,Q2,5,GPT-4,ordinal,4.0
+E15,72,Q2,5,GPT-4,relevance,6.0
+E15,72,Q2,5,GPT-4,variety,8.0
+E15,72,Q2,6,Llama 3.3 70B,ordinal,8.0
+E15,72,Q2,6,Llama 3.3 70B,relevance,9.0
+E15,72,Q2,6,Llama 3.3 70B,variety,4.0
+E15,72,Q2,7,Llama 3.2 1B,ordinal,7.0
+E15,72,Q2,7,Llama 3.2 1B,relevance,9.0
+E15,72,Q2,7,Llama 3.2 1B,variety,6.0
+E15,72,Q2,8,Llama 3.2 3B,ordinal,6.0
+E15,72,Q2,8,Llama 3.2 3B,relevance,9.0
+E15,72,Q2,8,Llama 3.2 3B,variety,4.0
+E15,73,Q11,1,Cosine,ordinal,3.0
+E15,73,Q11,1,Cosine,relevance,8.0
+E15,73,Q11,1,Cosine,variety,8.0
+E15,73,Q11,2,MMR,ordinal,8.0
+E15,73,Q11,2,MMR,relevance,9.0
+E15,73,Q11,2,MMR,variety,10.0
+E15,73,Q11,3,GPT-4o,ordinal,4.0
+E15,73,Q11,3,GPT-4o,relevance,6.0
+E15,73,Q11,3,GPT-4o,variety,10.0
+E15,73,Q11,4,GPT-4o-mini,ordinal,7.0
+E15,73,Q11,4,GPT-4o-mini,relevance,8.0
+E15,73,Q11,4,GPT-4o-mini,variety,8.0
+E15,73,Q11,5,GPT-4,ordinal,5.0
+E15,73,Q11,5,GPT-4,relevance,7.0
+E15,73,Q11,5,GPT-4,variety,8.0
+E15,73,Q11,6,Llama 3.3 70B,ordinal,6.0
+E15,73,Q11,6,Llama 3.3 70B,relevance,9.0
+E15,73,Q11,6,Llama 3.3 70B,variety,7.0
+E15,73,Q11,7,Llama 3.2 1B,ordinal,2.0
+E15,73,Q11,7,Llama 3.2 1B,relevance,7.0
+E15,73,Q11,7,Llama 3.2 1B,variety,6.0
+E15,73,Q11,8,Llama 3.2 3B,ordinal,1.0
+E15,73,Q11,8,Llama 3.2 3B,relevance,8.0
+E15,73,Q11,8,Llama 3.2 3B,variety,5.0
+E15,74,Q7,1,Cosine,ordinal,3.0
+E15,74,Q7,1,Cosine,relevance,7.0
+E15,74,Q7,1,Cosine,variety,9.0
+E15,74,Q7,2,MMR,ordinal,1.0
+E15,74,Q7,2,MMR,relevance,5.0
+E15,74,Q7,2,MMR,variety,9.0
+E15,74,Q7,3,GPT-4o,ordinal,8.0
+E15,74,Q7,3,GPT-4o,relevance,9.0
+E15,74,Q7,3,GPT-4o,variety,8.0
+E15,74,Q7,4,GPT-4o-mini,ordinal,6.0
+E15,74,Q7,4,GPT-4o-mini,relevance,7.0
+E15,74,Q7,4,GPT-4o-mini,variety,7.0
+E15,74,Q7,5,GPT-4,ordinal,4.0
+E15,74,Q7,5,GPT-4,relevance,7.0
+E15,74,Q7,5,GPT-4,variety,8.0
+E15,74,Q7,6,Llama 3.3 70B,ordinal,7.0
+E15,74,Q7,6,Llama 3.3 70B,relevance,9.0
+E15,74,Q7,6,Llama 3.3 70B,variety,8.0
+E15,74,Q7,7,Llama 3.2 1B,ordinal,5.0
+E15,74,Q7,7,Llama 3.2 1B,relevance,8.0
+E15,74,Q7,7,Llama 3.2 1B,variety,7.0
+E15,74,Q7,8,Llama 3.2 3B,ordinal,2.0
+E15,74,Q7,8,Llama 3.2 3B,relevance,8.0
+E15,74,Q7,8,Llama 3.2 3B,variety,5.0
+E15,75,Q8,1,Cosine,ordinal,7.0
+E15,75,Q8,1,Cosine,relevance,9.0
+E15,75,Q8,1,Cosine,variety,6.0
+E15,75,Q8,2,MMR,ordinal,5.0
+E15,75,Q8,2,MMR,relevance,6.0
+E15,75,Q8,2,MMR,variety,7.0
+E15,75,Q8,3,GPT-4o,ordinal,1.0
+E15,75,Q8,3,GPT-4o,relevance,3.0
+E15,75,Q8,3,GPT-4o,variety,8.0
+E15,75,Q8,4,GPT-4o-mini,ordinal,3.0
+E15,75,Q8,4,GPT-4o-mini,relevance,6.0
+E15,75,Q8,4,GPT-4o-mini,variety,6.0
+E15,75,Q8,5,GPT-4,ordinal,2.0
+E15,75,Q8,5,GPT-4,relevance,5.0
+E15,75,Q8,5,GPT-4,variety,8.0
+E15,75,Q8,6,Llama 3.3 70B,ordinal,8.0
+E15,75,Q8,6,Llama 3.3 70B,relevance,9.0
+E15,75,Q8,6,Llama 3.3 70B,variety,6.0
+E15,75,Q8,7,Llama 3.2 1B,ordinal,6.0
+E15,75,Q8,7,Llama 3.2 1B,relevance,8.0
+E15,75,Q8,7,Llama 3.2 1B,variety,7.0
+E15,75,Q8,8,Llama 3.2 3B,ordinal,4.0
+E15,75,Q8,8,Llama 3.2 3B,relevance,7.0
+E15,75,Q8,8,Llama 3.2 3B,variety,7.0
+E16,76,Q1,1,Cosine,ordinal,3.0
+E16,76,Q1,1,Cosine,relevance,8.0
+E16,76,Q1,1,Cosine,variety,9.0
+E16,76,Q1,2,MMR,ordinal,4.0
+E16,76,Q1,2,MMR,relevance,8.0
+E16,76,Q1,2,MMR,variety,8.0
+E16,76,Q1,3,GPT-4o,ordinal,1.0
+E16,76,Q1,3,GPT-4o,relevance,7.0
+E16,76,Q1,3,GPT-4o,variety,8.0
+E16,76,Q1,4,GPT-4o-mini,ordinal,2.0
+E16,76,Q1,4,GPT-4o-mini,relevance,7.0
+E16,76,Q1,4,GPT-4o-mini,variety,9.0
+E16,76,Q1,5,GPT-4,ordinal,8.0
+E16,76,Q1,5,GPT-4,relevance,10.0
+E16,76,Q1,5,GPT-4,variety,10.0
+E16,76,Q1,6,Llama 3.3 70B,ordinal,6.0
+E16,76,Q1,6,Llama 3.3 70B,relevance,9.0
+E16,76,Q1,6,Llama 3.3 70B,variety,10.0
+E16,76,Q1,7,Llama 3.2 1B,ordinal,5.0
+E16,76,Q1,7,Llama 3.2 1B,relevance,9.0
+E16,76,Q1,7,Llama 3.2 1B,variety,10.0
+E16,76,Q1,8,Llama 3.2 3B,ordinal,7.0
+E16,76,Q1,8,Llama 3.2 3B,relevance,10.0
+E16,76,Q1,8,Llama 3.2 3B,variety,10.0
+E16,77,Q2,1,Cosine,ordinal,3.0
+E16,77,Q2,1,Cosine,relevance,8.0
+E16,77,Q2,1,Cosine,variety,7.0
+E16,77,Q2,2,MMR,ordinal,4.0
+E16,77,Q2,2,MMR,relevance,7.0
+E16,77,Q2,2,MMR,variety,8.0
+E16,77,Q2,3,GPT-4o,ordinal,5.0
+E16,77,Q2,3,GPT-4o,relevance,8.0
+E16,77,Q2,3,GPT-4o,variety,9.0
+E16,77,Q2,4,GPT-4o-mini,ordinal,2.0
+E16,77,Q2,4,GPT-4o-mini,relevance,7.0
+E16,77,Q2,4,GPT-4o-mini,variety,8.0
+E16,77,Q2,5,GPT-4,ordinal,1.0
+E16,77,Q2,5,GPT-4,relevance,7.0
+E16,77,Q2,5,GPT-4,variety,6.0
+E16,77,Q2,6,Llama 3.3 70B,ordinal,8.0
+E16,77,Q2,6,Llama 3.3 70B,relevance,10.0
+E16,77,Q2,6,Llama 3.3 70B,variety,10.0
+E16,77,Q2,7,Llama 3.2 1B,ordinal,7.0
+E16,77,Q2,7,Llama 3.2 1B,relevance,10.0
+E16,77,Q2,7,Llama 3.2 1B,variety,9.0
+E16,77,Q2,8,Llama 3.2 3B,ordinal,6.0
+E16,77,Q2,8,Llama 3.2 3B,relevance,9.0
+E16,77,Q2,8,Llama 3.2 3B,variety,8.0
+E16,78,Q7,1,Cosine,ordinal,2.0
+E16,78,Q7,1,Cosine,relevance,8.0
+E16,78,Q7,1,Cosine,variety,8.0
+E16,78,Q7,2,MMR,ordinal,3.0
+E16,78,Q7,2,MMR,relevance,8.0
+E16,78,Q7,2,MMR,variety,7.0
+E16,78,Q7,3,GPT-4o,ordinal,6.0
+E16,78,Q7,3,GPT-4o,relevance,9.0
+E16,78,Q7,3,GPT-4o,variety,9.0
+E16,78,Q7,4,GPT-4o-mini,ordinal,7.0
+E16,78,Q7,4,GPT-4o-mini,relevance,10.0
+E16,78,Q7,4,GPT-4o-mini,variety,9.0
+E16,78,Q7,5,GPT-4,ordinal,8.0
+E16,78,Q7,5,GPT-4,relevance,10.0
+E16,78,Q7,5,GPT-4,variety,10.0
+E16,78,Q7,6,Llama 3.3 70B,ordinal,1.0
+E16,78,Q7,6,Llama 3.3 70B,relevance,8.0
+E16,78,Q7,6,Llama 3.3 70B,variety,7.0
+E16,78,Q7,7,Llama 3.2 1B,ordinal,4.0
+E16,78,Q7,7,Llama 3.2 1B,relevance,7.0
+E16,78,Q7,7,Llama 3.2 1B,variety,8.0
+E16,78,Q7,8,Llama 3.2 3B,ordinal,5.0
+E16,78,Q7,8,Llama 3.2 3B,relevance,7.0
+E16,78,Q7,8,Llama 3.2 3B,variety,7.0
+E16,79,Q9,1,Cosine,ordinal,7.0
+E16,79,Q9,1,Cosine,relevance,9.0
+E16,79,Q9,1,Cosine,variety,10.0
+E16,79,Q9,2,MMR,ordinal,5.0
+E16,79,Q9,2,MMR,relevance,7.0
+E16,79,Q9,2,MMR,variety,8.0
+E16,79,Q9,3,GPT-4o,ordinal,3.0
+E16,79,Q9,3,GPT-4o,relevance,8.0
+E16,79,Q9,3,GPT-4o,variety,7.0
+E16,79,Q9,4,GPT-4o-mini,ordinal,8.0
+E16,79,Q9,4,GPT-4o-mini,relevance,10.0
+E16,79,Q9,4,GPT-4o-mini,variety,10.0
+E16,79,Q9,5,GPT-4,ordinal,6.0
+E16,79,Q9,5,GPT-4,relevance,9.0
+E16,79,Q9,5,GPT-4,variety,8.0
+E16,79,Q9,6,Llama 3.3 70B,ordinal,2.0
+E16,79,Q9,6,Llama 3.3 70B,relevance,7.0
+E16,79,Q9,6,Llama 3.3 70B,variety,7.0
+E16,79,Q9,7,Llama 3.2 1B,ordinal,1.0
+E16,79,Q9,7,Llama 3.2 1B,relevance,7.0
+E16,79,Q9,7,Llama 3.2 1B,variety,6.0
+E16,79,Q9,8,Llama 3.2 3B,ordinal,4.0
+E16,79,Q9,8,Llama 3.2 3B,relevance,8.0
+E16,79,Q9,8,Llama 3.2 3B,variety,8.0
+E16,80,Q11,1,Cosine,ordinal,4.0
+E16,80,Q11,1,Cosine,relevance,8.0
+E16,80,Q11,1,Cosine,variety,8.0
+E16,80,Q11,2,MMR,ordinal,6.0
+E16,80,Q11,2,MMR,relevance,9.0
+E16,80,Q11,2,MMR,variety,8.0
+E16,80,Q11,3,GPT-4o,ordinal,5.0
+E16,80,Q11,3,GPT-4o,relevance,9.0
+E16,80,Q11,3,GPT-4o,variety,9.0
+E16,80,Q11,4,GPT-4o-mini,ordinal,7.0
+E16,80,Q11,4,GPT-4o-mini,relevance,10.0
+E16,80,Q11,4,GPT-4o-mini,variety,9.0
+E16,80,Q11,5,GPT-4,ordinal,2.0
+E16,80,Q11,5,GPT-4,relevance,7.0
+E16,80,Q11,5,GPT-4,variety,7.0
+E16,80,Q11,6,Llama 3.3 70B,ordinal,8.0
+E16,80,Q11,6,Llama 3.3 70B,relevance,10.0
+E16,80,Q11,6,Llama 3.3 70B,variety,10.0
+E16,80,Q11,7,Llama 3.2 1B,ordinal,1.0
+E16,80,Q11,7,Llama 3.2 1B,relevance,6.0
+E16,80,Q11,7,Llama 3.2 1B,variety,6.0
+E16,80,Q11,8,Llama 3.2 3B,ordinal,3.0
+E16,80,Q11,8,Llama 3.2 3B,relevance,7.0
+E16,80,Q11,8,Llama 3.2 3B,variety,8.0
+E17,81,Q3,1,Cosine,ordinal,8.0
+E17,81,Q3,1,Cosine,relevance,9.0
+E17,81,Q3,1,Cosine,variety,9.0
+E17,81,Q3,2,MMR,ordinal,7.0
+E17,81,Q3,2,MMR,relevance,9.0
+E17,81,Q3,2,MMR,variety,9.0
+E17,81,Q3,3,GPT-4o,ordinal,6.0
+E17,81,Q3,3,GPT-4o,relevance,8.0
+E17,81,Q3,3,GPT-4o,variety,9.0
+E17,81,Q3,4,GPT-4o-mini,ordinal,5.0
+E17,81,Q3,4,GPT-4o-mini,relevance,8.0
+E17,81,Q3,4,GPT-4o-mini,variety,9.0
+E17,81,Q3,5,GPT-4,ordinal,3.0
+E17,81,Q3,5,GPT-4,relevance,6.0
+E17,81,Q3,5,GPT-4,variety,9.0
+E17,81,Q3,6,Llama 3.3 70B,ordinal,2.0
+E17,81,Q3,6,Llama 3.3 70B,relevance,5.0
+E17,81,Q3,6,Llama 3.3 70B,variety,9.0
+E17,81,Q3,7,Llama 3.2 1B,ordinal,1.0
+E17,81,Q3,7,Llama 3.2 1B,relevance,5.0
+E17,81,Q3,7,Llama 3.2 1B,variety,8.0
+E17,81,Q3,8,Llama 3.2 3B,ordinal,4.0
+E17,81,Q3,8,Llama 3.2 3B,relevance,7.0
+E17,81,Q3,8,Llama 3.2 3B,variety,9.0
+E17,82,Q4,1,Cosine,ordinal,2.0
+E17,82,Q4,1,Cosine,relevance,8.0
+E17,82,Q4,1,Cosine,variety,8.0
+E17,82,Q4,2,MMR,ordinal,1.0
+E17,82,Q4,2,MMR,relevance,7.0
+E17,82,Q4,2,MMR,variety,8.0
+E17,82,Q4,3,GPT-4o,ordinal,3.0
+E17,82,Q4,3,GPT-4o,relevance,8.0
+E17,82,Q4,3,GPT-4o,variety,8.0
+E17,82,Q4,4,GPT-4o-mini,ordinal,4.0
+E17,82,Q4,4,GPT-4o-mini,relevance,9.0
+E17,82,Q4,4,GPT-4o-mini,variety,8.0
+E17,82,Q4,5,GPT-4,ordinal,5.0
+E17,82,Q4,5,GPT-4,relevance,9.0
+E17,82,Q4,5,GPT-4,variety,8.0
+E17,82,Q4,6,Llama 3.3 70B,ordinal,7.0
+E17,82,Q4,6,Llama 3.3 70B,relevance,9.0
+E17,82,Q4,6,Llama 3.3 70B,variety,7.0
+E17,82,Q4,7,Llama 3.2 1B,ordinal,6.0
+E17,82,Q4,7,Llama 3.2 1B,relevance,9.0
+E17,82,Q4,7,Llama 3.2 1B,variety,8.0
+E17,82,Q4,8,Llama 3.2 3B,ordinal,8.0
+E17,82,Q4,8,Llama 3.2 3B,relevance,9.0
+E17,82,Q4,8,Llama 3.2 3B,variety,8.0
+E17,83,Q1,1,Cosine,ordinal,8.0
+E17,83,Q1,1,Cosine,relevance,9.0
+E17,83,Q1,1,Cosine,variety,9.0
+E17,83,Q1,2,MMR,ordinal,6.0
+E17,83,Q1,2,MMR,relevance,7.0
+E17,83,Q1,2,MMR,variety,9.0
+E17,83,Q1,3,GPT-4o,ordinal,4.0
+E17,83,Q1,3,GPT-4o,relevance,8.0
+E17,83,Q1,3,GPT-4o,variety,9.0
+E17,83,Q1,4,GPT-4o-mini,ordinal,5.0
+E17,83,Q1,4,GPT-4o-mini,relevance,8.0
+E17,83,Q1,4,GPT-4o-mini,variety,9.0
+E17,83,Q1,5,GPT-4,ordinal,8.0
+E17,83,Q1,5,GPT-4,relevance,9.0
+E17,83,Q1,5,GPT-4,variety,9.0
+E17,83,Q1,6,Llama 3.3 70B,ordinal,7.0
+E17,83,Q1,6,Llama 3.3 70B,relevance,8.0
+E17,83,Q1,6,Llama 3.3 70B,variety,9.0
+E17,83,Q1,7,Llama 3.2 1B,ordinal,8.0
+E17,83,Q1,7,Llama 3.2 1B,relevance,9.0
+E17,83,Q1,7,Llama 3.2 1B,variety,9.0
+E17,83,Q1,8,Llama 3.2 3B,ordinal,7.0
+E17,83,Q1,8,Llama 3.2 3B,relevance,8.0
+E17,83,Q1,8,Llama 3.2 3B,variety,9.0
+E17,84,Q10,1,Cosine,ordinal,5.0
+E17,84,Q10,1,Cosine,relevance,8.0
+E17,84,Q10,1,Cosine,variety,9.0
+E17,84,Q10,2,MMR,ordinal,4.0
+E17,84,Q10,2,MMR,relevance,7.0
+E17,84,Q10,2,MMR,variety,9.0
+E17,84,Q10,3,GPT-4o,ordinal,3.0
+E17,84,Q10,3,GPT-4o,relevance,8.0
+E17,84,Q10,3,GPT-4o,variety,9.0
+E17,84,Q10,4,GPT-4o-mini,ordinal,2.0
+E17,84,Q10,4,GPT-4o-mini,relevance,8.0
+E17,84,Q10,4,GPT-4o-mini,variety,9.0
+E17,84,Q10,5,GPT-4,ordinal,6.0
+E17,84,Q10,5,GPT-4,relevance,9.0
+E17,84,Q10,5,GPT-4,variety,9.0
+E17,84,Q10,6,Llama 3.3 70B,ordinal,8.0
+E17,84,Q10,6,Llama 3.3 70B,relevance,9.0
+E17,84,Q10,6,Llama 3.3 70B,variety,8.0
+E17,84,Q10,7,Llama 3.2 1B,ordinal,7.0
+E17,84,Q10,7,Llama 3.2 1B,relevance,9.0
+E17,84,Q10,7,Llama 3.2 1B,variety,8.0
+E17,84,Q10,8,Llama 3.2 3B,ordinal,7.0
+E17,84,Q10,8,Llama 3.2 3B,relevance,9.0
+E17,84,Q10,8,Llama 3.2 3B,variety,8.0
+E17,85,Q8,1,Cosine,ordinal,7.0
+E17,85,Q8,1,Cosine,relevance,9.0
+E17,85,Q8,1,Cosine,variety,9.0
+E17,85,Q8,2,MMR,ordinal,6.0
+E17,85,Q8,2,MMR,relevance,9.0
+E17,85,Q8,2,MMR,variety,9.0
+E17,85,Q8,3,GPT-4o,ordinal,4.0
+E17,85,Q8,3,GPT-4o,relevance,8.0
+E17,85,Q8,3,GPT-4o,variety,9.0
+E17,85,Q8,4,GPT-4o-mini,ordinal,5.0
+E17,85,Q8,4,GPT-4o-mini,relevance,8.0
+E17,85,Q8,4,GPT-4o-mini,variety,9.0
+E17,85,Q8,5,GPT-4,ordinal,8.0
+E17,85,Q8,5,GPT-4,relevance,8.0
+E17,85,Q8,5,GPT-4,variety,9.0
+E17,85,Q8,6,Llama 3.3 70B,ordinal,3.0
+E17,85,Q8,6,Llama 3.3 70B,relevance,8.0
+E17,85,Q8,6,Llama 3.3 70B,variety,9.0
+E17,85,Q8,7,Llama 3.2 1B,ordinal,1.0
+E17,85,Q8,7,Llama 3.2 1B,relevance,7.0
+E17,85,Q8,7,Llama 3.2 1B,variety,9.0
+E17,85,Q8,8,Llama 3.2 3B,ordinal,2.0
+E17,85,Q8,8,Llama 3.2 3B,relevance,7.0
+E17,85,Q8,8,Llama 3.2 3B,variety,9.0
+E18,86,Q6,1,Cosine,ordinal,6.0
+E18,86,Q6,1,Cosine,relevance,10.0
+E18,86,Q6,1,Cosine,variety,9.0
+E18,86,Q6,2,MMR,ordinal,7.0
+E18,86,Q6,2,MMR,relevance,6.0
+E18,86,Q6,2,MMR,variety,8.0
+E18,86,Q6,3,GPT-4o,ordinal,4.0
+E18,86,Q6,3,GPT-4o,relevance,3.0
+E18,86,Q6,3,GPT-4o,variety,7.0
+E18,86,Q6,4,GPT-4o-mini,ordinal,8.0
+E18,86,Q6,4,GPT-4o-mini,relevance,9.0
+E18,86,Q6,4,GPT-4o-mini,variety,10.0
+E18,86,Q6,5,GPT-4,ordinal,6.0
+E18,86,Q6,5,GPT-4,relevance,10.0
+E18,86,Q6,5,GPT-4,variety,9.0
+E18,86,Q6,6,Llama 3.3 70B,ordinal,5.0
+E18,86,Q6,6,Llama 3.3 70B,relevance,6.0
+E18,86,Q6,6,Llama 3.3 70B,variety,8.0
+E18,86,Q6,7,Llama 3.2 1B,ordinal,6.0
+E18,86,Q6,7,Llama 3.2 1B,relevance,10.0
+E18,86,Q6,7,Llama 3.2 1B,variety,9.0
+E18,86,Q6,8,Llama 3.2 3B,ordinal,5.0
+E18,86,Q6,8,Llama 3.2 3B,relevance,6.0
+E18,86,Q6,8,Llama 3.2 3B,variety,8.0
+E18,87,Q10,1,Cosine,ordinal,6.0
+E18,87,Q10,1,Cosine,relevance,10.0
+E18,87,Q10,1,Cosine,variety,9.0
+E18,87,Q10,2,MMR,ordinal,4.0
+E18,87,Q10,2,MMR,relevance,6.0
+E18,87,Q10,2,MMR,variety,8.0
+E18,87,Q10,3,GPT-4o,ordinal,5.0
+E18,87,Q10,3,GPT-4o,relevance,9.0
+E18,87,Q10,3,GPT-4o,variety,6.0
+E18,87,Q10,4,GPT-4o-mini,ordinal,7.0
+E18,87,Q10,4,GPT-4o-mini,relevance,8.0
+E18,87,Q10,4,GPT-4o-mini,variety,9.0
+E18,87,Q10,5,GPT-4,ordinal,8.0
+E18,87,Q10,5,GPT-4,relevance,10.0
+E18,87,Q10,5,GPT-4,variety,10.0
+E18,87,Q10,6,Llama 3.3 70B,ordinal,1.0
+E18,87,Q10,6,Llama 3.3 70B,relevance,3.0
+E18,87,Q10,6,Llama 3.3 70B,variety,2.0
+E18,87,Q10,7,Llama 3.2 1B,ordinal,3.0
+E18,87,Q10,7,Llama 3.2 1B,relevance,2.0
+E18,87,Q10,7,Llama 3.2 1B,variety,3.0
+E18,87,Q10,8,Llama 3.2 3B,ordinal,2.0
+E18,87,Q10,8,Llama 3.2 3B,relevance,2.0
+E18,87,Q10,8,Llama 3.2 3B,variety,2.0
+E18,88,Q11,1,Cosine,ordinal,3.0
+E18,88,Q11,1,Cosine,relevance,5.0
+E18,88,Q11,1,Cosine,variety,8.0
+E18,88,Q11,2,MMR,ordinal,4.0
+E18,88,Q11,2,MMR,relevance,5.0
+E18,88,Q11,2,MMR,variety,6.0
+E18,88,Q11,3,GPT-4o,ordinal,8.0
+E18,88,Q11,3,GPT-4o,relevance,9.0
+E18,88,Q11,3,GPT-4o,variety,9.0
+E18,88,Q11,4,GPT-4o-mini,ordinal,5.0
+E18,88,Q11,4,GPT-4o-mini,relevance,6.0
+E18,88,Q11,4,GPT-4o-mini,variety,4.0
+E18,88,Q11,5,GPT-4,ordinal,2.0
+E18,88,Q11,5,GPT-4,relevance,6.0
+E18,88,Q11,5,GPT-4,variety,6.0
+E18,88,Q11,6,Llama 3.3 70B,ordinal,6.0
+E18,88,Q11,6,Llama 3.3 70B,relevance,7.0
+E18,88,Q11,6,Llama 3.3 70B,variety,3.0
+E18,88,Q11,7,Llama 3.2 1B,ordinal,7.0
+E18,88,Q11,7,Llama 3.2 1B,relevance,9.0
+E18,88,Q11,7,Llama 3.2 1B,variety,1.0
+E18,88,Q11,8,Llama 3.2 3B,ordinal,7.0
+E18,88,Q11,8,Llama 3.2 3B,relevance,9.0
+E18,88,Q11,8,Llama 3.2 3B,variety,1.0
+E18,89,Q2,1,Cosine,ordinal,4.0
+E18,89,Q2,1,Cosine,relevance,5.0
+E18,89,Q2,1,Cosine,variety,8.0
+E18,89,Q2,2,MMR,ordinal,3.0
+E18,89,Q2,2,MMR,relevance,5.0
+E18,89,Q2,2,MMR,variety,7.0
+E18,89,Q2,3,GPT-4o,ordinal,8.0
+E18,89,Q2,3,GPT-4o,relevance,8.0
+E18,89,Q2,3,GPT-4o,variety,9.0
+E18,89,Q2,4,GPT-4o-mini,ordinal,7.0
+E18,89,Q2,4,GPT-4o-mini,relevance,8.0
+E18,89,Q2,4,GPT-4o-mini,variety,8.0
+E18,89,Q2,5,GPT-4,ordinal,2.0
+E18,89,Q2,5,GPT-4,relevance,6.0
+E18,89,Q2,5,GPT-4,variety,6.0
+E18,89,Q2,6,Llama 3.3 70B,ordinal,1.0
+E18,89,Q2,6,Llama 3.3 70B,relevance,4.0
+E18,89,Q2,6,Llama 3.3 70B,variety,5.0
+E18,89,Q2,7,Llama 3.2 1B,ordinal,6.0
+E18,89,Q2,7,Llama 3.2 1B,relevance,7.0
+E18,89,Q2,7,Llama 3.2 1B,variety,7.0
+E18,89,Q2,8,Llama 3.2 3B,ordinal,5.0
+E18,89,Q2,8,Llama 3.2 3B,relevance,6.0
+E18,89,Q2,8,Llama 3.2 3B,variety,7.0
+E18,90,Q1,1,Cosine,ordinal,8.0
+E18,90,Q1,1,Cosine,relevance,9.0
+E18,90,Q1,1,Cosine,variety,6.0
+E18,90,Q1,2,MMR,ordinal,1.0
+E18,90,Q1,2,MMR,relevance,6.0
+E18,90,Q1,2,MMR,variety,4.0
+E18,90,Q1,3,GPT-4o,ordinal,4.0
+E18,90,Q1,3,GPT-4o,relevance,7.0
+E18,90,Q1,3,GPT-4o,variety,6.0
+E18,90,Q1,4,GPT-4o-mini,ordinal,2.0
+E18,90,Q1,4,GPT-4o-mini,relevance,6.0
+E18,90,Q1,4,GPT-4o-mini,variety,4.0
+E18,90,Q1,5,GPT-4,ordinal,3.0
+E18,90,Q1,5,GPT-4,relevance,7.0
+E18,90,Q1,5,GPT-4,variety,4.0
+E18,90,Q1,6,Llama 3.3 70B,ordinal,5.0
+E18,90,Q1,6,Llama 3.3 70B,relevance,7.0
+E18,90,Q1,6,Llama 3.3 70B,variety,6.0
+E18,90,Q1,7,Llama 3.2 1B,ordinal,7.0
+E18,90,Q1,7,Llama 3.2 1B,relevance,8.0
+E18,90,Q1,7,Llama 3.2 1B,variety,5.0
+E18,90,Q1,8,Llama 3.2 3B,ordinal,6.0
+E18,90,Q1,8,Llama 3.2 3B,relevance,7.0
+E18,90,Q1,8,Llama 3.2 3B,variety,6.0
+E19,91,Q9,1,Cosine,ordinal,7.0
+E19,91,Q9,1,Cosine,relevance,7.0
+E19,91,Q9,1,Cosine,variety,8.0
+E19,91,Q9,2,MMR,ordinal,6.0
+E19,91,Q9,2,MMR,relevance,6.0
+E19,91,Q9,2,MMR,variety,5.0
+E19,91,Q9,3,GPT-4o,ordinal,8.0
+E19,91,Q9,3,GPT-4o,relevance,9.0
+E19,91,Q9,3,GPT-4o,variety,7.0
+E19,91,Q9,4,GPT-4o-mini,ordinal,3.0
+E19,91,Q9,4,GPT-4o-mini,relevance,5.0
+E19,91,Q9,4,GPT-4o-mini,variety,8.0
+E19,91,Q9,5,GPT-4,ordinal,4.0
+E19,91,Q9,5,GPT-4,relevance,7.0
+E19,91,Q9,5,GPT-4,variety,7.0
+E19,91,Q9,6,Llama 3.3 70B,ordinal,5.0
+E19,91,Q9,6,Llama 3.3 70B,relevance,9.0
+E19,91,Q9,6,Llama 3.3 70B,variety,7.0
+E19,91,Q9,7,Llama 3.2 1B,ordinal,1.0
+E19,91,Q9,7,Llama 3.2 1B,relevance,5.0
+E19,91,Q9,7,Llama 3.2 1B,variety,7.0
+E19,91,Q9,8,Llama 3.2 3B,ordinal,2.0
+E19,91,Q9,8,Llama 3.2 3B,relevance,4.0
+E19,91,Q9,8,Llama 3.2 3B,variety,6.0
+E19,92,Q8,1,Cosine,ordinal,3.0
+E19,92,Q8,1,Cosine,relevance,5.0
+E19,92,Q8,1,Cosine,variety,7.0
+E19,92,Q8,2,MMR,ordinal,2.0
+E19,92,Q8,2,MMR,relevance,5.0
+E19,92,Q8,2,MMR,variety,8.0
+E19,92,Q8,3,GPT-4o,ordinal,8.0
+E19,92,Q8,3,GPT-4o,relevance,7.0
+E19,92,Q8,3,GPT-4o,variety,8.0
+E19,92,Q8,4,GPT-4o-mini,ordinal,4.0
+E19,92,Q8,4,GPT-4o-mini,relevance,5.0
+E19,92,Q8,4,GPT-4o-mini,variety,7.0
+E19,92,Q8,5,GPT-4,ordinal,7.0
+E19,92,Q8,5,GPT-4,relevance,6.0
+E19,92,Q8,5,GPT-4,variety,7.0
+E19,92,Q8,6,Llama 3.3 70B,ordinal,1.0
+E19,92,Q8,6,Llama 3.3 70B,relevance,3.0
+E19,92,Q8,6,Llama 3.3 70B,variety,5.0
+E19,92,Q8,7,Llama 3.2 1B,ordinal,6.0
+E19,92,Q8,7,Llama 3.2 1B,relevance,8.0
+E19,92,Q8,7,Llama 3.2 1B,variety,8.0
+E19,92,Q8,8,Llama 3.2 3B,ordinal,5.0
+E19,92,Q8,8,Llama 3.2 3B,relevance,6.0
+E19,92,Q8,8,Llama 3.2 3B,variety,4.0
+E19,93,Q7,1,Cosine,ordinal,2.0
+E19,93,Q7,1,Cosine,relevance,5.0
+E19,93,Q7,1,Cosine,variety,7.0
+E19,93,Q7,2,MMR,ordinal,3.0
+E19,93,Q7,2,MMR,relevance,4.0
+E19,93,Q7,2,MMR,variety,7.0
+E19,93,Q7,3,GPT-4o,ordinal,5.0
+E19,93,Q7,3,GPT-4o,relevance,7.0
+E19,93,Q7,3,GPT-4o,variety,5.0
+E19,93,Q7,4,GPT-4o-mini,ordinal,8.0
+E19,93,Q7,4,GPT-4o-mini,relevance,8.0
+E19,93,Q7,4,GPT-4o-mini,variety,5.0
+E19,93,Q7,5,GPT-4,ordinal,4.0
+E19,93,Q7,5,GPT-4,relevance,8.0
+E19,93,Q7,5,GPT-4,variety,5.0
+E19,93,Q7,6,Llama 3.3 70B,ordinal,6.0
+E19,93,Q7,6,Llama 3.3 70B,relevance,8.0
+E19,93,Q7,6,Llama 3.3 70B,variety,5.0
+E19,93,Q7,7,Llama 3.2 1B,ordinal,7.0
+E19,93,Q7,7,Llama 3.2 1B,relevance,8.0
+E19,93,Q7,7,Llama 3.2 1B,variety,5.0
+E19,93,Q7,8,Llama 3.2 3B,ordinal,7.0
+E19,93,Q7,8,Llama 3.2 3B,relevance,8.0
+E19,93,Q7,8,Llama 3.2 3B,variety,5.0
+E19,94,Q5,1,Cosine,ordinal,3.0
+E19,94,Q5,1,Cosine,relevance,5.0
+E19,94,Q5,1,Cosine,variety,5.0
+E19,94,Q5,2,MMR,ordinal,4.0
+E19,94,Q5,2,MMR,relevance,6.0
+E19,94,Q5,2,MMR,variety,4.0
+E19,94,Q5,3,GPT-4o,ordinal,6.0
+E19,94,Q5,3,GPT-4o,relevance,7.0
+E19,94,Q5,3,GPT-4o,variety,6.0
+E19,94,Q5,4,GPT-4o-mini,ordinal,5.0
+E19,94,Q5,4,GPT-4o-mini,relevance,4.0
+E19,94,Q5,4,GPT-4o-mini,variety,5.0
+E19,94,Q5,5,GPT-4,ordinal,7.0
+E19,94,Q5,5,GPT-4,relevance,5.0
+E19,94,Q5,5,GPT-4,variety,5.0
+E19,94,Q5,6,Llama 3.3 70B,ordinal,1.0
+E19,94,Q5,6,Llama 3.3 70B,relevance,5.0
+E19,94,Q5,6,Llama 3.3 70B,variety,5.0
+E19,94,Q5,7,Llama 3.2 1B,ordinal,2.0
+E19,94,Q5,7,Llama 3.2 1B,relevance,7.0
+E19,94,Q5,7,Llama 3.2 1B,variety,5.0
+E19,94,Q5,8,Llama 3.2 3B,ordinal,8.0
+E19,94,Q5,8,Llama 3.2 3B,relevance,8.0
+E19,94,Q5,8,Llama 3.2 3B,variety,6.0
+E19,95,Q2,1,Cosine,ordinal,6.0
+E19,95,Q2,1,Cosine,relevance,7.0
+E19,95,Q2,1,Cosine,variety,4.0
+E19,95,Q2,2,MMR,ordinal,8.0
+E19,95,Q2,2,MMR,relevance,9.0
+E19,95,Q2,2,MMR,variety,6.0
+E19,95,Q2,3,GPT-4o,ordinal,1.0
+E19,95,Q2,3,GPT-4o,relevance,5.0
+E19,95,Q2,3,GPT-4o,variety,6.0
+E19,95,Q2,4,GPT-4o-mini,ordinal,7.0
+E19,95,Q2,4,GPT-4o-mini,relevance,6.0
+E19,95,Q2,4,GPT-4o-mini,variety,8.0
+E19,95,Q2,5,GPT-4,ordinal,5.0
+E19,95,Q2,5,GPT-4,relevance,8.0
+E19,95,Q2,5,GPT-4,variety,5.0
+E19,95,Q2,6,Llama 3.3 70B,ordinal,2.0
+E19,95,Q2,6,Llama 3.3 70B,relevance,9.0
+E19,95,Q2,6,Llama 3.3 70B,variety,1.0
+E19,95,Q2,7,Llama 3.2 1B,ordinal,3.0
+E19,95,Q2,7,Llama 3.2 1B,relevance,10.0
+E19,95,Q2,7,Llama 3.2 1B,variety,2.0
+E19,95,Q2,8,Llama 3.2 3B,ordinal,4.0
+E19,95,Q2,8,Llama 3.2 3B,relevance,10.0
+E19,95,Q2,8,Llama 3.2 3B,variety,2.0
+E20,96,Q9,1,Cosine,ordinal,3.0
+E20,96,Q9,1,Cosine,relevance,7.0
+E20,96,Q9,1,Cosine,variety,8.0
+E20,96,Q9,2,MMR,ordinal,1.0
+E20,96,Q9,2,MMR,relevance,6.0
+E20,96,Q9,2,MMR,variety,8.0
+E20,96,Q9,3,GPT-4o,ordinal,5.0
+E20,96,Q9,3,GPT-4o,relevance,7.0
+E20,96,Q9,3,GPT-4o,variety,8.0
+E20,96,Q9,4,GPT-4o-mini,ordinal,2.0
+E20,96,Q9,4,GPT-4o-mini,relevance,8.0
+E20,96,Q9,4,GPT-4o-mini,variety,7.0
+E20,96,Q9,5,GPT-4,ordinal,4.0
+E20,96,Q9,5,GPT-4,relevance,9.0
+E20,96,Q9,5,GPT-4,variety,8.0
+E20,96,Q9,6,Llama 3.3 70B,ordinal,6.0
+E20,96,Q9,6,Llama 3.3 70B,relevance,10.0
+E20,96,Q9,6,Llama 3.3 70B,variety,9.0
+E20,96,Q9,7,Llama 3.2 1B,ordinal,8.0
+E20,96,Q9,7,Llama 3.2 1B,relevance,10.0
+E20,96,Q9,7,Llama 3.2 1B,variety,8.0
+E20,96,Q9,8,Llama 3.2 3B,ordinal,7.0
+E20,96,Q9,8,Llama 3.2 3B,relevance,9.0
+E20,96,Q9,8,Llama 3.2 3B,variety,6.0
+E20,97,Q7,1,Cosine,ordinal,3.0
+E20,97,Q7,1,Cosine,relevance,3.0
+E20,97,Q7,1,Cosine,variety,6.0
+E20,97,Q7,2,MMR,ordinal,2.0
+E20,97,Q7,2,MMR,relevance,3.0
+E20,97,Q7,2,MMR,variety,6.0
+E20,97,Q7,3,GPT-4o,ordinal,7.0
+E20,97,Q7,3,GPT-4o,relevance,7.0
+E20,97,Q7,3,GPT-4o,variety,5.0
+E20,97,Q7,4,GPT-4o-mini,ordinal,4.0
+E20,97,Q7,4,GPT-4o-mini,relevance,7.0
+E20,97,Q7,4,GPT-4o-mini,variety,5.0
+E20,97,Q7,5,GPT-4,ordinal,6.0
+E20,97,Q7,5,GPT-4,relevance,6.0
+E20,97,Q7,5,GPT-4,variety,6.0
+E20,97,Q7,6,Llama 3.3 70B,ordinal,5.0
+E20,97,Q7,6,Llama 3.3 70B,relevance,7.0
+E20,97,Q7,6,Llama 3.3 70B,variety,6.0
+E20,97,Q7,7,Llama 3.2 1B,ordinal,8.0
+E20,97,Q7,7,Llama 3.2 1B,relevance,9.0
+E20,97,Q7,7,Llama 3.2 1B,variety,4.0
+E20,97,Q7,8,Llama 3.2 3B,ordinal,8.0
+E20,97,Q7,8,Llama 3.2 3B,relevance,9.0
+E20,97,Q7,8,Llama 3.2 3B,variety,4.0
+E20,98,Q4,1,Cosine,ordinal,1.0
+E20,98,Q4,1,Cosine,relevance,9.0
+E20,98,Q4,1,Cosine,variety,5.0
+E20,98,Q4,2,MMR,ordinal,8.0
+E20,98,Q4,2,MMR,relevance,8.0
+E20,98,Q4,2,MMR,variety,8.0
+E20,98,Q4,3,GPT-4o,ordinal,6.0
+E20,98,Q4,3,GPT-4o,relevance,8.0
+E20,98,Q4,3,GPT-4o,variety,6.0
+E20,98,Q4,4,GPT-4o-mini,ordinal,2.0
+E20,98,Q4,4,GPT-4o-mini,relevance,8.0
+E20,98,Q4,4,GPT-4o-mini,variety,6.0
+E20,98,Q4,5,GPT-4,ordinal,7.0
+E20,98,Q4,5,GPT-4,relevance,8.0
+E20,98,Q4,5,GPT-4,variety,6.0
+E20,98,Q4,6,Llama 3.3 70B,ordinal,4.0
+E20,98,Q4,6,Llama 3.3 70B,relevance,8.0
+E20,98,Q4,6,Llama 3.3 70B,variety,5.0
+E20,98,Q4,7,Llama 3.2 1B,ordinal,3.0
+E20,98,Q4,7,Llama 3.2 1B,relevance,9.0
+E20,98,Q4,7,Llama 3.2 1B,variety,6.0
+E20,98,Q4,8,Llama 3.2 3B,ordinal,5.0
+E20,98,Q4,8,Llama 3.2 3B,relevance,9.0
+E20,98,Q4,8,Llama 3.2 3B,variety,6.0
+E20,99,Q3,1,Cosine,ordinal,1.0
+E20,99,Q3,1,Cosine,relevance,7.0
+E20,99,Q3,1,Cosine,variety,8.0
+E20,99,Q3,2,MMR,ordinal,3.0
+E20,99,Q3,2,MMR,relevance,6.0
+E20,99,Q3,2,MMR,variety,9.0
+E20,99,Q3,3,GPT-4o,ordinal,5.0
+E20,99,Q3,3,GPT-4o,relevance,7.0
+E20,99,Q3,3,GPT-4o,variety,7.0
+E20,99,Q3,4,GPT-4o-mini,ordinal,8.0
+E20,99,Q3,4,GPT-4o-mini,relevance,8.0
+E20,99,Q3,4,GPT-4o-mini,variety,8.0
+E20,99,Q3,5,GPT-4,ordinal,4.0
+E20,99,Q3,5,GPT-4,relevance,7.0
+E20,99,Q3,5,GPT-4,variety,7.0
+E20,99,Q3,6,Llama 3.3 70B,ordinal,6.0
+E20,99,Q3,6,Llama 3.3 70B,relevance,8.0
+E20,99,Q3,6,Llama 3.3 70B,variety,7.0
+E20,99,Q3,7,Llama 3.2 1B,ordinal,7.0
+E20,99,Q3,7,Llama 3.2 1B,relevance,7.0
+E20,99,Q3,7,Llama 3.2 1B,variety,7.0
+E20,99,Q3,8,Llama 3.2 3B,ordinal,2.0
+E20,99,Q3,8,Llama 3.2 3B,relevance,6.0
+E20,99,Q3,8,Llama 3.2 3B,variety,7.0
+E20,100,Q1,1,Cosine,ordinal,5.0
+E20,100,Q1,1,Cosine,relevance,7.0
+E20,100,Q1,1,Cosine,variety,7.0
+E20,100,Q1,2,MMR,ordinal,1.0
+E20,100,Q1,2,MMR,relevance,5.0
+E20,100,Q1,2,MMR,variety,9.0
+E20,100,Q1,3,GPT-4o,ordinal,4.0
+E20,100,Q1,3,GPT-4o,relevance,5.0
+E20,100,Q1,3,GPT-4o,variety,7.0
+E20,100,Q1,4,GPT-4o-mini,ordinal,3.0
+E20,100,Q1,4,GPT-4o-mini,relevance,6.0
+E20,100,Q1,4,GPT-4o-mini,variety,8.0
+E20,100,Q1,5,GPT-4,ordinal,2.0
+E20,100,Q1,5,GPT-4,relevance,7.0
+E20,100,Q1,5,GPT-4,variety,7.0
+E20,100,Q1,6,Llama 3.3 70B,ordinal,6.0
+E20,100,Q1,6,Llama 3.3 70B,relevance,7.0
+E20,100,Q1,6,Llama 3.3 70B,variety,7.0
+E20,100,Q1,7,Llama 3.2 1B,ordinal,7.0
+E20,100,Q1,7,Llama 3.2 1B,relevance,7.0
+E20,100,Q1,7,Llama 3.2 1B,variety,7.0
+E20,100,Q1,8,Llama 3.2 3B,ordinal,8.0
+E20,100,Q1,8,Llama 3.2 3B,relevance,7.0
+E20,100,Q1,8,Llama 3.2 3B,variety,7.0
+E21,101,Q7,1,Cosine,ordinal,2.0
+E21,101,Q7,1,Cosine,relevance,7.0
+E21,101,Q7,1,Cosine,variety,9.0
+E21,101,Q7,2,MMR,ordinal,8.0
+E21,101,Q7,2,MMR,relevance,8.0
+E21,101,Q7,2,MMR,variety,10.0
+E21,101,Q7,3,GPT-4o,ordinal,3.0
+E21,101,Q7,3,GPT-4o,relevance,6.0
+E21,101,Q7,3,GPT-4o,variety,6.0
+E21,101,Q7,4,GPT-4o-mini,ordinal,7.0
+E21,101,Q7,4,GPT-4o-mini,relevance,7.0
+E21,101,Q7,4,GPT-4o-mini,variety,6.0
+E21,101,Q7,5,GPT-4,ordinal,1.0
+E21,101,Q7,5,GPT-4,relevance,5.0
+E21,101,Q7,5,GPT-4,variety,8.0
+E21,101,Q7,6,Llama 3.3 70B,ordinal,6.0
+E21,101,Q7,6,Llama 3.3 70B,relevance,6.0
+E21,101,Q7,6,Llama 3.3 70B,variety,8.0
+E21,101,Q7,7,Llama 3.2 1B,ordinal,5.0
+E21,101,Q7,7,Llama 3.2 1B,relevance,8.0
+E21,101,Q7,7,Llama 3.2 1B,variety,4.0
+E21,101,Q7,8,Llama 3.2 3B,ordinal,5.0
+E21,101,Q7,8,Llama 3.2 3B,relevance,8.0
+E21,101,Q7,8,Llama 3.2 3B,variety,4.0
+E21,102,Q3,1,Cosine,ordinal,2.0
+E21,102,Q3,1,Cosine,relevance,6.0
+E21,102,Q3,1,Cosine,variety,7.0
+E21,102,Q3,2,MMR,ordinal,8.0
+E21,102,Q3,2,MMR,relevance,8.0
+E21,102,Q3,2,MMR,variety,8.0
+E21,102,Q3,3,GPT-4o,ordinal,7.0
+E21,102,Q3,3,GPT-4o,relevance,7.0
+E21,102,Q3,3,GPT-4o,variety,8.0
+E21,102,Q3,4,GPT-4o-mini,ordinal,5.0
+E21,102,Q3,4,GPT-4o-mini,relevance,6.0
+E21,102,Q3,4,GPT-4o-mini,variety,8.0
+E21,102,Q3,5,GPT-4,ordinal,6.0
+E21,102,Q3,5,GPT-4,relevance,8.0
+E21,102,Q3,5,GPT-4,variety,7.0
+E21,102,Q3,6,Llama 3.3 70B,ordinal,3.0
+E21,102,Q3,6,Llama 3.3 70B,relevance,7.0
+E21,102,Q3,6,Llama 3.3 70B,variety,7.0
+E21,102,Q3,7,Llama 3.2 1B,ordinal,1.0
+E21,102,Q3,7,Llama 3.2 1B,relevance,5.0
+E21,102,Q3,7,Llama 3.2 1B,variety,6.0
+E21,102,Q3,8,Llama 3.2 3B,ordinal,4.0
+E21,102,Q3,8,Llama 3.2 3B,relevance,7.0
+E21,102,Q3,8,Llama 3.2 3B,variety,7.0
+E21,103,Q5,1,Cosine,ordinal,5.0
+E21,103,Q5,1,Cosine,relevance,6.0
+E21,103,Q5,1,Cosine,variety,7.0
+E21,103,Q5,2,MMR,ordinal,2.0
+E21,103,Q5,2,MMR,relevance,5.0
+E21,103,Q5,2,MMR,variety,6.0
+E21,103,Q5,3,GPT-4o,ordinal,7.0
+E21,103,Q5,3,GPT-4o,relevance,6.0
+E21,103,Q5,3,GPT-4o,variety,7.0
+E21,103,Q5,4,GPT-4o-mini,ordinal,3.0
+E21,103,Q5,4,GPT-4o-mini,relevance,6.0
+E21,103,Q5,4,GPT-4o-mini,variety,6.0
+E21,103,Q5,5,GPT-4,ordinal,1.0
+E21,103,Q5,5,GPT-4,relevance,5.0
+E21,103,Q5,5,GPT-4,variety,6.0
+E21,103,Q5,6,Llama 3.3 70B,ordinal,4.0
+E21,103,Q5,6,Llama 3.3 70B,relevance,5.0
+E21,103,Q5,6,Llama 3.3 70B,variety,7.0
+E21,103,Q5,7,Llama 3.2 1B,ordinal,6.0
+E21,103,Q5,7,Llama 3.2 1B,relevance,7.0
+E21,103,Q5,7,Llama 3.2 1B,variety,6.0
+E21,103,Q5,8,Llama 3.2 3B,ordinal,8.0
+E21,103,Q5,8,Llama 3.2 3B,relevance,8.0
+E21,103,Q5,8,Llama 3.2 3B,variety,9.0
+E21,104,Q6,1,Cosine,ordinal,8.0
+E21,104,Q6,1,Cosine,relevance,8.0
+E21,104,Q6,1,Cosine,variety,7.0
+E21,104,Q6,2,MMR,ordinal,3.0
+E21,104,Q6,2,MMR,relevance,5.0
+E21,104,Q6,2,MMR,variety,6.0
+E21,104,Q6,3,GPT-4o,ordinal,5.0
+E21,104,Q6,3,GPT-4o,relevance,5.0
+E21,104,Q6,3,GPT-4o,variety,7.0
+E21,104,Q6,4,GPT-4o-mini,ordinal,6.0
+E21,104,Q6,4,GPT-4o-mini,relevance,7.0
+E21,104,Q6,4,GPT-4o-mini,variety,6.0
+E21,104,Q6,5,GPT-4,ordinal,1.0
+E21,104,Q6,5,GPT-4,relevance,5.0
+E21,104,Q6,5,GPT-4,variety,5.0
+E21,104,Q6,6,Llama 3.3 70B,ordinal,4.0
+E21,104,Q6,6,Llama 3.3 70B,relevance,6.0
+E21,104,Q6,6,Llama 3.3 70B,variety,6.0
+E21,104,Q6,7,Llama 3.2 1B,ordinal,7.0
+E21,104,Q6,7,Llama 3.2 1B,relevance,8.0
+E21,104,Q6,7,Llama 3.2 1B,variety,5.0
+E21,104,Q6,8,Llama 3.2 3B,ordinal,2.0
+E21,104,Q6,8,Llama 3.2 3B,relevance,6.0
+E21,104,Q6,8,Llama 3.2 3B,variety,5.0
+E21,105,Q8,1,Cosine,ordinal,7.0
+E21,105,Q8,1,Cosine,relevance,8.0
+E21,105,Q8,1,Cosine,variety,8.0
+E21,105,Q8,2,MMR,ordinal,5.0
+E21,105,Q8,2,MMR,relevance,7.0
+E21,105,Q8,2,MMR,variety,7.0
+E21,105,Q8,3,GPT-4o,ordinal,2.0
+E21,105,Q8,3,GPT-4o,relevance,5.0
+E21,105,Q8,3,GPT-4o,variety,6.0
+E21,105,Q8,4,GPT-4o-mini,ordinal,1.0
+E21,105,Q8,4,GPT-4o-mini,relevance,5.0
+E21,105,Q8,4,GPT-4o-mini,variety,5.0
+E21,105,Q8,5,GPT-4,ordinal,3.0
+E21,105,Q8,5,GPT-4,relevance,6.0
+E21,105,Q8,5,GPT-4,variety,6.0
+E21,105,Q8,6,Llama 3.3 70B,ordinal,4.0
+E21,105,Q8,6,Llama 3.3 70B,relevance,7.0
+E21,105,Q8,6,Llama 3.3 70B,variety,6.0
+E21,105,Q8,7,Llama 3.2 1B,ordinal,6.0
+E21,105,Q8,7,Llama 3.2 1B,relevance,7.0
+E21,105,Q8,7,Llama 3.2 1B,variety,7.0
+E21,105,Q8,8,Llama 3.2 3B,ordinal,8.0
+E21,105,Q8,8,Llama 3.2 3B,relevance,9.0
+E21,105,Q8,8,Llama 3.2 3B,variety,7.0
+E22,106,Q6,1,Cosine,ordinal,2.0
+E22,106,Q6,1,Cosine,relevance,6.0
+E22,106,Q6,1,Cosine,variety,6.0
+E22,106,Q6,2,MMR,ordinal,5.0
+E22,106,Q6,2,MMR,relevance,5.0
+E22,106,Q6,2,MMR,variety,6.0
+E22,106,Q6,3,GPT-4o,ordinal,6.0
+E22,106,Q6,3,GPT-4o,relevance,8.0
+E22,106,Q6,3,GPT-4o,variety,10.0
+E22,106,Q6,4,GPT-4o-mini,ordinal,8.0
+E22,106,Q6,4,GPT-4o-mini,relevance,8.0
+E22,106,Q6,4,GPT-4o-mini,variety,10.0
+E22,106,Q6,5,GPT-4,ordinal,7.0
+E22,106,Q6,5,GPT-4,relevance,6.0
+E22,106,Q6,5,GPT-4,variety,6.0
+E22,106,Q6,6,Llama 3.3 70B,ordinal,4.0
+E22,106,Q6,6,Llama 3.3 70B,relevance,6.0
+E22,106,Q6,6,Llama 3.3 70B,variety,6.0
+E22,106,Q6,7,Llama 3.2 1B,ordinal,3.0
+E22,106,Q6,7,Llama 3.2 1B,relevance,5.0
+E22,106,Q6,7,Llama 3.2 1B,variety,6.0
+E22,106,Q6,8,Llama 3.2 3B,ordinal,1.0
+E22,106,Q6,8,Llama 3.2 3B,relevance,4.0
+E22,106,Q6,8,Llama 3.2 3B,variety,6.0
+E22,107,Q5,1,Cosine,ordinal,1.0
+E22,107,Q5,1,Cosine,relevance,5.0
+E22,107,Q5,1,Cosine,variety,8.0
+E22,107,Q5,2,MMR,ordinal,3.0
+E22,107,Q5,2,MMR,relevance,5.0
+E22,107,Q5,2,MMR,variety,8.0
+E22,107,Q5,3,GPT-4o,ordinal,7.0
+E22,107,Q5,3,GPT-4o,relevance,10.0
+E22,107,Q5,3,GPT-4o,variety,9.0
+E22,107,Q5,4,GPT-4o-mini,ordinal,2.0
+E22,107,Q5,4,GPT-4o-mini,relevance,6.0
+E22,107,Q5,4,GPT-4o-mini,variety,8.0
+E22,107,Q5,5,GPT-4,ordinal,5.0
+E22,107,Q5,5,GPT-4,relevance,7.0
+E22,107,Q5,5,GPT-4,variety,8.0
+E22,107,Q5,6,Llama 3.3 70B,ordinal,4.0
+E22,107,Q5,6,Llama 3.3 70B,relevance,5.0
+E22,107,Q5,6,Llama 3.3 70B,variety,7.0
+E22,107,Q5,7,Llama 3.2 1B,ordinal,6.0
+E22,107,Q5,7,Llama 3.2 1B,relevance,7.0
+E22,107,Q5,7,Llama 3.2 1B,variety,7.0
+E22,107,Q5,8,Llama 3.2 3B,ordinal,8.0
+E22,107,Q5,8,Llama 3.2 3B,relevance,10.0
+E22,107,Q5,8,Llama 3.2 3B,variety,9.0
+E22,108,Q4,1,Cosine,ordinal,6.0
+E22,108,Q4,1,Cosine,relevance,7.0
+E22,108,Q4,1,Cosine,variety,4.0
+E22,108,Q4,2,MMR,ordinal,3.0
+E22,108,Q4,2,MMR,relevance,4.0
+E22,108,Q4,2,MMR,variety,5.0
+E22,108,Q4,3,GPT-4o,ordinal,7.0
+E22,108,Q4,3,GPT-4o,relevance,7.0
+E22,108,Q4,3,GPT-4o,variety,4.0
+E22,108,Q4,4,GPT-4o-mini,ordinal,4.0
+E22,108,Q4,4,GPT-4o-mini,relevance,5.0
+E22,108,Q4,4,GPT-4o-mini,variety,4.0
+E22,108,Q4,5,GPT-4,ordinal,8.0
+E22,108,Q4,5,GPT-4,relevance,10.0
+E22,108,Q4,5,GPT-4,variety,8.0
+E22,108,Q4,6,Llama 3.3 70B,ordinal,5.0
+E22,108,Q4,6,Llama 3.3 70B,relevance,7.0
+E22,108,Q4,6,Llama 3.3 70B,variety,3.0
+E22,108,Q4,7,Llama 3.2 1B,ordinal,2.0
+E22,108,Q4,7,Llama 3.2 1B,relevance,5.0
+E22,108,Q4,7,Llama 3.2 1B,variety,4.0
+E22,108,Q4,8,Llama 3.2 3B,ordinal,1.0
+E22,108,Q4,8,Llama 3.2 3B,relevance,5.0
+E22,108,Q4,8,Llama 3.2 3B,variety,3.0
+E22,109,Q3,1,Cosine,ordinal,5.0
+E22,109,Q3,1,Cosine,relevance,5.0
+E22,109,Q3,1,Cosine,variety,8.0
+E22,109,Q3,2,MMR,ordinal,3.0
+E22,109,Q3,2,MMR,relevance,5.0
+E22,109,Q3,2,MMR,variety,8.0
+E22,109,Q3,3,GPT-4o,ordinal,1.0
+E22,109,Q3,3,GPT-4o,relevance,4.0
+E22,109,Q3,3,GPT-4o,variety,8.0
+E22,109,Q3,4,GPT-4o-mini,ordinal,2.0
+E22,109,Q3,4,GPT-4o-mini,relevance,4.0
+E22,109,Q3,4,GPT-4o-mini,variety,8.0
+E22,109,Q3,5,GPT-4,ordinal,4.0
+E22,109,Q3,5,GPT-4,relevance,5.0
+E22,109,Q3,5,GPT-4,variety,7.0
+E22,109,Q3,6,Llama 3.3 70B,ordinal,6.0
+E22,109,Q3,6,Llama 3.3 70B,relevance,7.0
+E22,109,Q3,6,Llama 3.3 70B,variety,9.0
+E22,109,Q3,7,Llama 3.2 1B,ordinal,8.0
+E22,109,Q3,7,Llama 3.2 1B,relevance,9.0
+E22,109,Q3,7,Llama 3.2 1B,variety,10.0
+E22,109,Q3,8,Llama 3.2 3B,ordinal,7.0
+E22,109,Q3,8,Llama 3.2 3B,relevance,8.0
+E22,109,Q3,8,Llama 3.2 3B,variety,10.0
+E22,110,Q10,1,Cosine,ordinal,5.0
+E22,110,Q10,1,Cosine,relevance,5.0
+E22,110,Q10,1,Cosine,variety,8.0
+E22,110,Q10,2,MMR,ordinal,3.0
+E22,110,Q10,2,MMR,relevance,5.0
+E22,110,Q10,2,MMR,variety,8.0
+E22,110,Q10,3,GPT-4o,ordinal,1.0
+E22,110,Q10,3,GPT-4o,relevance,4.0
+E22,110,Q10,3,GPT-4o,variety,8.0
+E22,110,Q10,4,GPT-4o-mini,ordinal,2.0
+E22,110,Q10,4,GPT-4o-mini,relevance,4.0
+E22,110,Q10,4,GPT-4o-mini,variety,8.0
+E22,110,Q10,5,GPT-4,ordinal,4.0
+E22,110,Q10,5,GPT-4,relevance,5.0
+E22,110,Q10,5,GPT-4,variety,7.0
+E22,110,Q10,6,Llama 3.3 70B,ordinal,6.0
+E22,110,Q10,6,Llama 3.3 70B,relevance,7.0
+E22,110,Q10,6,Llama 3.3 70B,variety,9.0
+E22,110,Q10,7,Llama 3.2 1B,ordinal,8.0
+E22,110,Q10,7,Llama 3.2 1B,relevance,9.0
+E22,110,Q10,7,Llama 3.2 1B,variety,10.0
+E22,110,Q10,8,Llama 3.2 3B,ordinal,7.0
+E22,110,Q10,8,Llama 3.2 3B,relevance,8.0
+E22,110,Q10,8,Llama 3.2 3B,variety,10.0

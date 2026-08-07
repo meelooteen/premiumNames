@@ -1,0 +1,21 @@
+query_id,condition,top_10_overlap_with_historical_complete_cosine,jaccard_top_10
+Q1,BM25 expanded descriptions + original query,7,0.5384615384615384
+Q1,BM25 raw domain names + original query,2,0.1111111111111111
+Q2,BM25 expanded descriptions + original query,0,0.0
+Q2,BM25 raw domain names + original query,0,0.0
+Q3,BM25 expanded descriptions + original query,0,0.0
+Q3,BM25 raw domain names + original query,0,0.0
+Q4,BM25 expanded descriptions + original query,0,0.0
+Q4,BM25 raw domain names + original query,0,0.0
+Q5,BM25 expanded descriptions + original query,2,0.1111111111111111
+Q5,BM25 raw domain names + original query,0,0.0
+Q6,BM25 expanded descriptions + original query,4,0.25
+Q6,BM25 raw domain names + original query,0,0.0
+Q7,BM25 expanded descriptions + original query,4,0.25
+Q7,BM25 raw domain names + original query,0,0.0
+Q8,BM25 expanded descriptions + original query,1,0.05263157894736842
+Q8,BM25 raw domain names + original query,0,0.0
+Q9,BM25 expanded descriptions + original query,2,0.1111111111111111
+Q9,BM25 raw domain names + original query,0,0.0
+Q10,BM25 expanded descriptions + original query,3,0.17647058823529413
+Q10,BM25 raw domain names + original query,0,0.0

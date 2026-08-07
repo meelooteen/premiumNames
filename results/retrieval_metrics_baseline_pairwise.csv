@@ -1,0 +1,142 @@
+metric,method_a,method_b,queries,mean_difference_b_minus_a,paired_effect_dz,paired_bootstrap_95_ci_low,paired_bootstrap_95_ci_high,exact_sign_flip_raw_p_value,holm_adjusted_p_value
+nDCG@10,OpenAI complete cosine retrieval,BM25 expanded descriptions + original query,10,-0.22821817561208713,-1.0497526325992446,-0.3555693205576039,-0.10323803806008836,0.015625,0.171875
+nDCG@10,OpenAI complete cosine retrieval,BM25 raw domain names + original query,10,-0.6253892184166501,-3.1155198760189724,-0.7426707370413802,-0.51005121480591,0.001953125,0.041015625
+nDCG@10,OpenAI complete cosine retrieval,BGE raw domain names + original query,10,-0.2990721236392587,-1.856723105320684,-0.3958583474935984,-0.20724540710502226,0.001953125,0.041015625
+nDCG@10,OpenAI complete cosine retrieval,BGE raw domain names + expanded query,10,-0.21854048366495887,-1.6919042932353827,-0.29347849550362004,-0.14176971983219136,0.00390625,0.05078125
+nDCG@10,OpenAI complete cosine retrieval,BGE expanded descriptions + original query,10,-0.17341943605453378,-0.8098663719760906,-0.30683413005209015,-0.06040263269337687,0.01171875,0.140625
+nDCG@10,OpenAI complete cosine retrieval,BGE expanded descriptions + expanded query,10,-0.12105996661507956,-0.679541498469256,-0.228931592508386,-0.020390428735526236,0.060546875,0.60546875
+nDCG@10,BM25 expanded descriptions + original query,BM25 raw domain names + original query,10,-0.39717104280456283,-1.6471220957255845,-0.5384339727802575,-0.25443082325432065,0.001953125,0.041015625
+nDCG@10,BM25 expanded descriptions + original query,BGE raw domain names + original query,10,-0.07085394802717157,-0.337453345087769,-0.1939429249778917,0.04909708396762603,0.310546875,1.0
+nDCG@10,BM25 expanded descriptions + original query,BGE raw domain names + expanded query,10,0.009677691947128272,0.06308497486501424,-0.07877798525126394,0.10014951784636542,0.859375,1.0
+nDCG@10,BM25 expanded descriptions + original query,BGE expanded descriptions + original query,10,0.05479873955755332,0.2263953752612087,-0.1006882929087721,0.1752942854164828,0.51171875,1.0
+nDCG@10,BM25 expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.10715820899700759,0.5908106285090615,-0.011304436671868812,0.19875400206284602,0.09765625,0.60546875
+nDCG@10,BM25 raw domain names + original query,BGE raw domain names + original query,10,0.32631709477739135,2.3541350428683554,0.2465372401591846,0.4090308775111108,0.001953125,0.041015625
+nDCG@10,BM25 raw domain names + original query,BGE raw domain names + expanded query,10,0.40684873475169114,2.121694698697121,0.2941863131899339,0.5200403349751822,0.001953125,0.041015625
+nDCG@10,BM25 raw domain names + original query,BGE expanded descriptions + original query,10,0.4519697823621162,2.281402776164588,0.3382375447067213,0.5702230641070258,0.001953125,0.041015625
+nDCG@10,BM25 raw domain names + original query,BGE expanded descriptions + expanded query,10,0.5043292518015705,3.139307945036659,0.4143840349337207,0.5985954571937135,0.001953125,0.041015625
+nDCG@10,BGE raw domain names + original query,BGE raw domain names + expanded query,10,0.08053163997429984,0.6672401707415558,0.010941929932830368,0.15170492052043133,0.07421875,0.60546875
+nDCG@10,BGE raw domain names + original query,BGE expanded descriptions + original query,10,0.1256526875847249,0.6572498770161065,0.015203145845953293,0.24161144236897739,0.06640625,0.60546875
+nDCG@10,BGE raw domain names + original query,BGE expanded descriptions + expanded query,10,0.17801215702417914,1.5362579921455695,0.11307668116266906,0.24744152486888898,0.001953125,0.041015625
+nDCG@10,BGE raw domain names + expanded query,BGE expanded descriptions + original query,10,0.045121047610425055,0.2064741554266591,-0.09189031710522233,0.16464523430429231,0.525390625,1.0
+nDCG@10,BGE raw domain names + expanded query,BGE expanded descriptions + expanded query,10,0.0974805170498793,0.6776411310602086,0.0026543965995287078,0.171842346522172,0.0703125,0.60546875
+nDCG@10,BGE expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.05235946943945424,0.5756671621283651,-0.002566334455408385,0.10548517778011643,0.099609375,0.60546875
+precision@10,OpenAI complete cosine retrieval,BM25 expanded descriptions + original query,10,-0.19,-0.8912780307610859,-0.31999999999999995,-0.06999999999999999,0.046875,0.609375
+precision@10,OpenAI complete cosine retrieval,BM25 raw domain names + original query,10,-0.6700000000000002,-3.791777956470339,-0.77,-0.5700000000000001,0.001953125,0.041015625
+precision@10,OpenAI complete cosine retrieval,BGE raw domain names + original query,10,-0.18,-1.3671981455629496,-0.26,-0.10999999999999996,0.00390625,0.0625
+precision@10,OpenAI complete cosine retrieval,BGE raw domain names + expanded query,10,-0.2,-1.2792042981336624,-0.3,-0.11000000000000001,0.00390625,0.0625
+precision@10,OpenAI complete cosine retrieval,BGE expanded descriptions + original query,10,-0.15,-0.6599120175960898,-0.3,-0.039999999999999994,0.0625,0.6875
+precision@10,OpenAI complete cosine retrieval,BGE expanded descriptions + expanded query,10,-0.14000000000000004,-0.7881159562928418,-0.25,-0.040000000000000015,0.046875,0.609375
+precision@10,BM25 expanded descriptions + original query,BM25 raw domain names + original query,10,-0.48,-2.7409931554567715,-0.58,-0.3797500000000036,0.001953125,0.041015625
+precision@10,BM25 expanded descriptions + original query,BGE raw domain names + original query,10,0.010000000000000026,0.0493864798324796,-0.10999999999999999,0.13000000000000003,1.0,1.0
+precision@10,BM25 expanded descriptions + original query,BGE raw domain names + expanded query,10,-0.009999999999999986,-0.04124709991523967,-0.14999999999999997,0.13999999999999999,1.0,1.0
+precision@10,BM25 expanded descriptions + original query,BGE expanded descriptions + original query,10,0.04,0.13382992102364116,-0.14000000000000004,0.21000000000000002,0.75,1.0
+precision@10,BM25 expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.05,0.25537695922762454,-0.07000000000000002,0.15000000000000005,0.5390625,1.0
+precision@10,BM25 raw domain names + original query,BGE raw domain names + original query,10,0.49000000000000005,2.4883107813158327,0.38,0.61,0.001953125,0.041015625
+precision@10,BM25 raw domain names + original query,BGE raw domain names + expanded query,10,0.47000000000000003,1.818787147758614,0.32999999999999996,0.63,0.001953125,0.041015625
+precision@10,BM25 raw domain names + original query,BGE expanded descriptions + original query,10,0.52,2.020698264588275,0.36,0.66,0.00390625,0.0625
+precision@10,BM25 raw domain names + original query,BGE expanded descriptions + expanded query,10,0.53,2.8063679257323764,0.42000000000000004,0.64,0.001953125,0.041015625
+precision@10,BGE raw domain names + original query,BGE raw domain names + expanded query,10,-0.02000000000000001,-0.21764287503300364,-0.07,0.03999999999999998,0.75,1.0
+precision@10,BGE raw domain names + original query,BGE expanded descriptions + original query,10,0.02999999999999999,0.1588510146640967,-0.08,0.13999999999999999,0.75,1.0
+precision@10,BGE raw domain names + original query,BGE expanded descriptions + expanded query,10,0.03999999999999998,0.34077710054823873,-0.030000000000000016,0.10999999999999996,0.4375,1.0
+precision@10,BGE raw domain names + expanded query,BGE expanded descriptions + original query,10,0.049999999999999996,0.21107926341908756,-0.09,0.19,0.625,1.0
+precision@10,BGE raw domain names + expanded query,BGE expanded descriptions + expanded query,10,0.059999999999999984,0.3264643125495052,-0.05000000000000001,0.16,0.40625,1.0
+precision@10,BGE expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.009999999999999992,0.0835269069584556,-0.06000000000000001,0.07999999999999999,1.0,1.0
+pooled precision lower bound@100,OpenAI complete cosine retrieval,BM25 expanded descriptions + original query,10,-0.11200000000000002,-1.1092069317475404,-0.175025,-0.05800000000000002,0.001953125,0.041015625
+pooled precision lower bound@100,OpenAI complete cosine retrieval,BM25 raw domain names + original query,10,-0.266,-3.100578487399044,-0.31800000000000006,-0.22000000000000003,0.001953125,0.041015625
+pooled precision lower bound@100,OpenAI complete cosine retrieval,BGE raw domain names + original query,10,-0.068,-0.9557368025878755,-0.11000000000000001,-0.027000000000000007,0.01953125,0.13671875
+pooled precision lower bound@100,OpenAI complete cosine retrieval,BGE raw domain names + expanded query,10,-0.05700000000000001,-1.1578925978801253,-0.083,-0.025999999999999995,0.013671875,0.109375
+pooled precision lower bound@100,OpenAI complete cosine retrieval,BGE expanded descriptions + original query,10,0.022,0.38518193443592846,-0.011999999999999992,0.054000000000000006,0.27734375,0.83203125
+pooled precision lower bound@100,OpenAI complete cosine retrieval,BGE expanded descriptions + expanded query,10,0.030999999999999993,0.8458041235325205,0.009000000000000011,0.052000000000000005,0.0390625,0.234375
+pooled precision lower bound@100,BM25 expanded descriptions + original query,BM25 raw domain names + original query,10,-0.154,-1.666664931458406,-0.20999999999999996,-0.10200000000000001,0.001953125,0.041015625
+pooled precision lower bound@100,BM25 expanded descriptions + original query,BGE raw domain names + original query,10,0.044000000000000004,0.612530651028675,0.001000000000000012,0.08600000000000001,0.1015625,0.40625
+pooled precision lower bound@100,BM25 expanded descriptions + original query,BGE raw domain names + expanded query,10,0.055000000000000014,0.6429927181044182,0.007000000000000015,0.10800000000000001,0.0703125,0.3515625
+pooled precision lower bound@100,BM25 expanded descriptions + original query,BGE expanded descriptions + original query,10,0.134,1.344188445132833,0.07400000000000001,0.19,0.005859375,0.052734375
+pooled precision lower bound@100,BM25 expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.143,1.5942558469598065,0.092,0.197,0.00390625,0.04296875
+pooled precision lower bound@100,BM25 raw domain names + original query,BGE raw domain names + original query,10,0.19799999999999998,4.183513560906156,0.172,0.22800000000000004,0.001953125,0.041015625
+pooled precision lower bound@100,BM25 raw domain names + original query,BGE raw domain names + expanded query,10,0.20900000000000002,3.006580504142782,0.170975,0.252,0.001953125,0.041015625
+pooled precision lower bound@100,BM25 raw domain names + original query,BGE expanded descriptions + original query,10,0.28800000000000003,3.4710273677592953,0.242,0.33599999999999997,0.001953125,0.041015625
+pooled precision lower bound@100,BM25 raw domain names + original query,BGE expanded descriptions + expanded query,10,0.29700000000000004,3.589649948866443,0.251,0.348,0.001953125,0.041015625
+pooled precision lower bound@100,BGE raw domain names + original query,BGE raw domain names + expanded query,10,0.011000000000000001,0.28412402933832004,-0.01,0.03600000000000001,0.5,0.8515625
+pooled precision lower bound@100,BGE raw domain names + original query,BGE expanded descriptions + original query,10,0.09000000000000001,1.4773742689443736,0.05499999999999998,0.12602499999999967,0.00390625,0.04296875
+pooled precision lower bound@100,BGE raw domain names + original query,BGE expanded descriptions + expanded query,10,0.099,1.6277944062496725,0.06300000000000001,0.13499999999999998,0.001953125,0.041015625
+pooled precision lower bound@100,BGE raw domain names + expanded query,BGE expanded descriptions + original query,10,0.079,1.7153209102203841,0.052000000000000005,0.10699999999999998,0.001953125,0.041015625
+pooled precision lower bound@100,BGE raw domain names + expanded query,BGE expanded descriptions + expanded query,10,0.08800000000000001,2.414005954666202,0.06699999999999999,0.10999999999999999,0.001953125,0.041015625
+pooled precision lower bound@100,BGE expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.008999999999999998,0.2965421956887149,-0.008000000000000004,0.027000000000000003,0.42578125,0.8515625
+pooled MAP@100,OpenAI complete cosine retrieval,BM25 expanded descriptions + original query,10,-0.19268872230002876,-1.0574610018259047,-0.30350375397379625,-0.09408032735606035,0.00390625,0.05078125
+pooled MAP@100,OpenAI complete cosine retrieval,BM25 raw domain names + original query,10,-0.4461536908743223,-2.975929756721935,-0.539800191400296,-0.3657224014787063,0.001953125,0.041015625
+pooled MAP@100,OpenAI complete cosine retrieval,BGE raw domain names + original query,10,-0.17510547040305263,-1.2244043851072612,-0.2575213234816712,-0.09024922302665543,0.005859375,0.0703125
+pooled MAP@100,OpenAI complete cosine retrieval,BGE raw domain names + expanded query,10,-0.14324521546166666,-1.3080931089759391,-0.20546966424713167,-0.0770400550883694,0.005859375,0.0703125
+pooled MAP@100,OpenAI complete cosine retrieval,BGE expanded descriptions + original query,10,-0.037105300043391506,-0.22854987199523796,-0.1345325305500864,0.05567834935151858,0.484375,1.0
+pooled MAP@100,OpenAI complete cosine retrieval,BGE expanded descriptions + expanded query,10,-0.013915535666128753,-0.12237771493243275,-0.08023139855814214,0.0515375030303926,0.705078125,1.0
+pooled MAP@100,BM25 expanded descriptions + original query,BM25 raw domain names + original query,10,-0.2534649685742935,-1.6567636877029175,-0.3418401802105809,-0.16535316689241028,0.001953125,0.041015625
+pooled MAP@100,BM25 expanded descriptions + original query,BGE raw domain names + original query,10,0.017583251896976106,0.1505835858636382,-0.05381500744333661,0.08381434603830491,0.640625,1.0
+pooled MAP@100,BM25 expanded descriptions + original query,BGE raw domain names + expanded query,10,0.049443506838362086,0.3523347951265498,-0.02352325745858253,0.13656243190122822,0.330078125,1.0
+pooled MAP@100,BM25 expanded descriptions + original query,BGE expanded descriptions + original query,10,0.15558342225663724,0.882338043147193,0.039789760192671844,0.24922996706858844,0.02734375,0.21875
+pooled MAP@100,BM25 expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.1787731866339,1.0470108875998387,0.07834822288159625,0.2797781481418138,0.01171875,0.10546875
+pooled MAP@100,BM25 raw domain names + original query,BGE raw domain names + original query,10,0.27104822047126953,2.4980342562396545,0.21140781562958735,0.3382541189535655,0.001953125,0.041015625
+pooled MAP@100,BM25 raw domain names + original query,BGE raw domain names + expanded query,10,0.3029084754126556,2.3521690376133266,0.23135641099467177,0.3827823301317319,0.001953125,0.041015625
+pooled MAP@100,BM25 raw domain names + original query,BGE expanded descriptions + original query,10,0.40904839083093075,2.113060593086647,0.29588231923264846,0.5275329465702893,0.001953125,0.041015625
+pooled MAP@100,BM25 raw domain names + original query,BGE expanded descriptions + expanded query,10,0.4322381552081935,2.432349945074327,0.3312312666213493,0.540472240008987,0.001953125,0.041015625
+pooled MAP@100,BGE raw domain names + original query,BGE raw domain names + expanded query,10,0.03186025494138599,0.44021030212790374,-0.004807209845910205,0.07865119199400143,0.1875,1.0
+pooled MAP@100,BGE raw domain names + original query,BGE expanded descriptions + original query,10,0.13800017035966114,1.0396124005000886,0.06105274656637664,0.21725238974378525,0.009765625,0.09765625
+pooled MAP@100,BGE raw domain names + original query,BGE expanded descriptions + expanded query,10,0.1611899347369239,1.34971302025369,0.0948069718308135,0.23451724553930528,0.001953125,0.041015625
+pooled MAP@100,BGE raw domain names + expanded query,BGE expanded descriptions + original query,10,0.10613991541827514,0.7560380327790867,0.02376245327147995,0.188301020003779,0.044921875,0.314453125
+pooled MAP@100,BGE raw domain names + expanded query,BGE expanded descriptions + expanded query,10,0.1293296797955379,1.4187970785006192,0.07844618029493315,0.1842527928651702,0.001953125,0.041015625
+pooled MAP@100,BGE expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.023189764377262757,0.30184396780515094,-0.01667675828985074,0.07292423988789833,0.400390625,1.0
+pooled relative recall@50,OpenAI complete cosine retrieval,BM25 expanded descriptions + original query,10,-0.13873118505832094,-0.9351142563834204,-0.22955384284483982,-0.0565356147787596,0.01171875,0.17578125
+pooled relative recall@50,OpenAI complete cosine retrieval,BM25 raw domain names + original query,10,-0.4008370219289178,-2.6978868543190964,-0.49197513536453724,-0.3165781980889905,0.001953125,0.041015625
+pooled relative recall@50,OpenAI complete cosine retrieval,BGE raw domain names + original query,10,-0.09179990320799791,-0.8366043981104323,-0.15380218599293546,-0.027065320554002386,0.02734375,0.28125
+pooled relative recall@50,OpenAI complete cosine retrieval,BGE raw domain names + expanded query,10,-0.07995353311738455,-0.8175477593907796,-0.1328646784228378,-0.019256621947024415,0.03515625,0.31640625
+pooled relative recall@50,OpenAI complete cosine retrieval,BGE expanded descriptions + original query,10,-0.014951585130563544,-0.15498039528204244,-0.07042237344588968,0.04146049109927374,0.62109375,1.0
+pooled relative recall@50,OpenAI complete cosine retrieval,BGE expanded descriptions + expanded query,10,0.008097428905617255,0.1472740495084397,-0.024849268608152477,0.04010302476253659,0.65234375,1.0
+pooled relative recall@50,BM25 expanded descriptions + original query,BM25 raw domain names + original query,10,-0.26210583687059685,-1.8195883316170218,-0.34919887751293127,-0.1824135343249196,0.001953125,0.041015625
+pooled relative recall@50,BM25 expanded descriptions + original query,BGE raw domain names + original query,10,0.04693128185032304,0.4063322693479253,-0.023472831251761615,0.1116431918516394,0.23046875,1.0
+pooled relative recall@50,BM25 expanded descriptions + original query,BGE raw domain names + expanded query,10,0.058777651940936405,0.4753522731478693,-0.011393388472410247,0.13401887361236542,0.16796875,1.0
+pooled relative recall@50,BM25 expanded descriptions + original query,BGE expanded descriptions + original query,10,0.1237795999277574,0.78586366138055,0.029852923608475367,0.215158051834094,0.0390625,0.31640625
+pooled relative recall@50,BM25 expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.14682861396393818,0.9354179845769687,0.059785507903547135,0.24332301851000449,0.01171875,0.17578125
+pooled relative recall@50,BM25 raw domain names + original query,BGE raw domain names + original query,10,0.3090371187209199,2.998727895540083,0.24995416428982942,0.370706181089457,0.001953125,0.041015625
+pooled relative recall@50,BM25 raw domain names + original query,BGE raw domain names + expanded query,10,0.3208834888115332,2.9426406793998026,0.25834089059997806,0.3883649431476536,0.001953125,0.041015625
+pooled relative recall@50,BM25 raw domain names + original query,BGE expanded descriptions + original query,10,0.38588543679835424,2.5331148098045753,0.2975185908032492,0.476052355197829,0.001953125,0.041015625
+pooled relative recall@50,BM25 raw domain names + original query,BGE expanded descriptions + expanded query,10,0.40893445083453506,2.5362971192995545,0.3190536228532243,0.5062960653524959,0.001953125,0.041015625
+pooled relative recall@50,BGE raw domain names + original query,BGE raw domain names + expanded query,10,0.011846370090613362,0.20326421415491058,-0.019317282858722112,0.04720727812310592,0.5703125,1.0
+pooled relative recall@50,BGE raw domain names + original query,BGE expanded descriptions + original query,10,0.07684831807743435,0.8802260205601335,0.026719994227005217,0.12903947569207716,0.0234375,0.28125
+pooled relative recall@50,BGE raw domain names + original query,BGE expanded descriptions + expanded query,10,0.09989733211361515,0.9241328334714289,0.04018376776943778,0.16514482423648721,0.013671875,0.177734375
+pooled relative recall@50,BGE raw domain names + expanded query,BGE expanded descriptions + original query,10,0.06500194798682099,0.64025232466068,0.007014855779937964,0.12770694750751826,0.0703125,0.4921875
+pooled relative recall@50,BGE raw domain names + expanded query,BGE expanded descriptions + expanded query,10,0.08805096202300179,0.9379177144573168,0.033682616710987004,0.1438404705393178,0.0234375,0.28125
+pooled relative recall@50,BGE expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.023049014036180798,0.3590573546950354,-0.013121453925173235,0.06220616705310969,0.287109375,1.0
+pooled relative recall@100,OpenAI complete cosine retrieval,BM25 expanded descriptions + original query,10,-0.20690600472154483,-1.1658626111949273,-0.3175526422894844,-0.11138719795246711,0.001953125,0.041015625
+pooled relative recall@100,OpenAI complete cosine retrieval,BM25 raw domain names + original query,10,-0.5064182471937866,-3.021446698063471,-0.612371191062996,-0.41763325333061985,0.001953125,0.041015625
+pooled relative recall@100,OpenAI complete cosine retrieval,BGE raw domain names + original query,10,-0.12206307705268342,-0.9534909081657217,-0.19811924769907965,-0.04870800555039834,0.01953125,0.13671875
+pooled relative recall@100,OpenAI complete cosine retrieval,BGE raw domain names + expanded query,10,-0.10551224985644185,-1.152705040110471,-0.15535148396403095,-0.04707773721190607,0.01171875,0.09375
+pooled relative recall@100,OpenAI complete cosine retrieval,BGE expanded descriptions + original query,10,0.0460212260792756,0.41677387656334647,-0.021859857978279044,0.10975909761677949,0.2109375,0.6328125
+pooled relative recall@100,OpenAI complete cosine retrieval,BGE expanded descriptions + expanded query,10,0.0626052664689118,0.8768429559837096,0.021166603757342164,0.10460723817958191,0.03125,0.1875
+pooled relative recall@100,BM25 expanded descriptions + original query,BM25 raw domain names + original query,10,-0.29951224247224184,-1.584879420192223,-0.41272423286566084,-0.19210141925406565,0.001953125,0.041015625
+pooled relative recall@100,BM25 expanded descriptions + original query,BGE raw domain names + original query,10,0.0848429276688614,0.5785857039841392,-0.0005506329619069325,0.17375032206008428,0.08984375,0.359375
+pooled relative recall@100,BM25 expanded descriptions + original query,BGE raw domain names + expanded query,10,0.10139375486510298,0.6533503344603148,0.015482193728555272,0.19372268616484595,0.0625,0.3125
+pooled relative recall@100,BM25 expanded descriptions + original query,BGE expanded descriptions + original query,10,0.25292723080082047,1.3754655640838003,0.13696297490814166,0.35532870976648906,0.005859375,0.052734375
+pooled relative recall@100,BM25 expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.2695112711904567,1.6730252895965352,0.17524317114303728,0.36453069588159154,0.00390625,0.04296875
+pooled relative recall@100,BM25 raw domain names + original query,BGE raw domain names + original query,10,0.38435517014110326,3.3285991098734273,0.31979318171837606,0.45531086624933376,0.001953125,0.041015625
+pooled relative recall@100,BM25 raw domain names + original query,BGE raw domain names + expanded query,10,0.40090599733734483,2.8273531593159418,0.3220376282651919,0.48823076464628407,0.001953125,0.041015625
+pooled relative recall@100,BM25 raw domain names + original query,BGE expanded descriptions + original query,10,0.5524394732730621,3.0926339109893286,0.4509339389428687,0.6597629315013109,0.001953125,0.041015625
+pooled relative recall@100,BM25 raw domain names + original query,BGE expanded descriptions + expanded query,10,0.5690235136626984,3.2714422958803064,0.4747362200514005,0.6777113390610404,0.001953125,0.041015625
+pooled relative recall@100,BGE raw domain names + original query,BGE raw domain names + expanded query,10,0.01655082719624158,0.21918726177467424,-0.02603332184799149,0.06294215684594108,0.5234375,0.78125
+pooled relative recall@100,BGE raw domain names + original query,BGE expanded descriptions + original query,10,0.16808430313195905,1.4480031463130354,0.10247740721119757,0.23682829440818165,0.00390625,0.04296875
+pooled relative recall@100,BGE raw domain names + original query,BGE expanded descriptions + expanded query,10,0.18466834352159522,1.5852057251622658,0.12112285185032372,0.2556116751434927,0.001953125,0.041015625
+pooled relative recall@100,BGE raw domain names + expanded query,BGE expanded descriptions + original query,10,0.15153347593571745,1.6306087627087151,0.0990152450951763,0.20592957515889843,0.001953125,0.041015625
+pooled relative recall@100,BGE raw domain names + expanded query,BGE expanded descriptions + expanded query,10,0.16811751632535366,2.2637494398257836,0.1269504987951718,0.21297190103925115,0.001953125,0.041015625
+pooled relative recall@100,BGE expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.016584040389636213,0.2889765875443746,-0.015329042811671956,0.050089356637578505,0.390625,0.78125
+pooled relative recall@200,BM25 expanded descriptions + original query,BM25 raw domain names + original query,10,-0.35892096662652195,-1.6033289864768767,-0.5034586292839702,-0.23704796870940648,0.001953125,0.029296875
+pooled relative recall@200,BM25 expanded descriptions + original query,BGE raw domain names + original query,10,0.11447090825304193,0.5592698857575575,-0.0005132323366076491,0.2357487308283637,0.125,0.5
+pooled relative recall@200,BM25 expanded descriptions + original query,BGE raw domain names + expanded query,10,0.10483640970481664,0.5226293362171882,-0.00839706137774259,0.22638931832689418,0.12890625,0.5
+pooled relative recall@200,BM25 expanded descriptions + original query,BGE expanded descriptions + original query,10,0.30334732394599284,1.4728382434676672,0.1772613492952239,0.423508873271076,0.00390625,0.029296875
+pooled relative recall@200,BM25 expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.32316058045905743,1.6422473562236684,0.21214110284682486,0.44088848291814786,0.001953125,0.029296875
+pooled relative recall@200,BM25 raw domain names + original query,BGE raw domain names + original query,10,0.4733918748795639,3.2268325069389334,0.3864817223343238,0.5590356070483294,0.001953125,0.029296875
+pooled relative recall@200,BM25 raw domain names + original query,BGE raw domain names + expanded query,10,0.4637573763313386,3.056047507953043,0.378883233499083,0.555487231565203,0.001953125,0.029296875
+pooled relative recall@200,BM25 raw domain names + original query,BGE expanded descriptions + original query,10,0.6622682905725149,4.48722974968678,0.5772299291901655,0.7529733057525608,0.001953125,0.029296875
+pooled relative recall@200,BM25 raw domain names + original query,BGE expanded descriptions + expanded query,10,0.6820815470855794,4.520207543485628,0.5976080107586434,0.772205320571582,0.001953125,0.029296875
+pooled relative recall@200,BGE raw domain names + original query,BGE raw domain names + expanded query,10,-0.009634498548225312,-0.10177864314925673,-0.06864867404451662,0.04344445953073279,0.78125,0.78125
+pooled relative recall@200,BGE raw domain names + original query,BGE expanded descriptions + original query,10,0.18887641569295094,1.8553359468512605,0.13380884565424453,0.2544093848673071,0.001953125,0.029296875
+pooled relative recall@200,BGE raw domain names + original query,BGE expanded descriptions + expanded query,10,0.20868967220601548,1.7383661327799738,0.1428439703175228,0.28423059608458767,0.001953125,0.029296875
+pooled relative recall@200,BGE raw domain names + expanded query,BGE expanded descriptions + original query,10,0.19851091424117623,2.1809852834022982,0.14376168382339877,0.25136193469125384,0.001953125,0.029296875
+pooled relative recall@200,BGE raw domain names + expanded query,BGE expanded descriptions + expanded query,10,0.2183241707542408,2.829760966815085,0.17530498359327365,0.2661963788551859,0.001953125,0.029296875
+pooled relative recall@200,BGE expanded descriptions + original query,BGE expanded descriptions + expanded query,10,0.019813256513064547,0.3519018246394799,-0.011082760326113375,0.05640009350884811,0.3203125,0.640625

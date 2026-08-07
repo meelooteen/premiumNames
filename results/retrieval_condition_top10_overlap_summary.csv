@@ -1,0 +1,7 @@
+condition,queries,mean_top10_overlap,sd_top10_overlap,mean_top10_jaccard
+BGE expanded descriptions + expanded query,10,4.1,2.2335820757001272,0.27963980463980465
+BGE expanded descriptions + original query,10,4.0,2.0548046676563256,0.2678559142955428
+BGE raw domain names + expanded query,10,2.5,1.509230856356236,0.15055899552803578
+BGE raw domain names + original query,10,2.5,1.2692955176439846,0.14859821121431027
+BM25 expanded descriptions + original query,10,2.3,2.263232692902394,0.14897859278664233
+BM25 raw domain names + original query,10,0.2,0.6324555320336759,0.01111111111111111

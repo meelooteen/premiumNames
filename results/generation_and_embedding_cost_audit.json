@@ -1,0 +1,28 @@
+{
+  "pricing_basis_usd_per_million_tokens": {
+    "gpt_4o_mini_input": 0.15,
+    "gpt_4o_mini_output": 0.6,
+    "text_embedding_3_large_input": 0.13
+  },
+  "historical_generation_baseline": {
+    "api_calls": 200,
+    "requested_domain_names": 100000,
+    "saved_usage_objects": false,
+    "input_content_tokens_reconstructed": 29120,
+    "estimated_chat_message_overhead_tokens": 1800,
+    "estimated_total_input_tokens": 30920,
+    "output_tokens_reconstructed": 454914,
+    "reconstructed_cost_usd": 0.27758639999999996,
+    "required_manuscript_correction": "Replace 'observed token usage' with 'token counts reconstructed from the saved prompts and outputs,' or rerun while saving the API usage object."
+  },
+  "revision_embedding_estimates": {
+    "raw_domain_name_count": 30000,
+    "raw_domain_name_tokens": 111864,
+    "raw_domain_name_embedding_cost_usd": 0.014542320000000001,
+    "preserved_description_count": 29999,
+    "preserved_description_tokens": 13666458,
+    "description_reembedding_cost_usd": 1.7766395400000001
+  },
+  "recommended_openai_revision_allowance_usd": 10.0,
+  "allowance_excludes": "Any external provider used for explicit Llama model reruns."
+}

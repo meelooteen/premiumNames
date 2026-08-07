@@ -1,0 +1,17 @@
+{
+  "completed_at_utc": "2026-08-07T12:54:09.158929+00:00",
+  "frozen_pool_pairs": 1044,
+  "matching_independent_scores_accepted": 623,
+  "disagreements_resolved": 421,
+  "ordinal_krippendorff_alpha_before_adjudication": 0.5806292586459614,
+  "final_score_counts": {
+    "0": 509,
+    "1": 271,
+    "2": 264
+  },
+  "resolved_to_industry_employee_score": 220,
+  "resolved_to_author_score": 171,
+  "resolved_to_intermediate_score": 30,
+  "all_evaluated_top_10_candidates_judged": true,
+  "annotation_pool_changed_after_issue": false
+}

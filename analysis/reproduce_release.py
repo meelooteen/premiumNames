@@ -144,7 +144,7 @@ def main() -> None:
         shutil.rmtree(REPRODUCED)
     REPRODUCED.mkdir(parents=True)
 
-    executions = []
+    executions = [run_script("verify_source_materials.py")]
     for script in [
         "human_no_input_analysis.py",
         "expert_mapped_analysis.py",

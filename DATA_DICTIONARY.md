@@ -1,6 +1,6 @@
 # Data Dictionary
 
-This dictionary describes every released CSV and JSON data/result artifact. Row counts exclude each CSV header. Files in `data/` are de-identified inputs or retained evidence; files in `results/` are derived outputs. Private source inventories and questionnaire scans are not included.
+This dictionary describes the released data and result artifacts. Row counts exclude each CSV header. Files in `data/` are source inventories, de-identified inputs, retained evidence, or exact experimental retrieval assets; files in `results/` are derived outputs. Questionnaire scans and direct participant identifiers are not included.
 
 ## Common Fields and Conventions
 
@@ -17,6 +17,38 @@ This dictionary describes every released CSV and JSON data/result artifact. Row 
 - `raw_p_value` is unadjusted; `holm_adjusted_p_value` applies Holm family-wise correction within the documented comparison family.
 
 ## CSV Files
+
+### `data/inventory_sample_30000.csv`
+
+The exact fixed experimental inventory.
+
+Rows: 30,000
+
+Columns: `domain`
+
+### `data/inventory_full_697291.csv`
+
+The exact marketplace-scale inventory used for the generation-then-filter cross-check.
+
+Rows: 697,291
+
+Columns: `domain`
+
+### `data/domain_name_descriptions_29999.zip`
+
+Archive containing the 29,999 retained generated description files, an internal SHA-256 manifest, and `MISSING_FROM_RETAINED_CORPUS.txt`. The missing retained text file is `0uz.com`; its vector and metadata entry are present in the exact released index.
+
+### `data/vectorstore/faiss_index_l2.index`
+
+Exact 30,000-vector normalized inner-product FAISS index used for the historical retrieval stage. The vector dimension and entry count are verified by `analysis/verify_source_materials.py`.
+
+### `data/vectorstore/metadata.json`
+
+Ordered 30,000-entry mapping from FAISS vector position to domain name and historical description-file path.
+
+### `data/source_materials_manifest.json`
+
+Counts, byte sizes, SHA-256 hashes, release authorization scope, and the retained-description exception for the released source materials.
 
 ### `data/expert_anonymized_mapped.csv`
 

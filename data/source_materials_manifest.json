@@ -1,0 +1,47 @@
+{
+  "authorization": {
+    "status": "public",
+    "license": "CC BY 4.0",
+    "scope": "Domain-name strings, retained generated descriptions, and the exact experimental vector index and metadata."
+  },
+  "inventories": {
+    "experimental_sample": {
+      "path": "data/inventory_sample_30000.csv",
+      "rows": 30000,
+      "unique_domain_names": 30000,
+      "bytes": 432661,
+      "sha256": "2d800d73b129f3b769380382e1a505fb3d6e2710c8b59529b140b78b9aa2fe07"
+    },
+    "marketplace_scale": {
+      "path": "data/inventory_full_697291.csv",
+      "rows": 697291,
+      "unique_domain_names": 697291,
+      "bytes": 9360241,
+      "sha256": "ba0ab1b2a4b24b4ca35a78330198fa1db3698e27825710fcb700234f35f511b1"
+    }
+  },
+  "descriptions": {
+    "path": "data/domain_name_descriptions_29999.zip",
+    "retained_files": 29999,
+    "missing_from_retained_corpus": [
+      "0uz.com"
+    ],
+    "extra_files": [],
+    "bytes": 42928007,
+    "sha256": "d87fab29a1f45dbfe7b5eaaa99507fe2b9b810c7ccf47d53a3496581ce76c3fa",
+    "note": "The exact FAISS index contains 30,000 vectors. The retained text corpus contains 29,999 files; 0uz.com is represented in the index and metadata but its generated description file is not retained."
+  },
+  "vectorstore": {
+    "index": {
+      "path": "data/vectorstore/faiss_index_l2.index",
+      "bytes": 368640045,
+      "sha256": "117d2d1f9d3adad4b509775d7176d7f2dea7507fa28bea32bfbc5d0efd5546c2"
+    },
+    "metadata": {
+      "path": "data/vectorstore/metadata.json",
+      "entries": 30000,
+      "bytes": 2521839,
+      "sha256": "a426af1d51abcea8b7cbbfbe8976d2d9c3d88111ab6683af20a2f375c8f5cbbc"
+    }
+  }
+}

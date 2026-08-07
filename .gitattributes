@@ -1,0 +1,6 @@
+data/vectorstore/faiss_index_l2.index filter=lfs diff=lfs merge=lfs -text
+data/inventory_sample_30000.csv -text -diff
+data/inventory_full_697291.csv -text -diff
+data/domain_name_descriptions_29999.zip -text -diff
+data/source_materials_manifest.json -text -diff
+data/vectorstore/metadata.json -text -diff

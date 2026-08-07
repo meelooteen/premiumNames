@@ -54,19 +54,5 @@
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 14647,
     "sha256": "8580c817f01b9bca7e4b48c17c98a4b5273afed029744c4284ad00eb5adcb50c"
-  },
-  {
-    "source": "namegenie/domains_clean.csv",
-    "status": "private/hash only",
-    "reason": "Marketplace-scale inventory is not redistributable through this package.",
-    "bytes": 9360241,
-    "sha256": "ba0ab1b2a4b24b4ca35a78330198fa1db3698e27825710fcb700234f35f511b1"
-  },
-  {
-    "source": "namegenie/domains_sample.csv",
-    "status": "private/hash only",
-    "reason": "Redistribution rights have not yet been confirmed.",
-    "bytes": 432661,
-    "sha256": "2d800d73b129f3b769380382e1a505fb3d6e2710c8b59529b140b78b9aa2fe07"
   }
 ]

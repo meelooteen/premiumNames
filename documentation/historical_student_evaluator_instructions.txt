@@ -1,0 +1,36 @@
+Historical Student Evaluation Instructions
+
+Source note: Verbatim transcription of the blank instructions supplied to the
+historical student evaluators. Original spelling, punctuation, headings, and
+wording are preserved. Markdown emphasis markers from the supplied text have
+been omitted, and line wrapping has been normalized. No completed
+questionnaire, participant name, contact detail, or response is included.
+
+--- BEGIN TRANSCRIPTION ---
+
+Thank you for helping me in this research and development of premium domain name recommender tools.
+
+This is a test of a premium domain name recommender system that uses AI to recommend a name that fits user query.
+
+What is a domain name?
+It is whatever you type to access a website. Google.com is the domain name for Google. Wordpress.org, Facebook.com, Udg.edu.me... these are all domain names for famous brands.
+
+What is a premium domain name?
+Many of great domain names are already taken. Some of them are put for re-sale by their owner. Aftermarkets have portfolios that count anywhere from thousands to over a million of these domain names.
+
+What does your recommender do?
+It takes the domain names on the aftermarket (30.000 in this case) and uses AI to recommend perfect names that match a user query.
+
+Why is this tricky?
+You have to select from a list of domain names, not just tell "ChatGPT, make up some names for my client". On the other hand, you have an extremely large list of domain names. You cannot just give it to ChatGPT and tell it "suggest some of these domains", as it gets either impossible or extremely expensive.
+
+What am I supposed to do?
+There are 3 user queries given to 8 different algorithms. They came up with similar, but not identical suggestions of 10 domains for each one. You have to rate these 24 batches of results. Think about relevance of domain names to the given query, but also about variety of names on offer.
+
+We are testing the cutting edge algorithms, and results are similar. Try not to give the same score to every result. Reserve the highest score you give to the best one. Give 1-4 stars to results you don't like, and 7-10 stars to those you think are relevant and/or offer variety.
+
+Read all results for a query before rating, in order to avoid giving the same score to every result.
+
+Best wishes.
+
+--- END TRANSCRIPTION ---

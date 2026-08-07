@@ -1,6 +1,6 @@
 # NameGenie IEEE Access Revision Reproduction Package
 
-This package contains the code, de-identified data, prompts, settings, source materials, and derived results needed to verify the revised study and rerun its documented retrieval pipeline. Credentials, questionnaire scans, direct participant identifiers, raw debug logs, and unrelated development code are excluded.
+This package contains the code, de-identified data, prompts, settings, source materials, a redacted blank historical expert evaluation form, the historical student instructions, and derived results needed to verify the revised study and rerun its documented retrieval pipeline. Credentials, completed questionnaire scans, direct participant identifiers, raw debug logs, and unrelated development code are excluded.
 
 ## Released Scope
 
@@ -9,6 +9,7 @@ This package contains the code, de-identified data, prompts, settings, source ma
 - The exact experimental FAISS index and its 30,000-entry metadata file are in `data/vectorstore/`. The index includes the vector for `0uz.com`; its generated description text file is the single item absent from the retained text corpus.
 - Final candidate-level relevance judgments, historical rankings, recommendation lists, generation responses, hit evidence, and retrieval metrics are included.
 - Expert and student files contain coded identifiers only.
+- The redacted blank historical expert evaluation form, including its instructions and 11 query sheets, and a verbatim text-only transcription of the historical student instructions are in `documentation/`. Completed questionnaires and their scans are not included.
 - `analysis/run_retrieval_reranking.py` is a credential-free source file that reads API credentials only from the process environment and implements the documented expansion, vector retrieval, MMR, reranking, and output-parsing path.
 
 ## Licenses

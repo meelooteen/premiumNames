@@ -12,7 +12,8 @@
     "sanitized_rankings_and_recommendation_lists": "public",
     "deidentified_expert_evaluation_data": "public",
     "deidentified_student_evaluation_data": "public",
-    "final_relevance_judgments": "public"
+    "final_relevance_judgments": "public",
+    "redacted_blank_historical_expert_form_and_student_instructions": "public"
   },
   "excluded": [
     "API credentials",

@@ -1,6 +1,16 @@
 # Data Dictionary
 
-This dictionary describes the released data and result artifacts. Row counts exclude each CSV header. Files in `data/` are source inventories, de-identified inputs, retained evidence, or exact experimental retrieval assets; files in `results/` are derived outputs. Questionnaire scans and direct participant identifiers are not included.
+This dictionary describes the released documentation, data, and result artifacts. Row counts exclude each CSV header. Files in `documentation/` contain the redacted blank historical expert evaluation form and the historical student instructions; files in `data/` are source inventories, de-identified inputs, retained evidence, or exact experimental retrieval assets; files in `results/` are derived outputs. Completed questionnaires, completed-questionnaire scans, and direct participant identifiers are not included.
+
+## Documentation Files
+
+### `documentation/historical_expert_evaluation_form_redacted.pdf`
+
+Redacted blank 12-page expert evaluation form. Page 1 contains the exact ordinal-preference, relevance, variety, tie-handling, and independence instructions. Pages 2-12 contain the 11 query sheets, each with eight anonymized 10-name recommendation lists and blank rating fields. A personalized greeting and the marketplace name are redacted; completed responses and participant information are absent. PDF document metadata is sanitized.
+
+### `documentation/historical_student_evaluator_instructions.txt`
+
+Verbatim transcription of the blank instructions supplied to the historical student evaluators. It records the study explanation, rating task, and guidance shown to participants. Original spelling, punctuation, and wording are preserved; line wrapping and supplied Markdown emphasis markers are omitted.
 
 ## Common Fields and Conventions
 

@@ -22,6 +22,20 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def membership_sha256(names: list[str]) -> str:
+    digest = hashlib.sha256()
+    for name in sorted(names, key=str.casefold):
+        digest.update(name.encode("utf-8"))
+        digest.update(b"\n")
+    return digest.hexdigest()
+
+
+def publication_key(label: str, domain_name: str) -> bytes:
+    return hashlib.sha256(
+        label.encode("ascii") + b"\0" + domain_name.encode("utf-8")
+    ).digest()
+
+
 def read_inventory(path: Path) -> list[str]:
     with path.open("r", encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -39,6 +53,21 @@ def main() -> None:
         raise ValueError("Experimental inventory count or uniqueness check failed")
     if len(full) != 697_291 or len(set(full)) != 697_291:
         raise ValueError("Full inventory count or uniqueness check failed")
+
+    for inventory_name, names in [
+        ("experimental_sample", sample),
+        ("marketplace_scale", full),
+    ]:
+        record = manifest["inventories"][inventory_name]
+        if membership_sha256(names) != record["membership_sha256"]:
+            raise ValueError(f"Membership SHA-256 mismatch for {inventory_name}")
+        order = record["public_row_order"]
+        expected_order = sorted(
+            names,
+            key=lambda name: publication_key(order["label"], name),
+        )
+        if names != expected_order:
+            raise ValueError(f"Public row-order verification failed for {inventory_name}")
 
     archive_path = DATA / "domain_name_descriptions_29999.zip"
     with ZipFile(archive_path) as archive:
@@ -74,6 +103,7 @@ def main() -> None:
         "missing_description_files": missing,
         "vector_index_entries": int(index.ntotal),
         "vector_dimension": int(index.d),
+        "public_inventory_row_order": "verified",
         "hash_checks": {},
     }
     declared_paths = [

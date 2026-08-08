@@ -9,15 +9,29 @@
       "path": "data/inventory_sample_30000.csv",
       "rows": 30000,
       "unique_domain_names": 30000,
-      "bytes": 432661,
-      "sha256": "2d800d73b129f3b769380382e1a505fb3d6e2710c8b59529b140b78b9aa2fe07"
+      "bytes": 402660,
+      "sha256": "d5ef1b54896e7191e481299da7f868f1b99ff02dc782e1f31659b96bf9678fba",
+      "membership_sha256": "232d7f4b4ef7e5d65cc014f34391f3e64c067ae60efa03a682c8c0cad71b30c6",
+      "public_row_order": {
+        "status": "deterministically randomized for publication",
+        "algorithm": "Ascending SHA-256(label + NUL + UTF-8 domain name)",
+        "label": "namegenie-public-inventory-sample-v1.2.1",
+        "analysis_effect": "none"
+      }
     },
     "marketplace_scale": {
       "path": "data/inventory_full_697291.csv",
       "rows": 697291,
       "unique_domain_names": 697291,
       "bytes": 9360241,
-      "sha256": "ba0ab1b2a4b24b4ca35a78330198fa1db3698e27825710fcb700234f35f511b1"
+      "sha256": "6ad0e0434a54f6d26db84c3fa2498d9ae121024cd4e0c692c775936e49e3135b",
+      "membership_sha256": "7387cbfea3d64d4ca3d95314230627cd5471e85b277bb5c9fa8655f5817e902d",
+      "public_row_order": {
+        "status": "deterministically randomized for publication",
+        "algorithm": "Ascending SHA-256(label + NUL + UTF-8 domain name)",
+        "label": "namegenie-public-inventory-full-v1.2.1",
+        "analysis_effect": "none"
+      }
     }
   },
   "descriptions": {

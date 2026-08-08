@@ -4,7 +4,7 @@ This package contains the code, de-identified data, prompts, settings, source ma
 
 ## Released Scope
 
-- The exact 30,000-name experimental inventory and 697,291-name marketplace-scale inventory are in `data/` as one-column CSV files.
+- The exact 30,000-name experimental inventory and 697,291-name marketplace-scale inventory are in `data/` as one-column CSV files. Their public CSV row orders are deterministic publication-only permutations; membership is unchanged, and no reported analysis uses CSV row position as data. The FAISS metadata retains the index-to-domain mapping used for retrieval.
 - The 29,999 retained generated domain-name descriptions are in `data/domain_name_descriptions_29999.zip`.
 - The exact experimental FAISS index and its 30,000-entry metadata file are in `data/vectorstore/`. The index includes the vector for `0uz.com`; its generated description text file is the single item absent from the retained text corpus.
 - Final candidate-level relevance judgments, historical rankings, recommendation lists, generation responses, hit evidence, and retrieval metrics are included.

@@ -1,7 +1,7 @@
 # Prompt Templates and Model Settings
 
 This file records the prompt templates and model settings used by the retained
-NameGenie experimental pipeline. Placeholders in braces were replaced at run
+experimental domain name recommender pipeline. Placeholders in braces were replaced at run
 time. API credentials are not part of the replication material.
 
 ## Domain Name Description Generation

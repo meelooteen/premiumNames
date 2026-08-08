@@ -20,7 +20,7 @@ RESULTS = REVISION / "results"
 DATA = REVISION / "data"
 sys.path.insert(0, str(REVISION / "src"))
 
-from namegenie_revision.core import (  # noqa: E402
+from domain_name_recommender.core import (  # noqa: E402
     clean_domain_name,
     parse_log_sections,
     published_query_logs,
@@ -37,7 +37,7 @@ def tokenize_query(text: str) -> list[str]:
 def load_queries() -> pd.DataFrame:
     rows: list[dict] = []
     for query_number, path in enumerate(
-        published_query_logs(ROOT / "namegenie" / "logs"), start=1
+        published_query_logs(ROOT / "historical_source" / "logs"), start=1
     ):
         sections = parse_log_sections(path.read_text(encoding="utf-8", errors="replace"))
         rows.append(
@@ -56,7 +56,7 @@ def load_queries() -> pd.DataFrame:
 
 
 def load_expanded_documents(names: list[str]) -> tuple[list[str], list[str]]:
-    archive_path = ROOT / "namegenie" / "namegenie rag workflow.zip"
+    archive_path = ROOT / "historical_source" / "retrieval_workflow.zip"
     documents_by_name: dict[str, str] = {}
     with ZipFile(archive_path) as archive:
         for entry in archive.namelist():
@@ -160,7 +160,7 @@ def rank_condition(
 def main() -> None:
     RESULTS.mkdir(parents=True, exist_ok=True)
     DATA.mkdir(parents=True, exist_ok=True)
-    sample = pd.read_csv(ROOT / "namegenie" / "domains_sample.csv")
+    sample = pd.read_csv(ROOT / "historical_source" / "domains_sample.csv")
     names = sample["domain"].astype(str).tolist()
     queries = load_queries()
     queries.to_csv(DATA / "query_scenarios_original_and_expanded.csv", index=False)

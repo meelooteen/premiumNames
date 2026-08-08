@@ -102,7 +102,7 @@ def parse_reranking_output(text: str, candidates: list[str]) -> list[str]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Run the documented NameGenie retrieval and OpenAI reranking path."
+        description="Run the documented domain name retrieval and OpenAI reranking path."
     )
     parser.add_argument("--query", required=True)
     parser.add_argument("--reranker", default="gpt-4o-mini")

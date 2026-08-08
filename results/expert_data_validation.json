@@ -1,5 +1,5 @@
 {
-  "source": "namegenie\\testData\\results.xlsx",
+  "source": "historical_source\\testData\\results.xlsx",
   "evaluation_blocks": 110,
   "evaluators": 22,
   "blocks_per_evaluator": {

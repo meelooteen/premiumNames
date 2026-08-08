@@ -10,7 +10,7 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "namegenie"
+SOURCE = ROOT / "historical_source"
 RESULTS = ROOT / "revision1" / "results"
 
 
@@ -146,4 +146,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

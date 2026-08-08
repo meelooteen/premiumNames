@@ -10,7 +10,7 @@ import pytest
 REVISION = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REVISION / "src"))
 
-from namegenie_revision.core import (  # noqa: E402
+from domain_name_recommender.core import (  # noqa: E402
     clean_domain_name,
     first_valid_names,
     mmr_indices,

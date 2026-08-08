@@ -19,12 +19,12 @@ CACHE = REVISION / "cache" / "fastembed"
 MODEL_NAME = "BAAI/bge-small-en-v1.5"
 sys.path.insert(0, str(REVISION / "src"))
 
-from namegenie_revision.core import mmr_indices, normalize_rows  # noqa: E402
+from domain_name_recommender.core import mmr_indices, normalize_rows  # noqa: E402
 
 
 def load_documents(names: list[str]) -> tuple[list[str], list[str]]:
     descriptions: dict[str, str] = {}
-    with ZipFile(ROOT / "namegenie" / "namegenie rag workflow.zip") as archive:
+    with ZipFile(ROOT / "historical_source" / "retrieval_workflow.zip") as archive:
         for entry in archive.namelist():
             if entry.startswith("domains/") and entry.endswith(".txt"):
                 text = archive.read(entry).decode("utf-8", errors="replace")
@@ -53,7 +53,7 @@ def main() -> None:
     RESULTS.mkdir(parents=True, exist_ok=True)
     DATA.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
-    names = pd.read_csv(ROOT / "namegenie" / "domains_sample.csv")["domain"].astype(str).tolist()
+    names = pd.read_csv(ROOT / "historical_source" / "domains_sample.csv")["domain"].astype(str).tolist()
     queries = pd.read_csv(DATA / "query_scenarios_original_and_expanded.csv")
     documents, missing = load_documents(names)
 

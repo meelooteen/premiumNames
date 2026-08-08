@@ -16,13 +16,13 @@ REVISION = ROOT / "revision1"
 RELEASE = REVISION / "release"
 
 PRIVATE_SOURCE_FILES = [
-    ROOT / "namegenie" / "1-cleaning-data.py",
-    ROOT / "namegenie" / "2-generate-documents.py",
-    ROOT / "namegenie" / "3-send-batches.py",
-    ROOT / "namegenie" / "4-retrieve-batches.py",
-    ROOT / "namegenie" / "5-create-FAISS-vectors.py",
-    ROOT / "namegenie" / "6-query.py",
-    ROOT / "namegenie" / "7-multiquery.py",
+    ROOT / "historical_source" / "1-cleaning-data.py",
+    ROOT / "historical_source" / "2-generate-documents.py",
+    ROOT / "historical_source" / "3-send-batches.py",
+    ROOT / "historical_source" / "4-retrieve-batches.py",
+    ROOT / "historical_source" / "5-create-FAISS-vectors.py",
+    ROOT / "historical_source" / "6-query.py",
+    ROOT / "historical_source" / "7-multiquery.py",
     ROOT / "generation_filter_efficiency_experiment.py",
 ]
 
@@ -200,7 +200,7 @@ def write_description_corpus(sample_path: Path, output_path: Path) -> dict:
         writer = csv.writer(handle)
         writer.writerow(["domain_name", "generated_description"])
         for name in names:
-            source = ROOT / "namegenie" / "domains" / f"{name}.txt"
+            source = ROOT / "historical_source" / "domains" / f"{name}.txt"
             if not source.exists():
                 continue
             text = source.read_text(encoding="utf-8", errors="replace")
@@ -224,7 +224,7 @@ def write_readme(sample_released: bool, qrels_released: bool) -> None:
         else "Final candidate-level relevance judgments are not yet included because the two independent assessments are still in progress."
     )
     (RELEASE / "README.md").write_text(
-        "# NameGenie IEEE Access Revision Reproduction Package\n\n"
+        "# Domain Name Recommender Reproduction Package\n\n"
         "This staging package contains only the code, de-identified data, prompts, settings, and derived results authorized for public release. Original development scripts, raw debug logs, credentials, questionnaire scans, and the 697,291-name marketplace inventory are not included.\n\n"
         "## Current Scope\n\n"
         f"- {sample_note}\n"
@@ -399,12 +399,12 @@ def main() -> None:
     permissions = json.loads(
         (REVISION / "config" / "release_permissions.json").read_text(encoding="utf-8")
     )
-    if permissions["artifacts"]["original_namegenie_scripts"] != "private/hash only":
+    if permissions["artifacts"]["original_development_scripts"] != "private/hash only":
         raise RuntimeError("Release permission configuration is inconsistent")
 
     safe_recreate_release()
     (RELEASE / ".release-package").write_text(
-        "NameGenie public reproduction package marker.\n", encoding="utf-8"
+        "Domain name recommender public reproduction package marker.\n", encoding="utf-8"
     )
 
     for filename in PUBLIC_ANALYSIS_FILES:
@@ -412,8 +412,8 @@ def main() -> None:
             REVISION / "analysis" / filename,
             RELEASE / "analysis" / filename,
         )
-    copy_file(REVISION / "src" / "namegenie_revision" / "core.py", RELEASE / "src" / "namegenie_revision" / "core.py")
-    copy_file(REVISION / "src" / "namegenie_revision" / "__init__.py", RELEASE / "src" / "namegenie_revision" / "__init__.py")
+    copy_file(REVISION / "src" / "domain_name_recommender" / "core.py", RELEASE / "src" / "domain_name_recommender" / "core.py")
+    copy_file(REVISION / "src" / "domain_name_recommender" / "__init__.py", RELEASE / "src" / "domain_name_recommender" / "__init__.py")
     copy_file(REVISION / "tests" / "test_core.py", RELEASE / "tests" / "test_core.py")
     copy_file(REVISION / "requirements-revision.txt", RELEASE / "requirements.txt")
     copy_file(REVISION / ".env.example", RELEASE / ".env.example")
@@ -442,12 +442,12 @@ def main() -> None:
         private_record(path, "Original development code is not part of the public curated reproduction package.")
         for path in PRIVATE_SOURCE_FILES
     ]
-    full_inventory = ROOT / "namegenie" / "domains_clean.csv"
+    full_inventory = ROOT / "historical_source" / "domains_clean.csv"
     private_hashes.append(
         private_record(full_inventory, "Marketplace-scale inventory is not redistributable through this package.")
     )
 
-    sample = ROOT / "namegenie" / "domains_sample.csv"
+    sample = ROOT / "historical_source" / "domains_sample.csv"
     description_summary = None
     if args.confirm_sample_redistribution_rights:
         copy_file(sample, RELEASE / "data" / "domains_sample_30000.csv")

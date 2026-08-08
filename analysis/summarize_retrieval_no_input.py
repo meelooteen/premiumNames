@@ -111,7 +111,7 @@ def main() -> None:
         "bge": bge_metadata,
         "artifact_sizes_bytes": {
             "historical_openai_faiss_index": (
-                ROOT / "namegenie" / "vectorstore" / "faiss_index_l2.index"
+                ROOT / "historical_source" / "vectorstore" / "faiss_index_l2.index"
             ).stat().st_size,
             "bge_expanded_description_vectors": (
                 DATA / "bge_small_en_v1_5_domain_name_plus_description_vectors.npy"
@@ -134,4 +134,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

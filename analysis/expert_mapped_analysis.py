@@ -24,7 +24,7 @@ if RELEASE_MODE:
     RESULTS = ROOT / "reproduced"
 else:
     ROOT = Path(__file__).resolve().parents[2]
-    SOURCE = ROOT / "namegenie" / "testData" / "results.xlsx"
+    SOURCE = ROOT / "historical_source" / "testData" / "results.xlsx"
     DATA = ROOT / "revision1" / "data"
     RESULTS = ROOT / "revision1" / "results"
 SEED = 20260806

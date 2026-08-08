@@ -1,4 +1,4 @@
-# NameGenie IEEE Access Revision Reproduction Package
+# Domain Name Recommender Reproduction Package
 
 This package contains the code, de-identified data, prompts, settings, source materials, a redacted blank historical expert evaluation form, the historical student instructions, and derived results needed to verify the revised study and rerun its documented retrieval pipeline. Credentials, completed questionnaire scans, direct participant identifiers, raw debug logs, and unrelated development code are excluded.
 

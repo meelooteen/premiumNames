@@ -13,7 +13,7 @@ RESULTS = REVISION / "results"
 DATA = REVISION / "data"
 sys.path.insert(0, str(REVISION / "src"))
 
-from namegenie_revision.core import (  # noqa: E402
+from domain_name_recommender.core import (  # noqa: E402
     METHOD_ORDER,
     clean_domain_name,
     first_valid_names,
@@ -43,7 +43,7 @@ def main() -> None:
     validation_rows: list[dict] = []
     query_rows: list[dict] = []
     for query_number, path in enumerate(
-        published_query_logs(ROOT / "namegenie" / "logs"), start=1
+        published_query_logs(ROOT / "historical_source" / "logs"), start=1
     ):
         query_id = f"Q{query_number}"
         sections = parse_log_sections(path.read_text(encoding="utf-8", errors="replace"))

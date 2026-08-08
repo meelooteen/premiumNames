@@ -30,7 +30,7 @@ EMBEDDING_INPUT_PER_MILLION = 0.13
 sys.path.insert(0, str(REVISION / "src"))
 sys.path.insert(0, str(REVISION / "analysis"))
 
-from namegenie_revision.core import mmr_indices, normalize_rows, top_k_indices  # noqa: E402
+from domain_name_recommender.core import mmr_indices, normalize_rows, top_k_indices  # noqa: E402
 from open_source_embedding_baseline import objective_diversity  # noqa: E402
 from openai_embedding_ablations import load_historical_vectors  # noqa: E402
 from retrieval_baselines_local import (  # noqa: E402
@@ -333,7 +333,7 @@ def main() -> None:
         args.run, args.api_key_file
     )
     queries = write_query_set(original, expanded)
-    names = pd.read_csv(ROOT / "namegenie" / "domains_sample.csv")["domain"].astype(str).tolist()
+    names = pd.read_csv(ROOT / "historical_source" / "domains_sample.csv")["domain"].astype(str).tolist()
 
     bm25 = build_bm25_replacement(names, original)
     replace_query_rows(

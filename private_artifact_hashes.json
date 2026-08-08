@@ -1,48 +1,48 @@
 [
   {
-    "source": "namegenie/1-cleaning-data.py",
+    "source": "historical_source/1-cleaning-data.py",
     "status": "private/hash only",
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 1032,
     "sha256": "b47152473a9ec73abbb841c58bc7c429d9d87638145eba8bd818720a68f252bc"
   },
   {
-    "source": "namegenie/2-generate-documents.py",
+    "source": "historical_source/2-generate-documents.py",
     "status": "private/hash only",
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 2926,
     "sha256": "bf4aed92a43ae4016544c526d090d0d28f5661f2b50fd736b2aa067393d05027"
   },
   {
-    "source": "namegenie/3-send-batches.py",
+    "source": "historical_source/3-send-batches.py",
     "status": "private/hash only",
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 4228,
     "sha256": "a760c909bf6a0f5529b208f64890a814d47247a69defffca5b916b7a63a6c1ac"
   },
   {
-    "source": "namegenie/4-retrieve-batches.py",
+    "source": "historical_source/4-retrieve-batches.py",
     "status": "private/hash only",
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 3795,
     "sha256": "02ec4ba773c64d04b43648eddab1971ccada15e1a617a65bdb7671bb357cf090"
   },
   {
-    "source": "namegenie/5-create-FAISS-vectors.py",
+    "source": "historical_source/5-create-FAISS-vectors.py",
     "status": "private/hash only",
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 3046,
     "sha256": "7be17aa979f2463d239d96cc6bf91e8ae69b0ab6926ab0070254e342a29725ac"
   },
   {
-    "source": "namegenie/6-query.py",
+    "source": "historical_source/6-query.py",
     "status": "private/hash only",
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 14009,
     "sha256": "60f2f84ba39abdc3ec6c7e7b3f27e82b14a5090395ecbc17178ad1333baefcca"
   },
   {
-    "source": "namegenie/7-multiquery.py",
+    "source": "historical_source/7-multiquery.py",
     "status": "private/hash only",
     "reason": "Original development code is not part of the public curated reproduction package.",
     "bytes": 15862,

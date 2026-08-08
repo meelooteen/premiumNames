@@ -4,7 +4,7 @@
   "data_and_documentation_license": "CC BY 4.0",
   "artifacts": {
     "revision_analysis_scripts": "public",
-    "original_namegenie_scripts": "private/hash only",
+    "original_development_scripts": "private/hash only",
     "prompt_templates_and_model_settings": "public",
     "sample_inventory_30000": "public",
     "full_inventory_697291": "public",

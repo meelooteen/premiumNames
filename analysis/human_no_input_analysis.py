@@ -54,7 +54,7 @@ def expert_descriptives() -> None:
         )
     mapped = pd.read_csv(mapped_path)
     source_note = {
-        "source_workbook": "namegenie/testData/results.xlsx",
+        "source_workbook": "historical_source/testData/results.xlsx",
         "mapped_release_data": str(mapped_path.relative_to(ROOT)),
         "evaluators": int(mapped["evaluator_id"].nunique()),
         "evaluation_blocks": int(mapped["evaluation_block"].nunique()),

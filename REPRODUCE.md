@@ -28,8 +28,6 @@ The release contains both fixed inventories, 29,999 retained generated descripti
 
 The retained description corpus is missing the text file for `0uz.com`. The released FAISS index and metadata include its experimental vector and preserve the exact retrieval state used in the study. `data/source_materials_manifest.json` records this explicitly.
 
-The two released inventory CSVs preserve exact membership but use deterministic publication-only row permutations. Row order is not an experimental variable and is not used by the reported analyses. `data/source_materials_manifest.json` records the ordering algorithm, public labels, file hashes, and order-independent membership hashes. The FAISS metadata remains the authoritative index-position mapping for the 30,000-name retrieval inventory.
-
 ## Optional API-Dependent Pipeline Run
 
 To run the documented expansion, query embedding, vector retrieval, MMR, OpenAI reranking, and parsing path against the released index, set `OPENAI_API_KEY` in the process environment and run:

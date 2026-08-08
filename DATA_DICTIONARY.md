@@ -30,7 +30,7 @@ Verbatim transcription of the blank instructions supplied to the historical stud
 
 ### `data/inventory_sample_30000.csv`
 
-The exact fixed experimental inventory. Its public row order is a deterministic publication-only permutation; the set of domain names is unchanged. Vector positions are mapped separately by `data/vectorstore/metadata.json`.
+The exact fixed experimental inventory.
 
 Rows: 30,000
 
@@ -38,7 +38,7 @@ Columns: `domain`
 
 ### `data/inventory_full_697291.csv`
 
-The exact marketplace-scale inventory used for the generation-then-filter cross-check. Its public row order is a deterministic publication-only permutation; the set of domain names is unchanged.
+The exact marketplace-scale inventory used for the generation-then-filter cross-check.
 
 Rows: 697,291
 
@@ -58,7 +58,7 @@ Ordered 30,000-entry mapping from FAISS vector position to domain name and histo
 
 ### `data/source_materials_manifest.json`
 
-Counts, byte sizes, file and membership SHA-256 hashes, publication-order metadata, release authorization scope, and the retained-description exception for the released source materials.
+Counts, byte sizes, SHA-256 hashes, release authorization scope, and the retained-description exception for the released source materials.
 
 ### `data/expert_anonymized_mapped.csv`
 
@@ -501,10 +501,6 @@ Rows: 28
 Columns: `analysis`, `method_a`, `method_b`, `mean_difference_b_minus_a`, `paired_effect_dz`, `raw_p_value`, `holm_adjusted_p_value`
 
 ## JSON Files
-
-### `results/public_inventory_order_randomization.json`
-
-Audit record for the deterministic publication-only row permutations applied to both released inventory CSVs. It records the algorithm, public labels, row and uniqueness counts, order-independent membership hashes, and pre-/post-permutation file hashes.
 
 ### `results/adjudication_finalization_summary.json`
 
